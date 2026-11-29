@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-11-29 06:58:51
+// 生成时间：2026-11-29 20:20:01
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"破解版的“爱情”APP，有吗？"*
+> *"若能避开猛烈的欢喜，自然不会有悲痛来袭。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{破解版的“爱情”APP，有吗？}"
+...button-text text="📋 复制" event="copy{若能避开猛烈的欢喜，自然不会有悲痛来袭。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Education_Edition_1.18.42}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_block_render_history%2FGold_Ore}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -173,14 +173,14 @@ Adds 16 blocks to the game registry server-side that can be configured by player
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：掠过海面
-© 俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)
+🖼️ 壁纸：滑移中的斯凯岛
+© 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Education Edition 1.18.42](https://minecraft.wiki/Education_Edition_1.18.42)
+📖 **Wiki 推荐**：[Bedrock Edition block render history/Gold Ore](https://minecraft.wiki/Bedrock_Edition_block_render_history%2FGold_Ore)
 
-⏰ 更新时间：2026-11-29 06:58:51
+⏰ 更新时间：2026-11-29 20:20:01
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
