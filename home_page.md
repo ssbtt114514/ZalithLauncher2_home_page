@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-11-28 19:52:10
+// 生成时间：2026-11-29 06:58:51
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"人心是件奇妙的东西，大部分的时候，总是愉快而又平静的生活着。"*
+> *"破解版的“爱情”APP，有吗？"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{人心是件奇妙的东西，大部分的时候，总是愉快而又平静的生活着。}"
+...button-text text="📋 复制" event="copy{破解版的“爱情”APP，有吗？}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Marketplace_shorts}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Education_Edition_1.18.42}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/AwD0ZCZY/5d64d436173429cccb3ab80e0f2656222d275c7d.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/grGTFLLg/e0836cd63d010920fe0539146b50b00e0c2948de_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Faster Climbing" event="url{https://modrinth.com/mod/fasterclimbing}"
+...button-text text="Figura Dynamic Light Bone" event="url{https://modrinth.com/mod/figura-dynamic-light-bone}"
 
-👤 weinor | 📅 2026-11-28
+👤 SappyEddie | 📅 2026-11-29
 
-This simple mod makes climbing ladders and vines much faster!
+Gives any Figura avatar bone named 'dynlight_' a real dynamic light, powered by LambDynamicLights.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/fasterclimbing/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/fasterclimbing}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/figura-dynamic-light-bone/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/figura-dynamic-light-bone}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/iOlsDIQx/2d8b241dac522d897a4583b035a4bd765785ab71.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/luIt8aWe/cfd6144ed17b8e3e2090008d55d1ad920455c44e.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Numismatic Reforged Bounties (Numismatic Overhaul Reforged Again" event="url{https://modrinth.com/mod/numismatic-reforged-bounties-numismatic-overhaul-reforged-again}"
+...button-text text="Packs" event="url{https://modrinth.com/mod/packs}"
 
-👤 DevDyna | 📅 2026-11-28
+👤 Flxme | 📅 2026-11-29
 
-Replace Bountiful trades with Numismatic Overhaul Reforged Again Coins (support other forks)
+Discover and apply thousands of texture packs across any Minecraft version, right in game.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/numismatic-reforged-bounties-numismatic-overhaul-reforged-again/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/numismatic-reforged-bounties-numismatic-overhaul-reforged-again}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/packs/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/packs}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/T3ux3qXE/34658a5eaed31631b1f3f12a89ee21c7e0e1b0bc_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/z2kep2rK/e3ced57630f0918ce5c04e630d823d671cab4e6a_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Fireball Fight Utils" event="url{https://modrinth.com/mod/fireball-fight-utils}"
+...button-text text="Healthy Diet" event="url{https://modrinth.com/mod/healthy-diet}"
 
-👤 Flxme | 📅 2026-11-28
+👤 XioYim | 📅 2026-11-29
 
-Utility mods for Fireball Fight on Minemen Club.
+A nutrition tracking mod that encourages dietary variety
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/fireball-fight-utils/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/fireball-fight-utils}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/healthy-diet/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/healthy-diet}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ILKmbOMr/b013c825a7c021f9d1ba316db9757f5d9eceed9a_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/iZXfn3H6/1b6eaa967caf2a590b5db5a369ab5aa783b61ab1.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Doomscroll" event="url{https://modrinth.com/mod/doomscrolling}"
+...button-text text="MCCI Tweaks" event="url{https://modrinth.com/mod/mcci-tweaks}"
 
-👤 Flxme | 📅 2026-11-28
+👤 grover.dev | 📅 2026-11-28
 
-Watch YouTube Shorts right inside Minecraft. Drag, resize, and scroll without leaving the game.
+Client-side quality of life tweaks for MCC Island. The mod aims to add features to MCCI that are not
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/doomscrolling/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/doomscrolling}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mcci-tweaks/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mcci-tweaks}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/eE9eJQ9A/e689dd100056ce8c9d0610dd8b17dc26aaa32770_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/90buddZu/804de951d64c267d7c2a0030691ab4619f21c776_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Let It Walk! - Propulsion Fix" event="url{https://modrinth.com/mod/let-it-walk-propulsion-fix}"
+...button-text text="SpaceFrog's Frog Blocks" event="url{https://modrinth.com/mod/frog-blocks}"
 
-👤 KyivSec | 📅 2026-11-28
+👤 spacefrog1984 | 📅 2026-11-28
 
-Makes Sable's thrust affect walkers
+Adds 16 blocks to the game registry server-side that can be configured by players/ops to have custom
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/let-it-walk-propulsion-fix/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/let-it-walk-propulsion-fix}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/frog-blocks/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/frog-blocks}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ Makes Sable's thrust affect walkers
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Marketplace shorts](https://minecraft.wiki/Marketplace_shorts)
+📖 **Wiki 推荐**：[Education Edition 1.18.42](https://minecraft.wiki/Education_Edition_1.18.42)
 
-⏰ 更新时间：2026-11-28 19:52:10
+⏰ 更新时间：2026-11-29 06:58:51
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
