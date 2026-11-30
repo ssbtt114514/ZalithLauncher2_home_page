@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-11-29 20:20:01
+// 生成时间：2026-11-30 07:46:53
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"若能避开猛烈的欢喜，自然不会有悲痛来袭。"*
+> *"遗忘比绝望更强有力。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{若能避开猛烈的欢喜，自然不会有悲痛来袭。}"
+...button-text text="📋 复制" event="copy{遗忘比绝望更强有力。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_block_render_history%2FGold_Ore}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_block_render_history%2FTuff_Bricks}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/grGTFLLg/e0836cd63d010920fe0539146b50b00e0c2948de_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/QTHxnMGC/fa0c6eb0377a00bb5e7bb9e86f4c13d48c1d3336.jpeg" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Figura Dynamic Light Bone" event="url{https://modrinth.com/mod/figura-dynamic-light-bone}"
+...button-text text="Simple Barrels" event="url{https://modrinth.com/mod/simple-barrels}"
 
-👤 SappyEddie | 📅 2026-11-29
+👤 workshopcraft | 📅 2026-11-30
 
-Gives any Figura avatar bone named 'dynlight_' a real dynamic light, powered by LambDynamicLights.
+Updated Simple Barrels for modern minecraft
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/figura-dynamic-light-bone/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/figura-dynamic-light-bone}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/simple-barrels/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/simple-barrels}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/luIt8aWe/cfd6144ed17b8e3e2090008d55d1ad920455c44e.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Fa2cAMzP/8c2164421540f73bdf6d27c4491d780e91f1c7d9_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Packs" event="url{https://modrinth.com/mod/packs}"
+...button-text text="Shuffler" event="url{https://modrinth.com/mod/shuffler}"
 
-👤 Flxme | 📅 2026-11-29
+👤 jazzycim | 📅 2026-11-30
 
-Discover and apply thousands of texture packs across any Minecraft version, right in game.
+Randomly picks which block from your chosen hotbar slots gets placed each time you build. Toggle it 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/packs/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/packs}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shuffler/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shuffler}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/z2kep2rK/e3ced57630f0918ce5c04e630d823d671cab4e6a_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/SZ3VBamm/be8a9e92de6cc134136259fbdebdc49ce17db967_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Healthy Diet" event="url{https://modrinth.com/mod/healthy-diet}"
+...button-text text="BetterOverworld" event="url{https://modrinth.com/mod/betteroverworld}"
 
-👤 XioYim | 📅 2026-11-29
+👤 PB11 | 📅 2026-11-29
 
-A nutrition tracking mod that encourages dietary variety
+BetterOverworld expands the Minecraft Overworld with new biomes—such as the Blood Forest (featuring 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/healthy-diet/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/healthy-diet}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/betteroverworld/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/betteroverworld}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/iZXfn3H6/1b6eaa967caf2a590b5db5a369ab5aa783b61ab1.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/S154aWG3/57cd5dc3b02b804ae98057a5edd9f2dfd5dc5a01.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="MCCI Tweaks" event="url{https://modrinth.com/mod/mcci-tweaks}"
+...button-text text="Vanilla Ore Tools" event="url{https://modrinth.com/mod/vot}"
 
-👤 grover.dev | 📅 2026-11-28
+👤 MiniVitamin127Dev | 📅 2026-11-29
 
-Client-side quality of life tweaks for MCC Island. The mod aims to add features to MCCI that are not
+More Armor/Tools from Vanilla Ores/Materials
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mcci-tweaks/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mcci-tweaks}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vot/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vot}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/90buddZu/804de951d64c267d7c2a0030691ab4619f21c776_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/STQ9UjUW/044729e5e89fc9ea5637a5f11f8bfc03ab5cdaf0.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="SpaceFrog's Frog Blocks" event="url{https://modrinth.com/mod/frog-blocks}"
+...button-text text="Universal Controller" event="url{https://modrinth.com/mod/universal-controller}"
 
-👤 spacefrog1984 | 📅 2026-11-28
+👤 Gooberheads | 📅 2026-11-29
 
-Adds 16 blocks to the game registry server-side that can be configured by players/ops to have custom
+This is a lightweight mod that allows for Controller support with the GLFW framework. Detects Xbox/X
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/frog-blocks/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/frog-blocks}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/universal-controller/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/universal-controller}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ Adds 16 blocks to the game registry server-side that can be configured by player
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition block render history/Gold Ore](https://minecraft.wiki/Bedrock_Edition_block_render_history%2FGold_Ore)
+📖 **Wiki 推荐**：[Java Edition block render history/Tuff Bricks](https://minecraft.wiki/Java_Edition_block_render_history%2FTuff_Bricks)
 
-⏰ 更新时间：2026-11-29 20:20:01
+⏰ 更新时间：2026-11-30 07:46:53
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
