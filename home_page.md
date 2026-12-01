@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-11-30 07:46:53
+// 生成时间：2026-12-01 01:43:06
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"遗忘比绝望更强有力。"*
+> *"我也想杀死伤痛，让那恩怨有始有终。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{遗忘比绝望更强有力。}"
+...button-text text="📋 复制" event="copy{我也想杀死伤痛，让那恩怨有始有终。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_block_render_history%2FTuff_Bricks}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_non-mob_entity_render_history%2FMinecart_with_Furnace}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,83 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/QTHxnMGC/fa0c6eb0377a00bb5e7bb9e86f4c13d48c1d3336.jpeg" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Vb7ONbBa/2e81f3b6150d8ea59e4ab2a6b09f8b3e50472c42.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Simple Barrels" event="url{https://modrinth.com/mod/simple-barrels}"
+...button-text text="Corrupted Weapons" event="url{https://modrinth.com/mod/corrupted-weapons}"
 
-👤 workshopcraft | 📅 2026-11-30
+👤 bulbasaur4gamer2 | 📅 2026-12-01
 
-Updated Simple Barrels for modern minecraft
+This Mod adds a new command /corruption <player> <type>
+which gives abilities to certain weapons
+Lig
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/simple-barrels/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/simple-barrels}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/corrupted-weapons/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/corrupted-weapons}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Fa2cAMzP/8c2164421540f73bdf6d27c4491d780e91f1c7d9_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/7hhG7HyT/7a39296e0e4b682b7f89f9ad94b7b3cccccdf60a_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Shuffler" event="url{https://modrinth.com/mod/shuffler}"
+...button-text text="Swinging Signs" event="url{https://modrinth.com/mod/swinging-signs}"
 
-👤 jazzycim | 📅 2026-11-30
+👤 Daniel3032 | 📅 2026-12-01
 
-Randomly picks which block from your chosen hotbar slots gets placed each time you build. Toggle it 
+Client-side physics: vanilla hanging signs swing when you walk into them.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shuffler/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shuffler}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/swinging-signs/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/swinging-signs}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/SZ3VBamm/be8a9e92de6cc134136259fbdebdc49ce17db967_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/DoqDjb8e/8319b2218f08983ff9707de1a1cebf2db0a1ffaf_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="BetterOverworld" event="url{https://modrinth.com/mod/betteroverworld}"
+...button-text text="Crystal Spikes" event="url{https://modrinth.com/mod/crystal-spikes}"
 
-👤 PB11 | 📅 2026-11-29
+👤 Davemane42 | 📅 2026-12-01
 
-BetterOverworld expands the Minecraft Overworld with new biomes—such as the Blood Forest (featuring 
+highly configurable, datapack-driven crystal spike worldgen feature with geode-style block providers
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/betteroverworld/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/betteroverworld}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/crystal-spikes/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/crystal-spikes}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/S154aWG3/57cd5dc3b02b804ae98057a5edd9f2dfd5dc5a01.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/wMnb4IAV/e4635f56f89ff155acb454ad4c9eb268f6925386_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Vanilla Ore Tools" event="url{https://modrinth.com/mod/vot}"
+...button-text text="Dyed Wood" event="url{https://modrinth.com/mod/dyedwood}"
 
-👤 MiniVitamin127Dev | 📅 2026-11-29
+👤 DINOxANAS | 📅 2026-12-01
 
-More Armor/Tools from Vanilla Ores/Materials
+Every wood. Every color. 2,912 blocks that craft with one dye and behave like vanilla.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vot/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vot}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dyedwood/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dyedwood}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/STQ9UjUW/044729e5e89fc9ea5637a5f11f8bfc03ab5cdaf0.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/30ygtAeR/0e0328dd5c55f7fe352085c7a2cf26c5d4cde2d9_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Universal Controller" event="url{https://modrinth.com/mod/universal-controller}"
+...button-text text="Sable Fluid Rules" event="url{https://modrinth.com/mod/sable-fluid-rules}"
 
-👤 Gooberheads | 📅 2026-11-29
+👤 Davemane42 | 📅 2026-12-01
 
-This is a lightweight mod that allows for Controller support with the GLFW framework. Detects Xbox/X
+Tweaks how Sable and Create interact with fluids.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/universal-controller/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/universal-controller}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sable-fluid-rules/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sable-fluid-rules}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +175,14 @@ This is a lightweight mod that allows for Controller support with the GLFW frame
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：滑移中的斯凯岛
-© 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)
+🖼️ 壁纸：帝企鹅的家园
+© 帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition block render history/Tuff Bricks](https://minecraft.wiki/Java_Edition_block_render_history%2FTuff_Bricks)
+📖 **Wiki 推荐**：[Java Edition non-mob entity render history/Minecart with Furnace](https://minecraft.wiki/Java_Edition_non-mob_entity_render_history%2FMinecart_with_Furnace)
 
-⏰ 更新时间：2026-11-30 07:46:53
+⏰ 更新时间：2026-12-01 01:43:06
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
