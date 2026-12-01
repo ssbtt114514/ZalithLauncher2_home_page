@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-01 01:43:06
+// 生成时间：2026-12-01 22:25:27
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"我也想杀死伤痛，让那恩怨有始有终。"*
+> *"你害怕的每一个鬼都是别人朝思暮想却无法见到的人。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{我也想杀死伤痛，让那恩怨有始有终。}"
+...button-text text="📋 复制" event="copy{你害怕的每一个鬼都是别人朝思暮想却无法见到的人。}"
 ...row-end
 ...column-end
 ...card-end
@@ -32,7 +32,7 @@
 ...card-start title="📦 Minecraft 版本" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(6) horizontal=Start
 **最新正式版**: 26.3
-**最新快照**: 26.4-pre-2
+**最新快照**: 26.4-pre-3
 
 近期版本：
 - **26.3** (2026-09-15)
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_non-mob_entity_render_history%2FMinecart_with_Furnace}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Social_interactions}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,83 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Vb7ONbBa/2e81f3b6150d8ea59e4ab2a6b09f8b3e50472c42.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/9a9yEKRr/dfe53f338ad6a4a65167d192117755bc7ab47d77.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Corrupted Weapons" event="url{https://modrinth.com/mod/corrupted-weapons}"
+...button-text text="XP Ore" event="url{https://modrinth.com/mod/xp-ore}"
 
-👤 bulbasaur4gamer2 | 📅 2026-12-01
+👤 Galaxy_Noxus | 📅 2026-12-01
 
-This Mod adds a new command /corruption <player> <type>
-which gives abilities to certain weapons
-Lig
+Adds the Experience Ore, a block that releases experience points when mined. Affected by Fortune Enc
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/corrupted-weapons/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/corrupted-weapons}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/xp-ore/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/xp-ore}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/7hhG7HyT/7a39296e0e4b682b7f89f9ad94b7b3cccccdf60a_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/PrSoF3F7/6f9301f166fd904fa885c4218c8a9ca85e7c1f63_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Swinging Signs" event="url{https://modrinth.com/mod/swinging-signs}"
+...button-text text="[SSCL] Smile's Simple Config Library" event="url{https://modrinth.com/mod/sscl}"
 
-👤 Daniel3032 | 📅 2026-12-01
+👤 SmileLulz | 📅 2026-12-01
 
-Client-side physics: vanilla hanging signs swing when you walk into them.
+📚 A simple toml config library for my mods
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/swinging-signs/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/swinging-signs}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sscl/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sscl}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/DoqDjb8e/8319b2218f08983ff9707de1a1cebf2db0a1ffaf_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/w5RYbI3w/fa7e021a4f8eedd8e1f031150382ac49021089f6_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Crystal Spikes" event="url{https://modrinth.com/mod/crystal-spikes}"
+...button-text text="Mana and Artifice - More Structures" event="url{https://modrinth.com/mod/mana-and-artifice-more-structures}"
 
-👤 Davemane42 | 📅 2026-12-01
+👤 mattyd1977 | 📅 2026-12-01
 
-highly configurable, datapack-driven crystal spike worldgen feature with geode-style block providers
+Adds more MnA structures to the game. Currently there are 33 structures and council, undead and fey 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/crystal-spikes/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/crystal-spikes}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mana-and-artifice-more-structures/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mana-and-artifice-more-structures}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/wMnb4IAV/e4635f56f89ff155acb454ad4c9eb268f6925386_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/6KLMDe15/e2feb4025a48eeaebbc555d98fd652bfca0325e8_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dyed Wood" event="url{https://modrinth.com/mod/dyedwood}"
+...button-text text="ReisenMatica" event="url{https://modrinth.com/mod/reisenmatica}"
 
-👤 DINOxANAS | 📅 2026-12-01
+👤 Hhh_sni88839 | 📅 2026-12-01
 
-Every wood. Every color. 2,912 blocks that craft with one dye and behave like vanilla.
+Schematic mod for Beta 1.7.3(Babric), basically just copying and loading schems like projection on p
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dyedwood/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dyedwood}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/reisenmatica/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/reisenmatica}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/30ygtAeR/0e0328dd5c55f7fe352085c7a2cf26c5d4cde2d9_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/wL4lAfU7/9c12e015f3bc999fcf36875fa75c4b7b80d3d6b1_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Sable Fluid Rules" event="url{https://modrinth.com/mod/sable-fluid-rules}"
+...button-text text="Flying Carpet" event="url{https://modrinth.com/mod/flying-carpet}"
 
-👤 Davemane42 | 📅 2026-12-01
+👤 darkstarworks | 📅 2026-12-01
 
-Tweaks how Sable and Create interact with fluids.
+Turn Cushions into Flying Carpets
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sable-fluid-rules/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sable-fluid-rules}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/flying-carpet/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/flying-carpet}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -175,14 +173,14 @@ Tweaks how Sable and Create interact with fluids.
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：帝企鹅的家园
-© 帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)
+🖼️ 壁纸：瓦莱塔的黎明
+© 瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition non-mob entity render history/Minecart with Furnace](https://minecraft.wiki/Java_Edition_non-mob_entity_render_history%2FMinecart_with_Furnace)
+📖 **Wiki 推荐**：[Social interactions](https://minecraft.wiki/Social_interactions)
 
-⏰ 更新时间：2026-12-01 01:43:06
+⏰ 更新时间：2026-12-01 22:25:27
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
