@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-01 22:25:27
+// 生成时间：2026-12-02 21:15:34
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"你害怕的每一个鬼都是别人朝思暮想却无法见到的人。"*
+> *"高山仰止，景行行止。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{你害怕的每一个鬼都是别人朝思暮想却无法见到的人。}"
+...button-text text="📋 复制" event="copy{高山仰止，景行行止。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Social_interactions}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_item_texture_history%2FBirch_Boat_with_Chest}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/9a9yEKRr/dfe53f338ad6a4a65167d192117755bc7ab47d77.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/on247LTW/f51cc9d97a0adf757e7b05605deaf8e461d1f81b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="XP Ore" event="url{https://modrinth.com/mod/xp-ore}"
+...button-text text="AI agent connecter" event="url{https://modrinth.com/mod/ai-agent-connecter}"
 
-👤 Galaxy_Noxus | 📅 2026-12-01
+👤 KILLA_333 | 📅 2026-12-02
 
-Adds the Experience Ore, a block that releases experience points when mined. Affected by Fortune Enc
+Ya can add the AI agent ztraight into Minecraft (without an API — if ya model'z local, but that ain'
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/xp-ore/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/xp-ore}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ai-agent-connecter/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ai-agent-connecter}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/PrSoF3F7/6f9301f166fd904fa885c4218c8a9ca85e7c1f63_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/4Mnv8UCu/aef53d14850727abc730a84a3b4d98d763174cb5_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="[SSCL] Smile's Simple Config Library" event="url{https://modrinth.com/mod/sscl}"
+...button-text text="Elemental Familiars" event="url{https://modrinth.com/mod/elemental-familiars}"
 
-👤 SmileLulz | 📅 2026-12-01
+👤 marmuez2001 | 📅 2026-12-02
 
-📚 A simple toml config library for my mods
+Awaken fire, water, wind and earth elementals with a ritual, store them in a gauntlet and summon the
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sscl/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sscl}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/elemental-familiars/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/elemental-familiars}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/w5RYbI3w/fa7e021a4f8eedd8e1f031150382ac49021089f6_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/JbXlgeB0/c144f0c1d89b651fd28098f3893ff259141a212b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Mana and Artifice - More Structures" event="url{https://modrinth.com/mod/mana-and-artifice-more-structures}"
+...button-text text="SlugToy" event="url{https://modrinth.com/mod/slugtoy}"
 
-👤 mattyd1977 | 📅 2026-12-01
+👤 redx37 | 📅 2026-12-02
 
-Adds more MnA structures to the game. Currently there are 33 structures and council, undead and fey 
+An addon for Legends of Slugterra that adds placeable Slug Toys slugs play with to gain trust.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mana-and-artifice-more-structures/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mana-and-artifice-more-structures}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/slugtoy/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/slugtoy}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/6KLMDe15/e2feb4025a48eeaebbc555d98fd652bfca0325e8_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/cQNdBYYT/6ec33b3b25c7f17a15a728b743eec8fb516ef2d6_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="ReisenMatica" event="url{https://modrinth.com/mod/reisenmatica}"
+...button-text text="Time Shift" event="url{https://modrinth.com/mod/timeshifter}"
 
-👤 Hhh_sni88839 | 📅 2026-12-01
+👤 Hearts | 📅 2026-12-02
 
-Schematic mod for Beta 1.7.3(Babric), basically just copying and loading schems like projection on p
+This project allows you to quickly view the last minute of gameplay of your session with a single bu
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/reisenmatica/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/reisenmatica}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/timeshifter/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/timeshifter}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/wL4lAfU7/9c12e015f3bc999fcf36875fa75c4b7b80d3d6b1_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/6KiSqjXt/5f63cfdc25a185d02d4e2e7be2dddcf8d6ba337f.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Flying Carpet" event="url{https://modrinth.com/mod/flying-carpet}"
+...button-text text="Monsters & Metals" event="url{https://modrinth.com/mod/monsters-and-metals}"
 
-👤 darkstarworks | 📅 2026-12-01
+👤 MysticPoodleLexi | 📅 2026-12-02
 
-Turn Cushions into Flying Carpets
+A Minecraft mod that adds many new metals as well as a new dimension with 20+ new mobs with custom w
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/flying-carpet/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/flying-carpet}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/monsters-and-metals/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/monsters-and-metals}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Turn Cushions into Flying Carpets
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：瓦莱塔的黎明
-© 瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)
+🖼️ 壁纸：扎根历史
+© 拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Social interactions](https://minecraft.wiki/Social_interactions)
+📖 **Wiki 推荐**：[Bedrock Edition item texture history/Birch Boat with Chest](https://minecraft.wiki/Bedrock_Edition_item_texture_history%2FBirch_Boat_with_Chest)
 
-⏰ 更新时间：2026-12-01 22:25:27
+⏰ 更新时间：2026-12-02 21:15:34
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
