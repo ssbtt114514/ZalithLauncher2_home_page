@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-04 00:50:10
+// 生成时间：2026-12-04 13:51:37
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"一个细胞里，却分裂出了两种截然不同的命运。"*
+> *"放过一场烟花，从此燃尽我一生芳华。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{一个细胞里，却分裂出了两种截然不同的命运。}"
+...button-text text="📋 复制" event="copy{放过一场烟花，从此燃尽我一生芳华。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Moss_Carpet}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/The_Human_Eye}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,83 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/UcroN4fZ/5e195552c457bc41df50138dc7c3fb3dfd8130e7_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/zta7TDEg/ca503040485b612b3831382d4eb6bc642b3e9b41.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Pym" event="url{https://modrinth.com/mod/pym}"
+...button-text text="AnimLib" event="url{https://modrinth.com/mod/animlib}"
 
-👤 misterblusky | 📅 2026-12-04
+👤 holydev | 📅 2026-12-04
 
-A library for other mods to scale sublevels safely. For Create: Pocket Sized
+Library for smooth GUI animation
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/pym/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/pym}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/animlib/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/animlib}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/WrBTQcMb/f9990415e6d914c582ea3462c976293892da00ff.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/UKJWYxrw/3945c119c768a29027d00bd223125992f12bca5a_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="No Starry Drunkenness" event="url{https://modrinth.com/mod/no-starry-drunkenness}"
+...button-text text="Create: Air Quality" event="url{https://modrinth.com/mod/create-air-quality}"
 
-👤 Hqallx | 📅 2026-12-04
+👤 SyKoSoFi | 📅 2026-12-04
 
-This mod prevents you from being affected by the Starry Drunkenness effect after eating the Celestia
+A create addon that adds air quality, pollution souces, and air purifiers to your world!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/no-starry-drunkenness/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/no-starry-drunkenness}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-air-quality/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-air-quality}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/iSkMDYZ6/5ed7787c1feac2e937923fc4ead9d3fd94b912a3_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/fhh8bEQn/dfd69ca88a44a0dcfe9f129a828e56ee8a9f81b4.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Sylvians Armors" event="url{https://modrinth.com/mod/sylvians-armors}"
+...button-text text="Control Freak" event="url{https://modrinth.com/mod/control-freak}"
 
-👤 sylvian | 📅 2026-12-03
+👤 craisinlord | 📅 2026-12-04
 
-this mod is competible with 1.21.1 is my new mod that i made for my modpack.
-
-it adds 9 new armor se
+Finally, a good keybind mod
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sylvians-armors/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sylvians-armors}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/control-freak/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/control-freak}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/eYHhkLtP/65957e101ad835d8e0817b6806f7f3ba17329f46_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/DROJCr2s/c5eacb9e01f7e607252da5c789c9e0f181cd6e30_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Terra-mirabilis" event="url{https://modrinth.com/mod/terra-mirabilis}"
+...button-text text="Heimlich" event="url{https://modrinth.com/mod/heimlich}"
 
-👤 shartl | 📅 2026-12-03
+👤 craisinlord | 📅 2026-12-04
 
-Overworld reimagined: colossal mountains, huge biomes, volcanoes, sky isles and Wonders of the World
+When the game chokes on loading chunks, it performs quick upward thrusts on the diaphragm
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/terra-mirabilis/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/terra-mirabilis}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/heimlich/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/heimlich}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/1CBsZrva/c87444657bf04b4a2b8beb03c1154e3257707426_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ob5oWIOl/831af47ed9f2f5d1d33763d645ba5cbec107e9a4.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="F3Tweaks" event="url{https://modrinth.com/mod/f3tweaks}"
+...button-text text="Integrated Inventory Pets" event="url{https://modrinth.com/mod/integrated-inventory-pets}"
 
-👤 ItsMeLegend_ | 📅 2026-12-03
+👤 craisinlord | 📅 2026-12-04
 
-A clean and fully customizable F3 debug screen with Nether coordinate conversion and more useful fea
+Adds new pets and overhauls the existing ones!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/f3tweaks/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/f3tweaks}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/integrated-inventory-pets/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/integrated-inventory-pets}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -180,9 +178,9 @@ A clean and fully customizable F3 debug screen with Nether coordinate conversion
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Moss Carpet](https://minecraft.wiki/Moss_Carpet)
+📖 **Wiki 推荐**：[The Human Eye](https://minecraft.wiki/The_Human_Eye)
 
-⏰ 更新时间：2026-12-04 00:50:10
+⏰ 更新时间：2026-12-04 13:51:37
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
