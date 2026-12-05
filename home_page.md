@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-05 07:18:08
+// 生成时间：2026-12-05 20:16:04
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"当时明月在，曾照彩云归。"*
+> *"今夜月明人尽望，不知秋思落谁家。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{当时明月在，曾照彩云归。}"
+...button-text text="📋 复制" event="copy{今夜月明人尽望，不知秋思落谁家。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Nintendo_Switch_Edition_1.0.14}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecraft_Sticker_Pack}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -66,6 +66,38 @@
 // --- 🧩 Modrinth 最新模组 ---
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
+...row-start horizontal=spacedBy(8) vertical=Center
+...image url="https://cdn.modrinth.com/data/6bynm2Hc/5e09e0edffb998810fe5e7e560fef902084250d4_96.webp" width=40dp shape=8dp
+...column-start vertical=spacedBy(4)
+...button-text text="Ruined Ice Caves" event="url{https://modrinth.com/mod/ruined-ice-caves}"
+
+👤 Knarfy | 📅 2026-12-05
+
+This project adds new features for Minecraft's 26.4 update based on viewer comments from Knarfy's Yo
+
+...row-start horizontal=spacedBy(8)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ruined-ice-caves/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ruined-ice-caves}" weight=(1)
+...row-end
+...column-end
+...row-end
+
+...row-start horizontal=spacedBy(8) vertical=Center
+...image url="https://cdn.modrinth.com/data/xMmkItAh/66b7dc55a73bd1a84977e98b3f7b1a0bd24e7c4d_96.webp" width=40dp shape=8dp
+...column-start vertical=spacedBy(4)
+...button-text text="Cozy Christmas" event="url{https://modrinth.com/mod/cozy-christmas}"
+
+👤 SparkFruits | 📅 2026-12-05
+
+A festive Minecraft expansion.
+
+...row-start horizontal=spacedBy(8)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cozy-christmas/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cozy-christmas}" weight=(1)
+...row-end
+...column-end
+...row-end
+
 ...row-start horizontal=spacedBy(8) vertical=Center
 ...image url="https://cdn.modrinth.com/data/1IxL1QzA/a8f277723fee01d87834a0ec4c52fbb61e7edb2a_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
@@ -114,38 +146,6 @@ The Quiet Below is a Minecraft roleplay campaign built on Chronicle Core. A Reli
 ...column-end
 ...row-end
 
-...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/66tRTmnX/8f951f99b55cff58952d6e84b50f2fd0f7a9d8dc.png" width=40dp shape=8dp
-...column-start vertical=spacedBy(4)
-...button-text text="Feeding Trough" event="url{https://modrinth.com/mod/feeding-trough}"
-
-👤 sltworld | 📅 2026-12-05
-
-Automatically feed and breed animals.
-
-...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/feeding-trough/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/feeding-trough}" weight=(1)
-...row-end
-...column-end
-...row-end
-
-...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/1SOtskdv/1a25f739f7e71783b6aa49421726304929ba0d74.png" width=40dp shape=8dp
-...column-start vertical=spacedBy(4)
-...button-text text="BigPearl" event="url{https://modrinth.com/mod/bigpearl}"
-
-👤 ANARCHICZNY_2 | 📅 2026-12-05
-
-Big Pearl is a powerful client-side Fabric mod designed to make thrown Ender Pearls impossible to lo
-
-...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bigpearl/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bigpearl}" weight=(1)
-...row-end
-...column-end
-...row-end
-
 ...row-start horizontal=spacedBy(8)
 ...button text="📥 访问 Modrinth" event="url{https://modrinth.com/mods}" weight=(1)
 ...row-end
@@ -173,14 +173,14 @@ Big Pearl is a powerful client-side Fabric mod designed to make thrown Ender Pea
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：水岸边的生命
-© 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
+🖼️ 壁纸：童话般的全景
+© 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Nintendo Switch Edition 1.0.14](https://minecraft.wiki/Nintendo_Switch_Edition_1.0.14)
+📖 **Wiki 推荐**：[Minecraft Sticker Pack](https://minecraft.wiki/Minecraft_Sticker_Pack)
 
-⏰ 更新时间：2026-12-05 07:18:08
+⏰ 更新时间：2026-12-05 20:16:04
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
