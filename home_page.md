@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-04 13:51:37
+// 生成时间：2026-12-05 07:18:08
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"放过一场烟花，从此燃尽我一生芳华。"*
+> *"当时明月在，曾照彩云归。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{放过一场烟花，从此燃尽我一生芳华。}"
+...button-text text="📋 复制" event="copy{当时明月在，曾照彩云归。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/The_Human_Eye}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Nintendo_Switch_Edition_1.0.14}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/zta7TDEg/ca503040485b612b3831382d4eb6bc642b3e9b41.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/1IxL1QzA/a8f277723fee01d87834a0ec4c52fbb61e7edb2a_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="AnimLib" event="url{https://modrinth.com/mod/animlib}"
+...button-text text="Chronicle" event="url{https://modrinth.com/mod/chronicles}"
 
-👤 holydev | 📅 2026-12-04
+👤 WouterB | 📅 2026-12-05
 
-Library for smooth GUI animation
+Chronicle is a framework for Minecraft roleplay campaigns. It brings session controls, character rol
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/animlib/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/animlib}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/chronicles/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/chronicles}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/UKJWYxrw/3945c119c768a29027d00bd223125992f12bca5a_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/v5JvTWLU/80fdc935cb452a0dbe98b8c4d62ca0edc3837ee9_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Create: Air Quality" event="url{https://modrinth.com/mod/create-air-quality}"
+...button-text text="The Last Council" event="url{https://modrinth.com/mod/the-last-council}"
 
-👤 SyKoSoFi | 📅 2026-12-04
+👤 WouterB | 📅 2026-12-05
 
-A create addon that adds air quality, pollution souces, and air purifiers to your world!
+The Last Council is a multiplayer political roleplay campaign built on Chronicle Core. Players repre
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-air-quality/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-air-quality}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/the-last-council/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/the-last-council}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/fhh8bEQn/dfd69ca88a44a0dcfe9f129a828e56ee8a9f81b4.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/WY31WZ6A/9ae995ab2076feedc2a245035a78c7952c4c2096_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Control Freak" event="url{https://modrinth.com/mod/control-freak}"
+...button-text text="The Quiet Below" event="url{https://modrinth.com/mod/the-quiet-below}"
 
-👤 craisinlord | 📅 2026-12-04
+👤 WouterB | 📅 2026-12-05
 
-Finally, a good keybind mod
+The Quiet Below is a Minecraft roleplay campaign built on Chronicle Core. A Relic Heart feeds a livi
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/control-freak/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/control-freak}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/the-quiet-below/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/the-quiet-below}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/DROJCr2s/c5eacb9e01f7e607252da5c789c9e0f181cd6e30_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/66tRTmnX/8f951f99b55cff58952d6e84b50f2fd0f7a9d8dc.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Heimlich" event="url{https://modrinth.com/mod/heimlich}"
+...button-text text="Feeding Trough" event="url{https://modrinth.com/mod/feeding-trough}"
 
-👤 craisinlord | 📅 2026-12-04
+👤 sltworld | 📅 2026-12-05
 
-When the game chokes on loading chunks, it performs quick upward thrusts on the diaphragm
+Automatically feed and breed animals.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/heimlich/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/heimlich}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/feeding-trough/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/feeding-trough}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ob5oWIOl/831af47ed9f2f5d1d33763d645ba5cbec107e9a4.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/1SOtskdv/1a25f739f7e71783b6aa49421726304929ba0d74.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Integrated Inventory Pets" event="url{https://modrinth.com/mod/integrated-inventory-pets}"
+...button-text text="BigPearl" event="url{https://modrinth.com/mod/bigpearl}"
 
-👤 craisinlord | 📅 2026-12-04
+👤 ANARCHICZNY_2 | 📅 2026-12-05
 
-Adds new pets and overhauls the existing ones!
+Big Pearl is a powerful client-side Fabric mod designed to make thrown Ender Pearls impossible to lo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/integrated-inventory-pets/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/integrated-inventory-pets}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bigpearl/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bigpearl}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Adds new pets and overhauls the existing ones!
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：让野外的斑点身影长存
-© 雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)
+🖼️ 壁纸：水岸边的生命
+© 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[The Human Eye](https://minecraft.wiki/The_Human_Eye)
+📖 **Wiki 推荐**：[Nintendo Switch Edition 1.0.14](https://minecraft.wiki/Nintendo_Switch_Edition_1.0.14)
 
-⏰ 更新时间：2026-12-04 13:51:37
+⏰ 更新时间：2026-12-05 07:18:08
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
