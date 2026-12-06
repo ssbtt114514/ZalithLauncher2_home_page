@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-05 20:16:04
+// 生成时间：2026-12-06 07:04:43
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"今夜月明人尽望，不知秋思落谁家。"*
+> *"流淌的命运之河的终点，也许在这一刻就被决定好了。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{今夜月明人尽望，不知秋思落谁家。}"
+...button-text text="📋 复制" event="copy{流淌的命运之河的终点，也许在这一刻就被决定好了。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecraft_Sticker_Pack}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Data_component_format%2Frepairable}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/6bynm2Hc/5e09e0edffb998810fe5e7e560fef902084250d4_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/FJmnA0O2/770ecec7745a5ab06b90acdd2ff375e19fa12579_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Ruined Ice Caves" event="url{https://modrinth.com/mod/ruined-ice-caves}"
+...button-text text="Doorbreaker" event="url{https://modrinth.com/mod/doorbreaker}"
 
-👤 Knarfy | 📅 2026-12-05
+👤 whiteYT | 📅 2026-12-06
 
-This project adds new features for Minecraft's 26.4 update based on viewer comments from Knarfy's Yo
+Mod for breaking down doors and hatches
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ruined-ice-caves/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ruined-ice-caves}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/doorbreaker/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/doorbreaker}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/xMmkItAh/66b7dc55a73bd1a84977e98b3f7b1a0bd24e7c4d_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/SqjZ2oEM/83ae65d214022edf1889ee8de0cf6662cf9bc387.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Cozy Christmas" event="url{https://modrinth.com/mod/cozy-christmas}"
+...button-text text="Glowing Teammates" event="url{https://modrinth.com/mod/glowing-teammates}"
 
-👤 SparkFruits | 📅 2026-12-05
+👤 samsmodsmc | 📅 2026-12-06
 
-A festive Minecraft expansion.
+TeamGlow is a lightweight visual utility mod that highlights teammates with glowing outlines.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cozy-christmas/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cozy-christmas}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/glowing-teammates/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/glowing-teammates}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/1IxL1QzA/a8f277723fee01d87834a0ec4c52fbb61e7edb2a_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/YQfNUZZ2/49282c1d7d070dc1a2459aec2c47404cb4a4443e_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Chronicle" event="url{https://modrinth.com/mod/chronicles}"
+...button-text text="Standing on Air" event="url{https://modrinth.com/mod/standing-on-air}"
 
-👤 WouterB | 📅 2026-12-05
+👤 syrupderg | 📅 2026-12-05
 
-Chronicle is a framework for Minecraft roleplay campaigns. It brings session controls, character rol
+Fixes 'Player standing on air - force-sending blocks below' message or MC-311727, checks support blo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/chronicles/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/chronicles}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/standing-on-air/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/standing-on-air}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/v5JvTWLU/80fdc935cb452a0dbe98b8c4d62ca0edc3837ee9_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/iOwHzsM6/92a39dd2400b4cd904e429b682e14f02bb68148f_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="The Last Council" event="url{https://modrinth.com/mod/the-last-council}"
+...button-text text="Just Metal" event="url{https://modrinth.com/mod/just-metal}"
 
-👤 WouterB | 📅 2026-12-05
+👤 meolow | 📅 2026-12-05
 
-The Last Council is a multiplayer political roleplay campaign built on Chronicle Core. Players repre
+Adds dark metal blocks and ores - that's about it!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/the-last-council/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/the-last-council}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/just-metal/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/just-metal}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/WY31WZ6A/9ae995ab2076feedc2a245035a78c7952c4c2096_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/hXYQUodu/67d82410827ad29783e7cdea849dab45dd6ec0e0_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="The Quiet Below" event="url{https://modrinth.com/mod/the-quiet-below}"
+...button-text text="GSTools Weather2 Compat" event="url{https://modrinth.com/mod/gstools-weather2-compat}"
 
-👤 WouterB | 📅 2026-12-05
+👤 Ghostcrafter090 | 📅 2026-12-05
 
-The Quiet Below is a Minecraft roleplay campaign built on Chronicle Core. A Relic Heart feeds a livi
+Provides a compatibility layer between Corosus's 'Weather, Storms & Tornadoes' (weather2) and 'GSToo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/the-quiet-below/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/the-quiet-below}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/gstools-weather2-compat/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/gstools-weather2-compat}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ The Quiet Below is a Minecraft roleplay campaign built on Chronicle Core. A Reli
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Minecraft Sticker Pack](https://minecraft.wiki/Minecraft_Sticker_Pack)
+📖 **Wiki 推荐**：[Data component format/repairable](https://minecraft.wiki/Data_component_format%2Frepairable)
 
-⏰ 更新时间：2026-12-05 20:16:04
+⏰ 更新时间：2026-12-06 07:04:43
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
