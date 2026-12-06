@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-06 07:04:43
+// 生成时间：2026-12-06 20:17:22
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"流淌的命运之河的终点，也许在这一刻就被决定好了。"*
+> *"如何肯到清秋日，已带斜阳又带蝉。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{流淌的命运之河的终点，也许在这一刻就被决定好了。}"
+...button-text text="📋 复制" event="copy{如何肯到清秋日，已带斜阳又带蝉。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Data_component_format%2Frepairable}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Void_(disambiguation)}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/FJmnA0O2/770ecec7745a5ab06b90acdd2ff375e19fa12579_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/m8sbA4GS/4723b0a6c5f695681c9f620ca83231a188eb8265_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Doorbreaker" event="url{https://modrinth.com/mod/doorbreaker}"
+...button-text text="RedFox's Elytra Trinket" event="url{https://modrinth.com/mod/redfox-elytra-trinket}"
 
-👤 whiteYT | 📅 2026-12-06
+👤 de_rednax | 📅 2026-12-06
 
-Mod for breaking down doors and hatches
+This mod is a fork of the Elytra Trinket Updated Mod (which I updated for my minecraft server).
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/doorbreaker/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/doorbreaker}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/redfox-elytra-trinket/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/redfox-elytra-trinket}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/SqjZ2oEM/83ae65d214022edf1889ee8de0cf6662cf9bc387.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/uaKt7mny/de1cc05fb3bb388646bd8cb26edff42763c0a57b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Glowing Teammates" event="url{https://modrinth.com/mod/glowing-teammates}"
+...button-text text="Drone RC Weapons & More" event="url{https://modrinth.com/mod/drone-rc-weapons-more}"
 
-👤 samsmodsmc | 📅 2026-12-06
+👤 McKnoxit | 📅 2026-12-06
 
-TeamGlow is a lightweight visual utility mod that highlights teammates with glowing outlines.
+Build Drones Connect them with Weapons Or use Them To Spy or for Logistic!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/glowing-teammates/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/glowing-teammates}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/drone-rc-weapons-more/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/drone-rc-weapons-more}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/YQfNUZZ2/49282c1d7d070dc1a2459aec2c47404cb4a4443e_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/gnSYP29H/e473b6789162c4257182ab509276fcd30c82bba9_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Standing on Air" event="url{https://modrinth.com/mod/standing-on-air}"
+...button-text text="Tensura Size Scaling" event="url{https://modrinth.com/mod/tensura-size-scaling}"
 
-👤 syrupderg | 📅 2026-12-05
+👤 Varamos | 📅 2026-12-06
 
-Fixes 'Player standing on air - force-sending blocks below' message or MC-311727, checks support blo
+Synchronizes the size scaling of the Tensura mod with Pehkui and fixes camera and eye-level errors.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/standing-on-air/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/standing-on-air}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/tensura-size-scaling/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/tensura-size-scaling}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/iOwHzsM6/92a39dd2400b4cd904e429b682e14f02bb68148f_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/aRO1C0X1/bf4cf38c2db3b3912bd7431cc84a2d66aa6243ec_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Just Metal" event="url{https://modrinth.com/mod/just-metal}"
+...button-text text="Villager Inspector" event="url{https://modrinth.com/mod/villagerinspector}"
 
-👤 meolow | 📅 2026-12-05
+👤 Flowingday16 | 📅 2026-12-06
 
-Adds dark metal blocks and ores - that's about it!
+A standalone Fabric mod to easily diagnose villager status: trading restock cooldowns, workstation &
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/just-metal/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/just-metal}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/villagerinspector/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/villagerinspector}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/hXYQUodu/67d82410827ad29783e7cdea849dab45dd6ec0e0_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/hRT19d7o/8d5b83530c952948bf299f11b84629784581a179.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="GSTools Weather2 Compat" event="url{https://modrinth.com/mod/gstools-weather2-compat}"
+...button-text text="Machine Metrics" event="url{https://modrinth.com/mod/machine-metrics}"
 
-👤 Ghostcrafter090 | 📅 2026-12-05
+👤 alikuxac | 📅 2026-12-06
 
-Provides a compatibility layer between Corosus's 'Weather, Storms & Tornadoes' (weather2) and 'GSToo
+A lightweight, high-performance telemetry and diagnostics HUD for industrial machines.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/gstools-weather2-compat/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/gstools-weather2-compat}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/machine-metrics/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/machine-metrics}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Provides a compatibility layer between Corosus's 'Weather, Storms & Tornadoes' (
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：童话般的全景
-© 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)
+🖼️ 壁纸：冬日的静谧雪境
+© 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Data component format/repairable](https://minecraft.wiki/Data_component_format%2Frepairable)
+📖 **Wiki 推荐**：[Void (disambiguation)](https://minecraft.wiki/Void_(disambiguation))
 
-⏰ 更新时间：2026-12-06 07:04:43
+⏰ 更新时间：2026-12-06 20:17:22
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
