@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-06 20:17:22
+// 生成时间：2026-12-07 07:41:47
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"如何肯到清秋日，已带斜阳又带蝉。"*
+> *"我从来不用void，都是用int，不返回点啥总觉得不自在。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{如何肯到清秋日，已带斜阳又带蝉。}"
+...button-text text="📋 复制" event="copy{我从来不用void，都是用int，不返回点啥总觉得不自在。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Void_(disambiguation)}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Enchantment%2FLevels}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/m8sbA4GS/4723b0a6c5f695681c9f620ca83231a188eb8265_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/hxbH4GPT/b3f9e1f41badc0c65188b9bf83ae0e1381ca8bc0.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="RedFox's Elytra Trinket" event="url{https://modrinth.com/mod/redfox-elytra-trinket}"
+...button-text text="Let's Do, Cobblemon! - Farm & Charm/Bakery Compat" event="url{https://modrinth.com/mod/letsdo-cobblemon-compat}"
 
-👤 de_rednax | 📅 2026-12-06
+👤 nedstool | 📅 2026-12-07
 
-This mod is a fork of the Elytra Trinket Updated Mod (which I updated for my minecraft server).
+Adds recipes for compat and consistency between [Let's Do] F&C, Bakery and Cobblemon!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/redfox-elytra-trinket/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/redfox-elytra-trinket}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/letsdo-cobblemon-compat/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/letsdo-cobblemon-compat}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/uaKt7mny/de1cc05fb3bb388646bd8cb26edff42763c0a57b_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/tLPOth0I/23bb56bddc2f0b84101882b2103f1cc4733e5ccf_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Drone RC Weapons & More" event="url{https://modrinth.com/mod/drone-rc-weapons-more}"
+...button-text text="Sun Walker" event="url{https://modrinth.com/mod/sun-walker}"
 
-👤 McKnoxit | 📅 2026-12-06
+👤 sheeps_are_u | 📅 2026-12-07
 
-Build Drones Connect them with Weapons Or use Them To Spy or for Logistic!
+A data pack for Overgrown's Origins that adds the origin Sun Walker.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/drone-rc-weapons-more/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/drone-rc-weapons-more}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sun-walker/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sun-walker}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/gnSYP29H/e473b6789162c4257182ab509276fcd30c82bba9_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/sqWBioVW/c809778e576703f3a1c5d10967756ce77d33fff7.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Tensura Size Scaling" event="url{https://modrinth.com/mod/tensura-size-scaling}"
+...button-text text="Join Messages 🗨️" event="url{https://modrinth.com/mod/join_messages}"
 
-👤 Varamos | 📅 2026-12-06
+👤 bluffcon | 📅 2026-12-07
 
-Synchronizes the size scaling of the Tensura mod with Pehkui and fixes camera and eye-level errors.
+✒️ ⟢ Simple and configurable welcome messages datapack for servers!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/tensura-size-scaling/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/tensura-size-scaling}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/join_messages/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/join_messages}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/aRO1C0X1/bf4cf38c2db3b3912bd7431cc84a2d66aa6243ec_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/rkeKL14U/2ee46adf912c6031920bd118d515517327b8d59b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Villager Inspector" event="url{https://modrinth.com/mod/villagerinspector}"
+...button-text text="Throwing Disc's" event="url{https://modrinth.com/mod/throwing-discs-theduckinblue}"
 
-👤 Flowingday16 | 📅 2026-12-06
+👤 TheDuckInBlue | 📅 2026-12-07
 
-A standalone Fabric mod to easily diagnose villager status: trading restock cooldowns, workstation &
+Adds Throwing Disc's to the game
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/villagerinspector/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/villagerinspector}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/throwing-discs-theduckinblue/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/throwing-discs-theduckinblue}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/hRT19d7o/8d5b83530c952948bf299f11b84629784581a179.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/fw81daKJ/959ddab859da27209e5ba7bc475eb3800b48ac95_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Machine Metrics" event="url{https://modrinth.com/mod/machine-metrics}"
+...button-text text="Smart Harvest" event="url{https://modrinth.com/mod/smart-harvest}"
 
-👤 alikuxac | 📅 2026-12-06
+👤 antarip | 📅 2026-12-06
 
-A lightweight, high-performance telemetry and diagnostics HUD for industrial machines.
+Right-click to harvest and replant crops instantly. Singleplayer & Server.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/machine-metrics/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/machine-metrics}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/smart-harvest/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/smart-harvest}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ A lightweight, high-performance telemetry and diagnostics HUD for industrial mac
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Void (disambiguation)](https://minecraft.wiki/Void_(disambiguation))
+📖 **Wiki 推荐**：[Enchantment/Levels](https://minecraft.wiki/Enchantment%2FLevels)
 
-⏰ 更新时间：2026-12-06 20:17:22
+⏰ 更新时间：2026-12-07 07:41:47
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
