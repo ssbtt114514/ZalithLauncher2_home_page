@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Minecraft 自定义主页
-// 生成时间：2026/12/8 05:57:49
+// 生成时间：2026/12/8 17:41:16
 // 数据来源：Minecraft Wiki | Mojang API
 // ============================================
 
@@ -29,17 +29,17 @@
 // --- 最新版本信息 ---
 ...card-start title="📦 Minecraft 版本" shape=medium contentPadding=(12)
     ...column-start vertical=spacedBy(6) horizontal=Start
-**最新正式版**: 26.3
-**最新快照**: 26.4-rc-2
+**最新正式版**: 26.4
+**最新快照**: 26.4
 
 近期版本：
+        - **26.4** (2026-12-08)
         - **26.3** (2026-09-15)
         - **26.2** (2026-06-16)
-        - **26.1.2** (2026-04-09)
 
         ...row-start horizontal=spacedBy(8)
             ...button text="📥 官方下载" event="url{https://www.minecraft.net/zh-hans/download}" weight=(1)
-            ...button text="📋 复制版本号" event="copy{26.3}" weight=(1)
+            ...button text="📋 复制版本号" event="copy{26.4}" weight=(1)
         ...row-end
     ...column-end
 ...card-end
@@ -153,7 +153,7 @@
 **Minecraft 自定义主页**
 
 🖼️ 内容来源：Minecraft Wiki
-📅 更新时间：2026/12/8 05:57:49
+📅 更新时间：2026/12/8 17:41:16
 
         ...row-start horizontal=spacedBy(12)
             ...button-text text="📖 关注作者" event="url{https://space.bilibili.com/3546377567078479}"
