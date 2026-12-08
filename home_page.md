@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-07 07:41:47
+// 生成时间：2026-12-08 01:45:48
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"我从来不用void，都是用int，不返回点啥总觉得不自在。"*
+> *"宁教我负天下人，休教天下人负我。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{我从来不用void，都是用int，不返回点啥总觉得不自在。}"
+...button-text text="📋 复制" event="copy{宁教我负天下人，休教天下人负我。}"
 ...row-end
 ...column-end
 ...card-end
@@ -32,7 +32,7 @@
 ...card-start title="📦 Minecraft 版本" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(6) horizontal=Start
 **最新正式版**: 26.3
-**最新快照**: 26.4-rc-1
+**最新快照**: 26.4-rc-2
 
 近期版本：
 - **26.3** (2026-09-15)
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Enchantment%2FLevels}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Stained_Terracotta}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/hxbH4GPT/b3f9e1f41badc0c65188b9bf83ae0e1381ca8bc0.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/2hsU1YOP/ef3229ef295dfa4503651ab9a05de5ac642eaf67_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Let's Do, Cobblemon! - Farm & Charm/Bakery Compat" event="url{https://modrinth.com/mod/letsdo-cobblemon-compat}"
+...button-text text="Enchanted Golden Apple Crafting And Achievement 附魔金苹果合成与成就" event="url{https://modrinth.com/mod/egac}"
 
-👤 nedstool | 📅 2026-12-07
+👤 LoongLy | 📅 2026-12-08
 
-Adds recipes for compat and consistency between [Let's Do] F&C, Bakery and Cobblemon!
+Bring back the recipe for Enchantment Golden Apple!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/letsdo-cobblemon-compat/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/letsdo-cobblemon-compat}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/egac/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/egac}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/tLPOth0I/23bb56bddc2f0b84101882b2103f1cc4733e5ccf_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/FsRAiDSp/035f8bc16a48ec723d58ab033b40bd354db71f5c_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Sun Walker" event="url{https://modrinth.com/mod/sun-walker}"
+...button-text text="AD2G2T Begone!" event="url{https://modrinth.com/mod/ad2g2t-begone}"
 
-👤 sheeps_are_u | 📅 2026-12-07
+👤 battlestickk | 📅 2026-12-08
 
-A data pack for Overgrown's Origins that adds the origin Sun Walker.
+Removes andesite, diorite, dirt, granite, gravel and tuff from underground world generation.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sun-walker/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sun-walker}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ad2g2t-begone/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ad2g2t-begone}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/sqWBioVW/c809778e576703f3a1c5d10967756ce77d33fff7.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/LqkGxwiH/a93cc202548a378723b3c5d7fb9ec538b0b0d65d.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Join Messages 🗨️" event="url{https://modrinth.com/mod/join_messages}"
+...button-text text="Time Controller Key" event="url{https://modrinth.com/mod/time-controller-key}"
 
-👤 bluffcon | 📅 2026-12-07
+👤 PatatesPVP2 | 📅 2026-12-08
 
-✒️ ⟢ Simple and configurable welcome messages datapack for servers!
+It makes changing the weather in Minecraft easier without having to type slow commands, and you can 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/join_messages/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/join_messages}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/time-controller-key/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/time-controller-key}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/rkeKL14U/2ee46adf912c6031920bd118d515517327b8d59b_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/fdlt0IBB/230e11ba9e90a4f34e051c8b2a01fc4e7ce3ac7f_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Throwing Disc's" event="url{https://modrinth.com/mod/throwing-discs-theduckinblue}"
+...button-text text="XPlus KeyHints" event="url{https://modrinth.com/mod/xplus-keyhints}"
 
-👤 TheDuckInBlue | 📅 2026-12-07
+👤 Wudji | 📅 2026-12-08
 
-Adds Throwing Disc's to the game
+A Minecraft mod which displays keybinding hints when Minecraft is launched for the first time, helpi
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/throwing-discs-theduckinblue/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/throwing-discs-theduckinblue}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/xplus-keyhints/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/xplus-keyhints}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/fw81daKJ/959ddab859da27209e5ba7bc475eb3800b48ac95_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/gyHzHb2N/9b68b214043d7867f62ff40639bdac0c27270a76_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Smart Harvest" event="url{https://modrinth.com/mod/smart-harvest}"
+...button-text text="Variant Shields" event="url{https://modrinth.com/mod/variant-shields}"
 
-👤 antarip | 📅 2026-12-06
+👤 xanthian | 📅 2026-12-08
 
-Right-click to harvest and replant crops instantly. Singleplayer & Server.
+65 new shields, for each wood type with 6 different tiers, wood, stone, iron, gold, diamond, netheri
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/smart-harvest/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/smart-harvest}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/variant-shields/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/variant-shields}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Right-click to harvest and replant crops instantly. Singleplayer & Server.
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：冬日的静谧雪境
-© 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
+🖼️ 壁纸：北极光之舞
+© 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Enchantment/Levels](https://minecraft.wiki/Enchantment%2FLevels)
+📖 **Wiki 推荐**：[Stained Terracotta](https://minecraft.wiki/Stained_Terracotta)
 
-⏰ 更新时间：2026-12-07 07:41:47
+⏰ 更新时间：2026-12-08 01:45:48
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
