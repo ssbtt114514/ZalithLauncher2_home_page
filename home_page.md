@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-08 01:45:48
+// 生成时间：2026-12-08 15:21:01
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"宁教我负天下人，休教天下人负我。"*
+> *"另一半要去靠大师算命。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{宁教我负天下人，休教天下人负我。}"
+...button-text text="📋 复制" event="copy{另一半要去靠大师算命。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Stained_Terracotta}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Launcher_1.6.89}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/2hsU1YOP/ef3229ef295dfa4503651ab9a05de5ac642eaf67_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/3WiCDJW7/0a392cfe496a11b508af24d115cfd8d0d75b6a74_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Enchanted Golden Apple Crafting And Achievement 附魔金苹果合成与成就" event="url{https://modrinth.com/mod/egac}"
+...button-text text="Unstable Amplified" event="url{https://modrinth.com/mod/unstable-amplified}"
 
-👤 LoongLy | 📅 2026-12-08
+👤 aspectfromthetap | 📅 2026-12-08
 
-Bring back the recipe for Enchantment Golden Apple!
+This project adds the Amplified from the Unstable Universe to your world!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/egac/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/egac}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/unstable-amplified/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/unstable-amplified}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/FsRAiDSp/035f8bc16a48ec723d58ab033b40bd354db71f5c_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/MtguIxXj/e1bfcd493ec84c9b8b452d8f1049386d3c9bf5fc_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="AD2G2T Begone!" event="url{https://modrinth.com/mod/ad2g2t-begone}"
+...button-text text="Better Anvils" event="url{https://modrinth.com/mod/better-anvils}"
 
-👤 battlestickk | 📅 2026-12-08
+👤 SlimmySlabby | 📅 2026-12-08
 
-Removes andesite, diorite, dirt, granite, gravel and tuff from underground world generation.
+Removes the 'Too Expensive!' message as well as prevents anvils from being damaged after use.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ad2g2t-begone/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ad2g2t-begone}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/better-anvils/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/better-anvils}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/LqkGxwiH/a93cc202548a378723b3c5d7fb9ec538b0b0d65d.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/NY8u5nfJ/7f52fc6d55be5e5f5bbd7b8014563c290559ab4e_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Time Controller Key" event="url{https://modrinth.com/mod/time-controller-key}"
+...button-text text="L2 Spellcasters" event="url{https://modrinth.com/mod/l2-spellcasters}"
 
-👤 PatatesPVP2 | 📅 2026-12-08
+👤 Rei_Nemui | 📅 2026-12-08
 
-It makes changing the weather in Minecraft easier without having to type slow commands, and you can 
+Adds spellcasting traits to L2 Hostility, allowing mobs to use spells from Iron's Spells 'n Spellboo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/time-controller-key/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/time-controller-key}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/l2-spellcasters/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/l2-spellcasters}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/fdlt0IBB/230e11ba9e90a4f34e051c8b2a01fc4e7ce3ac7f_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/QALtZvWR/776a8f82c2daa14b6e214f3e792628a279635a77_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="XPlus KeyHints" event="url{https://modrinth.com/mod/xplus-keyhints}"
+...button-text text="Cozy Campfire" event="url{https://modrinth.com/mod/cozy-campfire-sincerelyuq}"
 
-👤 Wudji | 📅 2026-12-08
+👤 sincerelyuq | 📅 2026-12-08
 
-A Minecraft mod which displays keybinding hints when Minecraft is launched for the first time, helpi
+A lit campfire becomes a real hearth: stand close and it shares its warmth. Gentle regeneration, a w
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/xplus-keyhints/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/xplus-keyhints}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cozy-campfire-sincerelyuq/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cozy-campfire-sincerelyuq}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/gyHzHb2N/9b68b214043d7867f62ff40639bdac0c27270a76_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/j1yY443r/e46b7bdc4e4e89a49f7deaa10b5f7265e00c46d5_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Variant Shields" event="url{https://modrinth.com/mod/variant-shields}"
+...button-text text="Tall Grass & Large Fern Drops" event="url{https://modrinth.com/mod/tall-grass-large-fern-drops}"
 
-👤 xanthian | 📅 2026-12-08
+👤 tij | 📅 2026-12-08
 
-65 new shields, for each wood type with 6 different tiers, wood, stone, iron, gold, diamond, netheri
+Harvest tall grass and large ferns with shears and receive the original block instead of two regular
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/variant-shields/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/variant-shields}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/tall-grass-large-fern-drops/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/tall-grass-large-fern-drops}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ A Minecraft mod which displays keybinding hints when Minecraft is launched for t
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Stained Terracotta](https://minecraft.wiki/Stained_Terracotta)
+📖 **Wiki 推荐**：[Launcher 1.6.89](https://minecraft.wiki/Launcher_1.6.89)
 
-⏰ 更新时间：2026-12-08 01:45:48
+⏰ 更新时间：2026-12-08 15:21:01
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
