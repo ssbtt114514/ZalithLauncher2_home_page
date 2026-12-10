@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-10 02:48:13
+// 生成时间：2026-12-10 19:27:09
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"两个人从监狱的窗户往外看，一个看见了土地，一个看见了星星。"*
+> *"不论是过去还是未来，我都会保护你！"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{两个人从监狱的窗户往外看，一个看见了土地，一个看见了星星。}"
+...button-text text="📋 复制" event="copy{不论是过去还是未来，我都会保护你！}"
 ...row-end
 ...column-end
 ...card-end
@@ -32,7 +32,7 @@
 ...card-start title="📦 Minecraft 版本" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(6) horizontal=Start
 **最新正式版**: 26.4
-**最新快照**: 26.4
+**最新快照**: 26.4.1-rc-1
 
 近期版本：
 - **26.4** (2026-12-08)
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_block_render_history%2FHanging_Roots}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Launcher_0.2}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,83 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/GW0lQp3A/3ee1652fe1c99d6bdb2e1bbdbfbb5eed448ecd63.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/EIbRiVKJ/8ff8705412e5a8211faed1b135750cccb7d1915f_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Weaponry Extended" event="url{https://modrinth.com/mod/weaponary-extended}"
+...button-text text="Ancient Armory" event="url{https://modrinth.com/mod/ancientarmory}"
 
-👤 MineFirst1 | 📅 2026-12-10
+👤 OverGrowthX | 📅 2026-12-10
 
-More weapons, same vanilla feel: ten new melee weapons in every vanilla material, each with its own 
+This mod gives a new use to the warden, adding a new armor set called Sieverite created using unique
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/weaponary-extended/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/weaponary-extended}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ancientarmory/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ancientarmory}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/FrqhSW8o/948da6ba926dc81c4e31357928436d51315fc4d3.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Cqmc7jFi/9d454f25acd43505686f565a82204529c784c3c0_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Tactical Military Patches" event="url{https://modrinth.com/mod/tactical-military-patches}"
+...button-text text="null.jar" event="url{https://modrinth.com/mod/null.jar}"
 
-👤 zorro_448 | 📅 2026-12-10
+👤 lynniex | 📅 2026-12-10
 
-Mod adds Patches of Russia, Ukraine and other NATO countries for uniform, helmets and body armor
+A slow, atmospheric horror mod. Something is in your world, and it knows you are there. Normal or st
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/tactical-military-patches/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/tactical-military-patches}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/null.jar/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/null.jar}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/SVacRug1/80a5caaf8a3cf34344ba9f1d3ac14e592c6d614e_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/KC5M5yQh/28e93fa2b64e4bac14c113a05ba3583bba1c049d.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="DonutSMP Autogamble" event="url{https://modrinth.com/mod/donut-autogamble}"
+...button-text text="SecurityCraft (Fabric)" event="url{https://modrinth.com/mod/securitycraft-fabric}"
 
-👤 JonsmanKlofe | 📅 2026-12-10
+👤 VerkoSK | 📅 2026-12-10
 
-A Fabric mod for DonutSMP that automates gambling, payouts, Auto Pay, customer tracking, payment his
+A Fabric port of SecurityCraft
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/donut-autogamble/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/donut-autogamble}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/securitycraft-fabric/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/securitycraft-fabric}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/m5ezXmYA/icon.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/YkGjlSke/dae2951edc4c37000206594d8bd1fd0b0a2a95e6_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Spy's Mining" event="url{https://modrinth.com/mod/spys-mining}"
+...button-text text="Csone Mod" event="url{https://modrinth.com/mod/csone-mod}"
 
-👤 Soviet_Spy651 | 📅 2026-12-10
+👤 Csone | 📅 2026-12-10
 
-Deep mining for Minecraft: a six-hour-reset Svartalfheim of gemstone caves and vaults, Gimlé's heat,
+Csone's Personal Mod.
+
+Combination of a bunch of different mods put into 1 giant one with extra addo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/spys-mining/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/spys-mining}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/csone-mod/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/csone-mod}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/sk0JZAfr/icon.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/4SRPclJp/759952b186932def46d084d88aead05578530c56_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Spy's Foraging" event="url{https://modrinth.com/mod/spys-foraging}"
+...button-text text="JSG: Core" event="url{https://modrinth.com/mod/jsg-core}"
 
-👤 Soviet_Spy651 | 📅 2026-12-10
+👤 MineDragonCZ | 📅 2026-12-10
 
-Fell whole Norse trees in one swing with five Fellstroke axes, grow Ash, Glimmer, Glasir, Læraðr and
+Core dependency of all JSG modules
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/spys-foraging/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/spys-foraging}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/jsg-core/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/jsg-core}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +175,14 @@ Fell whole Norse trees in one swing with five Fellstroke axes, grow Ash, Glimmer
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：荒野的呼吸
-© 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
+🖼️ 壁纸：礼赞大自然的巨人
+© 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition block render history/Hanging Roots](https://minecraft.wiki/Bedrock_Edition_block_render_history%2FHanging_Roots)
+📖 **Wiki 推荐**：[Launcher 0.2](https://minecraft.wiki/Launcher_0.2)
 
-⏰ 更新时间：2026-12-10 02:48:13
+⏰ 更新时间：2026-12-10 19:27:09
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
