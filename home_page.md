@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-09 10:56:09
+// 生成时间：2026-12-10 02:48:13
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"我从没有爱过这世界，它对我也一样"*
+> *"两个人从监狱的窗户往外看，一个看见了土地，一个看见了星星。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{我从没有爱过这世界，它对我也一样}"
+...button-text text="📋 复制" event="copy{两个人从监狱的窗户往外看，一个看见了土地，一个看见了星星。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_1.21.0%2FDevelopment_versions}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_block_render_history%2FHanging_Roots}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/dbdRReVT/79636defab662a5e7ad854c3454e97dbe83b067b.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/GW0lQp3A/3ee1652fe1c99d6bdb2e1bbdbfbb5eed448ecd63.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="No More Underground Gravel" event="url{https://modrinth.com/mod/no-more-underground-gravel}"
+...button-text text="Weaponry Extended" event="url{https://modrinth.com/mod/weaponary-extended}"
 
-👤 millennIumAMbiguity | 📅 2026-12-09
+👤 MineFirst1 | 📅 2026-12-10
 
-Stops gravel patches from generating underground.
+More weapons, same vanilla feel: ten new melee weapons in every vanilla material, each with its own 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/no-more-underground-gravel/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/no-more-underground-gravel}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/weaponary-extended/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/weaponary-extended}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/mGyk6KqA/89c02e53542210168725cff89eff34442573734d.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/FrqhSW8o/948da6ba926dc81c4e31357928436d51315fc4d3.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="No More Underground Dirt" event="url{https://modrinth.com/mod/no-more-underground-dirt}"
+...button-text text="Tactical Military Patches" event="url{https://modrinth.com/mod/tactical-military-patches}"
 
-👤 millennIumAMbiguity | 📅 2026-12-09
+👤 zorro_448 | 📅 2026-12-10
 
-Stops dirt patches from generating underground.
+Mod adds Patches of Russia, Ukraine and other NATO countries for uniform, helmets and body armor
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/no-more-underground-dirt/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/no-more-underground-dirt}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/tactical-military-patches/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/tactical-military-patches}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/9hLDcrQM/a2df9599be3dabe6a1d5ff391a76ba07d2a9b192.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/SVacRug1/80a5caaf8a3cf34344ba9f1d3ac14e592c6d614e_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="No More Surface Lava Lakes" event="url{https://modrinth.com/mod/no-more-lake-lava-surface}"
+...button-text text="DonutSMP Autogamble" event="url{https://modrinth.com/mod/donut-autogamble}"
 
-👤 millennIumAMbiguity | 📅 2026-12-09
+👤 JonsmanKlofe | 📅 2026-12-10
 
-Stops lava lakes from generating on the surface.
+A Fabric mod for DonutSMP that automates gambling, payouts, Auto Pay, customer tracking, payment his
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/no-more-lake-lava-surface/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/no-more-lake-lava-surface}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/donut-autogamble/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/donut-autogamble}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/8UcekgGF/8c03acb2a7b08f96d831b967109166ae4b9430c5.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/m5ezXmYA/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="No More Strongholds" event="url{https://modrinth.com/mod/no-more-strongholds}"
+...button-text text="Spy's Mining" event="url{https://modrinth.com/mod/spys-mining}"
 
-👤 millennIumAMbiguity | 📅 2026-12-09
+👤 Soviet_Spy651 | 📅 2026-12-10
 
-Stops strongholds from generating.
+Deep mining for Minecraft: a six-hour-reset Svartalfheim of gemstone caves and vaults, Gimlé's heat,
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/no-more-strongholds/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/no-more-strongholds}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/spys-mining/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/spys-mining}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/jLxaQ9kO/f975fc4bed74264ee5a34257ffd3c72c7e5bb25d.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/sk0JZAfr/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="No More Nether Fossils" event="url{https://modrinth.com/mod/no-more-nether-fossils}"
+...button-text text="Spy's Foraging" event="url{https://modrinth.com/mod/spys-foraging}"
 
-👤 millennIumAMbiguity | 📅 2026-12-09
+👤 Soviet_Spy651 | 📅 2026-12-10
 
-Stops Nether fossils from generating.
+Fell whole Norse trees in one swing with five Fellstroke axes, grow Ash, Glimmer, Glasir, Læraðr and
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/no-more-nether-fossils/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/no-more-nether-fossils}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/spys-foraging/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/spys-foraging}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Stops Nether fossils from generating.
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：历史的金色光芒
-© 阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)
+🖼️ 壁纸：荒野的呼吸
+© 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition 1.21.0/Development versions](https://minecraft.wiki/Bedrock_Edition_1.21.0%2FDevelopment_versions)
+📖 **Wiki 推荐**：[Bedrock Edition block render history/Hanging Roots](https://minecraft.wiki/Bedrock_Edition_block_render_history%2FHanging_Roots)
 
-⏰ 更新时间：2026-12-09 10:56:09
+⏰ 更新时间：2026-12-10 02:48:13
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
