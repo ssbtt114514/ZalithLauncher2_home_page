@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-10 19:27:09
+// 生成时间：2026-12-11 14:44:54
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"不论是过去还是未来，我都会保护你！"*
+> *"隔着人潮呼救像只困兽，呼吸颤抖去泪流，去相拥。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{不论是过去还是未来，我都会保护你！}"
+...button-text text="📋 复制" event="copy{隔着人潮呼救像只困兽，呼吸颤抖去泪流，去相拥。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Launcher_0.2}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Tuff_Bricks}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,83 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/EIbRiVKJ/8ff8705412e5a8211faed1b135750cccb7d1915f_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ixoPG4ZH/1533fff2c1afabb00bceb17673d15b82fb23b2bc.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Ancient Armory" event="url{https://modrinth.com/mod/ancientarmory}"
+...button-text text="Etched: Refabricated" event="url{https://modrinth.com/mod/etched-refabricated}"
 
-👤 OverGrowthX | 📅 2026-12-10
+👤 fugginbeenus | 📅 2026-12-11
 
-This mod gives a new use to the warden, adding a new armor set called Sieverite created using unique
+Unofficial Fabric Fork of the Etched mod with more features and compatibility!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ancientarmory/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ancientarmory}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/etched-refabricated/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/etched-refabricated}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Cqmc7jFi/9d454f25acd43505686f565a82204529c784c3c0_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/oRNZPtuE/4798c5a3027e6a4582715cc86c940502ea1ec063_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="null.jar" event="url{https://modrinth.com/mod/null.jar}"
+...button-text text="Mark & Ping: Team Waypoints" event="url{https://modrinth.com/mod/mark-and-ping}"
 
-👤 lynniex | 📅 2026-12-10
+👤 Kowalskiy | 📅 2026-12-11
 
-A slow, atmospheric horror mod. Something is in your world, and it knows you are there. Normal or st
+Team waypoints for SMP: mark places for yourself or your faction, ping wheel, compass bar and XP-bar
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/null.jar/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/null.jar}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mark-and-ping/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mark-and-ping}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/KC5M5yQh/28e93fa2b64e4bac14c113a05ba3583bba1c049d.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/8tJYCHuk/c493f1cc799adb64cd83e9c7facd04b16c88488f.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="SecurityCraft (Fabric)" event="url{https://modrinth.com/mod/securitycraft-fabric}"
+...button-text text="EasyMod" event="url{https://modrinth.com/mod/easymod-dodidoyt}"
 
-👤 VerkoSK | 📅 2026-12-10
+👤 dodidoYT | 📅 2026-12-11
 
-A Fabric port of SecurityCraft
+With that modification you can easy create mods without java code but easymod code
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/securitycraft-fabric/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/securitycraft-fabric}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/easymod-dodidoyt/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/easymod-dodidoyt}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/YkGjlSke/dae2951edc4c37000206594d8bd1fd0b0a2a95e6_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/O4PoLzMR/a5e40f2a070171888315484ee6661ea735eeb86c_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Csone Mod" event="url{https://modrinth.com/mod/csone-mod}"
+...button-text text="MCHOL" event="url{https://modrinth.com/mod/mchol}"
 
-👤 Csone | 📅 2026-12-10
+👤 Ardinyo | 📅 2026-12-11
 
-Csone's Personal Mod.
-
-Combination of a bunch of different mods put into 1 giant one with extra addo
+A fan-made High on Life mod: talking guns, Bounty Hunter armor with jetpack and alien worlds.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/csone-mod/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/csone-mod}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mchol/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mchol}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/4SRPclJp/759952b186932def46d084d88aead05578530c56_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/BkPd0YtU/f6cb674e77a1d60b12a821d90e6860e1c41a7f3c_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="JSG: Core" event="url{https://modrinth.com/mod/jsg-core}"
+...button-text text="Decocraft Medieval" event="url{https://modrinth.com/mod/decocraft-medieval}"
 
-👤 MineDragonCZ | 📅 2026-12-10
+👤 RazzleberryFox | 📅 2026-12-11
 
-Core dependency of all JSG modules
+This project is an add-on pack for Decocraft that adds medieval-style decorations.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/jsg-core/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/jsg-core}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/decocraft-medieval/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/decocraft-medieval}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -180,9 +178,9 @@ Core dependency of all JSG modules
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Launcher 0.2](https://minecraft.wiki/Launcher_0.2)
+📖 **Wiki 推荐**：[Tuff Bricks](https://minecraft.wiki/Tuff_Bricks)
 
-⏰ 更新时间：2026-12-10 19:27:09
+⏰ 更新时间：2026-12-11 14:44:54
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
