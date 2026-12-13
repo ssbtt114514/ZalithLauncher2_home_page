@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-12 14:33:00
+// 生成时间：2026-12-13 13:00:47
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"众星因你，皆降为尘。"*
+> *"我从来没有打算要喜欢上谁。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{众星因你，皆降为尘。}"
+...button-text text="📋 复制" event="copy{我从来没有打算要喜欢上谁。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Redstone_circuit}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/0.8.2}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,82 +67,82 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/r5zmqG2q/54ef7c3c2e7a247d23698d3aa2274928aa5fd235_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/PRkYFddm/9bc218000f21523d44a472bb69c71cc87a809726_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="FDstructure" event="url{https://modrinth.com/mod/fdstructure}"
+...button-text text="Memento" event="url{https://modrinth.com/mod/memento-pvp}"
 
-👤 adskaistrela | 📅 2026-12-12
+👤 GRIZZLY_DEV | 📅 2026-12-13
 
-FDstructure-New structures for the Farmer's Delight mod (primarily industrial in nature)
+Turn your PvP kills into cinematic screenshots with custom camera angles, visual presets, and killer
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/fdstructure/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/fdstructure}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/memento-pvp/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/memento-pvp}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/O3oNoIC0/7e42c9bc6959d4a76f06d149c3b0c5e5847a70d9_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/RzOA2pZB/5c9c5c8928e9096c0f746787692758a8ef5b1684_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Create: more minerali" event="url{https://modrinth.com/mod/create-more-minerali}"
+...button-text text="Programmable Logistics" event="url{https://modrinth.com/mod/programmable-logistics}"
 
-👤 adskaistrela | 📅 2026-12-12
+👤 pineapplemanxd | 📅 2026-12-13
 
-This mod adds new varieties of azurite, crimsite, and other rock types that, when properly processed
+This mod allows to write custom CPP-like scripts to manage inventories,
+control redstone, transfer e
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-more-minerali/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-more-minerali}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/programmable-logistics/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/programmable-logistics}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/1rs7706j/4c391b089e876cb4107b980d56b428df35c2871c_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/5MhyyueJ/dc58942dfc8c5f64065a074c8fc61b67f39d38b9.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Abyssal Ocean" event="url{https://modrinth.com/mod/abyssal-ocean}"
+...button-text text="ReforegdProgression" event="url{https://modrinth.com/mod/reforegdprogression}"
 
-👤 SingularCafe61 | 📅 2026-12-12
+👤 Thorm | 📅 2026-12-13
 
-This mod naturally adds deep ocean areas that extend down to layer -58.
+This Minecraft mod reworks survival progression by adding mandatory tool tiers. It expands explorati
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/abyssal-ocean/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/abyssal-ocean}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/reforegdprogression/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/reforegdprogression}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/yeqnS5M0/f6af8777a7bca168f6eb43aebce50b338d414f2e_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/8HvTAJo9/b0b06786926ba8500968dcb99767f76b6c521633_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="From Darkness" event="url{https://modrinth.com/mod/fromdarkness}"
+...button-text text="Error Flinger" event="url{https://modrinth.com/mod/error-flinger}"
 
-👤 Oyuncu_Ben | 📅 2026-12-12
+👤 Devon12 | 📅 2026-12-12
 
-This mod about an entity,try to understand it's lore.
-This mod adds new crafts,painting,ore,(one sec
+This project adds a fishing rod that instant kills, and a weird glitchy block, and a command : / boo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/fromdarkness/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/fromdarkness}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/error-flinger/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/error-flinger}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/DpOeC8N6/884846d88c23847de1c869b772c9e1a34c59f68a_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/7sqBHcnR/80be4586dd6675f8bcf7249ea6cea4c7511db5f2_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Vitals" event="url{https://modrinth.com/mod/vitals}"
+...button-text text="Totem Armor Status" event="url{https://modrinth.com/mod/totem-armor-status}"
 
-👤 DSdefault | 📅 2026-12-12
+👤 bblunt | 📅 2026-12-12
 
-The Vitals mod adds systems like bleeding out, hydration, broken bones, and stamina that make surviv
+This mod makes it so you can determine a persons killability based off their armor, for example when
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vitals/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vitals}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/totem-armor-status/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/totem-armor-status}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -174,14 +174,14 @@ The Vitals mod adds systems like bleeding out, hydration, broken bones, and stam
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：礼赞节日宠儿
-© 一品红植株 (© egiadone/Getty Images)
+🖼️ 壁纸：身形虽小，强健坚韧
+© 夕阳下的冰岛马 (© Jude Limage/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[红石电路](https://minecraft.wiki/Redstone_circuit)
+📖 **Wiki 推荐**：[0.8.2](https://minecraft.wiki/0.8.2)
 
-⏰ 更新时间：2026-12-12 14:33:00
+⏰ 更新时间：2026-12-13 13:00:47
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
