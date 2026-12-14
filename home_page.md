@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-13 13:00:47
+// 生成时间：2026-12-14 13:41:38
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"我从来没有打算要喜欢上谁。"*
+> *"呐~~凯利，你想成为怎样的大人。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{我从来没有打算要喜欢上谁。}"
+...button-text text="📋 复制" event="copy{呐~~凯利，你想成为怎样的大人。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/0.8.2}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecraft_Live%3A_March_2026_(Original_Soundtrack)}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,82 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/PRkYFddm/9bc218000f21523d44a472bb69c71cc87a809726_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/N0690Upj/0c31eff594cb80561bb5ba7b5c491573a625ec67_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Memento" event="url{https://modrinth.com/mod/memento-pvp}"
+...button-text text="Doya Free Hand Slot" event="url{https://modrinth.com/mod/doya-free-hand-slot}"
 
-👤 GRIZZLY_DEV | 📅 2026-12-13
+👤 DoyaSolutions | 📅 2026-12-14
 
-Turn your PvP kills into cinematic screenshots with custom camera angles, visual presets, and killer
+Reserve and protect any hotbar slot. Keep a free hand, allow specific items, use smart pickup rules,
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/memento-pvp/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/memento-pvp}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/doya-free-hand-slot/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/doya-free-hand-slot}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/RzOA2pZB/5c9c5c8928e9096c0f746787692758a8ef5b1684_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/mo291N65/9088c44c73f326ab786f960a48dbb65cb1dd0fe3_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Programmable Logistics" event="url{https://modrinth.com/mod/programmable-logistics}"
+...button-text text="Firework Table port" event="url{https://modrinth.com/mod/firework-table-port}"
 
-👤 pineapplemanxd | 📅 2026-12-13
+👤 Fiverka21 | 📅 2026-12-14
 
-This mod allows to write custom CPP-like scripts to manage inventories,
-control redstone, transfer e
+A block to simplify crafting firework stars via a GUI: select shapes, add effects, add dyes, and pre
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/programmable-logistics/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/programmable-logistics}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/firework-table-port/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/firework-table-port}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/5MhyyueJ/dc58942dfc8c5f64065a074c8fc61b67f39d38b9.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/6KLjlU09/0a989e1d9f3e645b2ea0ffe9ec8f5380b9ac47c1_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="ReforegdProgression" event="url{https://modrinth.com/mod/reforegdprogression}"
+...button-text text="SOLID BUILDS" event="url{https://modrinth.com/mod/solid-builds}"
 
-👤 Thorm | 📅 2026-12-13
+👤 kero11minecraft | 📅 2026-12-14
 
-This Minecraft mod reworks survival progression by adding mandatory tool tiers. It expands explorati
+A lightway mod that makes creepers explosions less annoying whit bricks or others
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/reforegdprogression/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/reforegdprogression}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/solid-builds/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/solid-builds}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/8HvTAJo9/b0b06786926ba8500968dcb99767f76b6c521633_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/t8LQ833y/3ad293b2ebfb79502ad390fde8c8a17653c096c1_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Error Flinger" event="url{https://modrinth.com/mod/error-flinger}"
+...button-text text="FAWE-BIM" event="url{https://modrinth.com/mod/fawe-bim}"
 
-👤 Devon12 | 📅 2026-12-12
+👤 maxlananass | 📅 2026-12-14
 
-This project adds a fishing rod that instant kills, and a weird glitchy block, and a command : / boo
+The WorldEdit and FastAsyncWorldEdit command set as a standalone Fabric mod: fast edits, brushes, sc
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/error-flinger/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/error-flinger}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/fawe-bim/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/fawe-bim}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/7sqBHcnR/80be4586dd6675f8bcf7249ea6cea4c7511db5f2_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/a1ZKjdyN/93976aa0593a92defc857bd35906a336820ed775_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Totem Armor Status" event="url{https://modrinth.com/mod/totem-armor-status}"
+...button-text text="Gear Balancer" event="url{https://modrinth.com/mod/gear-balancer}"
 
-👤 bblunt | 📅 2026-12-12
+👤 craisinlord | 📅 2026-12-14
 
-This mod makes it so you can determine a persons killability based off their armor, for example when
+See, chart and change the stats of weapons, armor, tools, mobs, and more.. all in game
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/totem-armor-status/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/totem-armor-status}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/gear-balancer/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/gear-balancer}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -174,14 +173,14 @@ This mod makes it so you can determine a persons killability based off their arm
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：身形虽小，强健坚韧
-© 夕阳下的冰岛马 (© Jude Limage/Getty Images)
+🖼️ 壁纸：观鸟爱好者，集合！
+© 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[0.8.2](https://minecraft.wiki/0.8.2)
+📖 **Wiki 推荐**：[Minecraft Live: March 2026 (Original Soundtrack)](https://minecraft.wiki/Minecraft_Live%3A_March_2026_(Original_Soundtrack))
 
-⏰ 更新时间：2026-12-13 13:00:47
+⏰ 更新时间：2026-12-14 13:41:38
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
