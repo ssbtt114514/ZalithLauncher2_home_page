@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-14 13:41:38
+// 生成时间：2026-12-15 19:18:25
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"呐~~凯利，你想成为怎样的大人。"*
+> *"事实证明，阿德巴约和李思有着密不可分的关系。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{呐~~凯利，你想成为怎样的大人。}"
+...button-text text="📋 复制" event="copy{事实证明，阿德巴约和李思有着密不可分的关系。}"
 ...row-end
 ...column-end
 ...card-end
@@ -32,7 +32,7 @@
 ...card-start title="📦 Minecraft 版本" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(6) horizontal=Start
 **最新正式版**: 26.4
-**最新快照**: 26.4.1-rc-1
+**最新快照**: 26.4.1-rc-3
 
 近期版本：
 - **26.4** (2026-12-08)
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecraft_Live%3A_March_2026_(Original_Soundtrack)}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_item_texture_history%2FEcho_Shard}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/N0690Upj/0c31eff594cb80561bb5ba7b5c491573a625ec67_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/WZ441prp/3ae4fb097c1af2a71b445ceccc9611af2e4bc8e6.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Doya Free Hand Slot" event="url{https://modrinth.com/mod/doya-free-hand-slot}"
+...button-text text="Food +" event="url{https://modrinth.com/mod/foodplus_k7ngb0tz}"
 
-👤 DoyaSolutions | 📅 2026-12-14
+👤 K7NGB0TZ | 📅 2026-12-15
 
-Reserve and protect any hotbar slot. Keep a free hand, allow specific items, use smart pickup rules,
+Food + is a mod that adds new food and crops!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/doya-free-hand-slot/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/doya-free-hand-slot}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/foodplus_k7ngb0tz/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/foodplus_k7ngb0tz}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/mo291N65/9088c44c73f326ab786f960a48dbb65cb1dd0fe3_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/obeVHS2b/d33fdd8b9f6f2d190daa5f7110029e90382d98f4_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Firework Table port" event="url{https://modrinth.com/mod/firework-table-port}"
+...button-text text="Resource Pack Optimizer" event="url{https://modrinth.com/mod/resource-pack-optimizer}"
 
-👤 Fiverka21 | 📅 2026-12-14
+👤 ravineclaw | 📅 2026-12-15
 
-A block to simplify crafting firework stars via a GUI: select shapes, add effects, add dyes, and pre
+A mod that significantly speeds up resource pack loading/reloading and removes the red loading scree
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/firework-table-port/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/firework-table-port}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/resource-pack-optimizer/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/resource-pack-optimizer}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/6KLjlU09/0a989e1d9f3e645b2ea0ffe9ec8f5380b9ac47c1_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/yPbws6gG/21d8f5e9ea63756bf37ebebd243a3c27b1d9d312.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="SOLID BUILDS" event="url{https://modrinth.com/mod/solid-builds}"
+...button-text text="Ruby Gauntlet" event="url{https://modrinth.com/mod/ruby-gauntlet}"
 
-👤 kero11minecraft | 📅 2026-12-14
+👤 TheSocktopus | 📅 2026-12-15
 
-A lightway mod that makes creepers explosions less annoying whit bricks or others
+This mod adds a Ruby Gauntlet to the game! aswell as Ruby Tools, Ruby Armour, and a Ruby block!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/solid-builds/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/solid-builds}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ruby-gauntlet/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ruby-gauntlet}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/t8LQ833y/3ad293b2ebfb79502ad390fde8c8a17653c096c1_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/iQ3RruEb/be94a29b82961dbd61503b9246e4894eb4e7334e_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="FAWE-BIM" event="url{https://modrinth.com/mod/fawe-bim}"
+...button-text text="Biome Pick'N'Choose (Disable Biomes GUI)" event="url{https://modrinth.com/mod/biome-picknchoose}"
 
-👤 maxlananass | 📅 2026-12-14
+👤 jesperandersson | 📅 2026-12-15
 
-The WorldEdit and FastAsyncWorldEdit command set as a standalone Fabric mod: fast edits, brushes, sc
+Disable any vanilla or modded biome from an in-game menu. Works in every dimension.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/fawe-bim/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/fawe-bim}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/biome-picknchoose/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/biome-picknchoose}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/a1ZKjdyN/93976aa0593a92defc857bd35906a336820ed775_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/i74MFgX5/ab030838a691aa0753e387ffc76dae6f42fce2a8_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Gear Balancer" event="url{https://modrinth.com/mod/gear-balancer}"
+...button-text text="Glass MediaPlayer Island" event="url{https://modrinth.com/mod/glass-mediaplayer-island}"
 
-👤 craisinlord | 📅 2026-12-14
+👤 sewercynt | 📅 2026-12-15
 
-See, chart and change the stats of weapons, armor, tools, mobs, and more.. all in game
+A liquid glass Dynamic Island for the HUD: the track playing in Windows, cover art, a live visualize
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/gear-balancer/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/gear-balancer}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/glass-mediaplayer-island/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/glass-mediaplayer-island}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ See, chart and change the stats of weapons, armor, tools, mobs, and more.. all i
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：观鸟爱好者，集合！
-© 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
+🖼️ 壁纸：白雪与山辉
+© 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Minecraft Live: March 2026 (Original Soundtrack)](https://minecraft.wiki/Minecraft_Live%3A_March_2026_(Original_Soundtrack))
+📖 **Wiki 推荐**：[Java Edition item texture history/Echo Shard](https://minecraft.wiki/Java_Edition_item_texture_history%2FEcho_Shard)
 
-⏰ 更新时间：2026-12-14 13:41:38
+⏰ 更新时间：2026-12-15 19:18:25
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
