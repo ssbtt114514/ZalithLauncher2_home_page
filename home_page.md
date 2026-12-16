@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-15 19:18:25
+// 生成时间：2026-12-16 11:37:22
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"事实证明，阿德巴约和李思有着密不可分的关系。"*
+> *"实践是检验真理的唯一标准。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{事实证明，阿德巴约和李思有着密不可分的关系。}"
+...button-text text="📋 复制" event="copy{实践是检验真理的唯一标准。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_item_texture_history%2FEcho_Shard}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/All_About_Minecraft_Live_2024...}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/WZ441prp/3ae4fb097c1af2a71b445ceccc9611af2e4bc8e6.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/PbjgzJDL/3c6256dba6739ca2715833e0fc2d4cd94053f493_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Food +" event="url{https://modrinth.com/mod/foodplus_k7ngb0tz}"
+...button-text text="JustXYZ" event="url{https://modrinth.com/mod/justxyz}"
 
-👤 K7NGB0TZ | 📅 2026-12-15
+👤 mirons_10 | 📅 2026-12-16
 
-Food + is a mod that adds new food and crops!
+A lightweight client-side mod that displays clean player coordinates in the corner of the screen wit
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/foodplus_k7ngb0tz/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/foodplus_k7ngb0tz}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/justxyz/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/justxyz}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/obeVHS2b/d33fdd8b9f6f2d190daa5f7110029e90382d98f4_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/PW5BApEI/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Resource Pack Optimizer" event="url{https://modrinth.com/mod/resource-pack-optimizer}"
+...button-text text="Bee Happy" event="url{https://modrinth.com/mod/beehappy-infinite}"
 
-👤 ravineclaw | 📅 2026-12-15
+👤 kirobyte4 | 📅 2026-12-16
 
-A mod that significantly speeds up resource pack loading/reloading and removes the red loading scree
+Uncap the number of bees in a hive.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/resource-pack-optimizer/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/resource-pack-optimizer}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/beehappy-infinite/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/beehappy-infinite}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/yPbws6gG/21d8f5e9ea63756bf37ebebd243a3c27b1d9d312.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/GBmIE7KC/363d876a4291b57bc6507e6cffd7a77e465236d3_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Ruby Gauntlet" event="url{https://modrinth.com/mod/ruby-gauntlet}"
+...button-text text="End Gateway" event="url{https://modrinth.com/mod/endgateway}"
 
-👤 TheSocktopus | 📅 2026-12-15
+👤 toastydoll | 📅 2026-12-16
 
-This mod adds a Ruby Gauntlet to the game! aswell as Ruby Tools, Ruby Armour, and a Ruby block!
+End Gateway allows you to travel to the End Cities before killing the Ender Dragon!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ruby-gauntlet/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ruby-gauntlet}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/endgateway/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/endgateway}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/iQ3RruEb/be94a29b82961dbd61503b9246e4894eb4e7334e_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/PRf4FtsU/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Biome Pick'N'Choose (Disable Biomes GUI)" event="url{https://modrinth.com/mod/biome-picknchoose}"
+...button-text text="Pearl & Totem Stacker" event="url{https://modrinth.com/mod/pearl-totem-stacker}"
 
-👤 jesperandersson | 📅 2026-12-15
+👤 ramanshrajput85 | 📅 2026-12-16
 
-Disable any vanilla or modded biome from an in-game menu. Works in every dimension.
+Totems of Undying and Ender Pearls stack to 64. Lightweight, no dependencies, with Fabric and Forge 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/biome-picknchoose/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/biome-picknchoose}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/pearl-totem-stacker/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/pearl-totem-stacker}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/i74MFgX5/ab030838a691aa0753e387ffc76dae6f42fce2a8_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/PI2mNPHX/e908436ae05714a53589cd5703453be2e81180cf_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Glass MediaPlayer Island" event="url{https://modrinth.com/mod/glass-mediaplayer-island}"
+...button-text text="Green's Stoneworks Utilities" event="url{https://modrinth.com/mod/greens-stoneworks-utilities}"
 
-👤 sewercynt | 📅 2026-12-15
+👤 GreenBeanZ | 📅 2026-12-16
 
-A liquid glass Dynamic Island for the HUD: the track playing in Windows, cover art, a live visualize
+Adds some helpful bits for Stoneworks players
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/glass-mediaplayer-island/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/glass-mediaplayer-island}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/greens-stoneworks-utilities/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/greens-stoneworks-utilities}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ A liquid glass Dynamic Island for the HUD: the track playing in Windows, cover a
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition item texture history/Echo Shard](https://minecraft.wiki/Java_Edition_item_texture_history%2FEcho_Shard)
+📖 **Wiki 推荐**：[All About Minecraft Live 2024...](https://minecraft.wiki/All_About_Minecraft_Live_2024...)
 
-⏰ 更新时间：2026-12-15 19:18:25
+⏰ 更新时间：2026-12-16 11:37:22
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
