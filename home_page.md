@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-16 20:57:34
+// 生成时间：2026-12-17 05:32:17
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"我爱你，你要记得我。"*
+> *"比起想念来，千年又何其长。比起相见来，千年又何其短。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{我爱你，你要记得我。}"
+...button-text text="📋 复制" event="copy{比起想念来，千年又何其长。比起相见来，千年又何其短。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecon_2015_Skin_Pack}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_block_render_history%2FBaked_Potato_Brick_Wall}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/4afaIJos/021516f928def2bdc38f00a15761d0b25e042b2b_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/W8Zp20nq/051a8e5ed0134996bd90c853306bab2a0c0169d1.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Create: Craftables" event="url{https://modrinth.com/mod/createcraftable}"
+...button-text text="Craftable Shulker Shell: Shulker Shell Crafting Recipe" event="url{https://modrinth.com/mod/alexs-craftable-shulker-shell}"
 
-👤 ka4l0 | 📅 2026-12-16
+👤 AlexGodly | 📅 2026-12-17
 
-A Simple mod thath adds some crafting recipes for the Create Mod
+Craft the Shulker Shell with a balanced recipe: 5 purpur blocks and an ender pearl. Data pack and mo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/createcraftable/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/createcraftable}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/alexs-craftable-shulker-shell/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/alexs-craftable-shulker-shell}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/42ObjccB/4f02cd1af413a7886cd16271969a64bf8d5da259_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/O1qZlfIZ/240e2813991fa4bc6ae3461db682f41097e2c398.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Skinveil" event="url{https://modrinth.com/mod/skinveil}"
+...button-text text="loading fox jump" event="url{https://modrinth.com/mod/loading-fox-jump}"
 
-👤 SmileLulz | 📅 2026-12-16
+👤 mrarielsl | 📅 2026-12-17
 
-🎀 Hide your armors & equipment and show your skin to others!
+makes the neoforge loading screen fox jump when loading completes
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/skinveil/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/skinveil}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/loading-fox-jump/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/loading-fox-jump}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/3qBITGuo/2f720d1a6828e552b00e332c408409e3d354c7e4_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/i9uvlLvR/2f02d7ddf28375928269de565d5be0fdb32dc0cd_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Welcome to the Getaway" event="url{https://modrinth.com/mod/welcome-to-the-getaway}"
+...button-text text="Simple Chunk Loaders" event="url{https://modrinth.com/mod/simple-chunk-loaders}"
 
-👤 sr_steve | 📅 2026-12-16
+👤 ValkyrieofNight | 📅 2026-12-17
 
-W2TG is a content mod that, instead of expanding on vanilla and overworld mechanics, adds an entire 
+A chunk loader that burns ender pearls, eyes of ender or end crystals to keep its chunk loaded.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/welcome-to-the-getaway/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/welcome-to-the-getaway}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/simple-chunk-loaders/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/simple-chunk-loaders}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/3n9Agc5w/7571d4f7a52d9702ebf716ef1134ba51a0635620.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/BCoGY8Zg/e2c902b3b76556f58137e85e96b698636b53befc.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="MissileCraft" event="url{https://modrinth.com/mod/missilecraft-loonique}"
+...button-text text="Odds and Ends" event="url{https://modrinth.com/mod/oddsandends}"
 
-👤 Loonique | 📅 2026-12-16
+👤 ValkyrieofNight | 📅 2026-12-17
 
-MissileCraft is vanilla style mod that adds modern missiles and aerial bombs to the game: ATACMS, St
+Trash cans for items, fluids and energy, and small lumps of coal and charcoal for when a whole piece
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/missilecraft-loonique/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/missilecraft-loonique}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/oddsandends/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/oddsandends}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/3dHHxxzf/5aa6268c185d3e9f94203f7077cf77bc80aa8265.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/6gcE8pM4/706e46be3e22e4b2e11cd9673edac0ade051b4a1_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="SocketedBaubles" event="url{https://modrinth.com/mod/socketedbaubles}"
+...button-text text="Bottled Mobs" event="url{https://modrinth.com/mod/bottled-mobs}"
 
-👤 fonnymunkey | 📅 2026-12-16
+👤 BlackWolf00 | 📅 2026-12-17
 
-Socketed addon adding Baubles support
+Stun any mob with throwable stones, bottle it in a glass jar and display your collection on shelves.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/socketedbaubles/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/socketedbaubles}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bottled-mobs/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bottled-mobs}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ Socketed addon adding Baubles support
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Minecon 2015 Skin Pack](https://minecraft.wiki/Minecon_2015_Skin_Pack)
+📖 **Wiki 推荐**：[Java Edition block render history/Baked Potato Brick Wall](https://minecraft.wiki/Java_Edition_block_render_history%2FBaked_Potato_Brick_Wall)
 
-⏰ 更新时间：2026-12-16 20:57:34
+⏰ 更新时间：2026-12-17 05:32:17
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
