@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-17 05:32:17
+// 生成时间：2026-12-17 17:51:15
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"比起想念来，千年又何其长。比起相见来，千年又何其短。"*
+> *"讨厌你和别人说话，讨厌你对别人笑。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{比起想念来，千年又何其长。比起相见来，千年又何其短。}"
+...button-text text="📋 复制" event="copy{讨厌你和别人说话，讨厌你对别人笑。}"
 ...row-end
 ...column-end
 ...card-end
@@ -31,17 +31,17 @@
 // --- 📦 MC 版本信息 ---
 ...card-start title="📦 Minecraft 版本" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(6) horizontal=Start
-**最新正式版**: 26.4
-**最新快照**: 26.4.1-rc-4
+**最新正式版**: 26.4.1
+**最新快照**: 26.4.1
 
 近期版本：
+- **26.4.1** (2026-12-17)
 - **26.4** (2026-12-08)
 - **26.3** (2026-09-15)
-- **26.2** (2026-06-16)
 
 ...row-start horizontal=spacedBy(8)
 ...button text="📥 官方下载" event="url{https://www.minecraft.net/zh-hans/download}" weight=(1)
-...button text="📋 复制版本号" event="copy{26.4}" weight=(1)
+...button text="📋 复制版本号" event="copy{26.4.1}" weight=(1)
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_block_render_history%2FBaked_Potato_Brick_Wall}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Smooth_Stone}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/W8Zp20nq/051a8e5ed0134996bd90c853306bab2a0c0169d1.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/AW2sD539/f10a9b76f904e9336caad6ec1ca50cfac882f888_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Craftable Shulker Shell: Shulker Shell Crafting Recipe" event="url{https://modrinth.com/mod/alexs-craftable-shulker-shell}"
+...button-text text="VanishTab" event="url{https://modrinth.com/mod/vanishtab}"
 
-👤 AlexGodly | 📅 2026-12-17
+👤 niko.ku | 📅 2026-12-17
 
-Craft the Shulker Shell with a balanced recipe: 5 purpur blocks and an ender pearl. Data pack and mo
+Hides a player from the tab list using /vtab.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/alexs-craftable-shulker-shell/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/alexs-craftable-shulker-shell}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vanishtab/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vanishtab}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/O1qZlfIZ/240e2813991fa4bc6ae3461db682f41097e2c398.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/AUQvgDjf/1808c976a4bc966894c9b5eb5130b6c2ebc5bc23.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="loading fox jump" event="url{https://modrinth.com/mod/loading-fox-jump}"
+...button-text text="Munitions" event="url{https://modrinth.com/mod/munitions}"
 
-👤 mrarielsl | 📅 2026-12-17
+👤 bobgamezthis16 | 📅 2026-12-17
 
-makes the neoforge loading screen fox jump when loading completes
+More weapons and enchants
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/loading-fox-jump/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/loading-fox-jump}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/munitions/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/munitions}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/i9uvlLvR/2f02d7ddf28375928269de565d5be0fdb32dc0cd_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ANRGE3Eo/f51678fced0bcb60bf24c1b02b1c4584c4d48662_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Simple Chunk Loaders" event="url{https://modrinth.com/mod/simple-chunk-loaders}"
+...button-text text="RailPlus" event="url{https://modrinth.com/mod/railplus}"
 
-👤 ValkyrieofNight | 📅 2026-12-17
+👤 MrRumple | 📅 2026-12-17
 
-A chunk loader that burns ender pearls, eyes of ender or end crystals to keep its chunk loaded.
+Additional rail types for minecraft
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/simple-chunk-loaders/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/simple-chunk-loaders}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/railplus/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/railplus}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/BCoGY8Zg/e2c902b3b76556f58137e85e96b698636b53befc.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/9cG4hdFD/f0b61d158b31f4add17c223567be812160e1ed06_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Odds and Ends" event="url{https://modrinth.com/mod/oddsandends}"
+...button-text text="Carver: Skis" event="url{https://modrinth.com/mod/carver-skis}"
 
-👤 ValkyrieofNight | 📅 2026-12-17
+👤 LIUKRAST | 📅 2026-12-17
 
-Trash cans for items, fluids and energy, and small lumps of coal and charcoal for when a whole piece
+Skiing, in minecraft! (And with cool animations)
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/oddsandends/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/oddsandends}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/carver-skis/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/carver-skis}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/6gcE8pM4/706e46be3e22e4b2e11cd9673edac0ade051b4a1_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/94CKNdIu/8f15fddb5f499dde9252fff24c9f921841d73390.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Bottled Mobs" event="url{https://modrinth.com/mod/bottled-mobs}"
+...button-text text="Birchy's Sprint Indicators" event="url{https://modrinth.com/mod/birchys-sprint-indicators}"
 
-👤 BlackWolf00 | 📅 2026-12-17
+👤 BirchyBoii | 📅 2026-12-17
 
-Stun any mob with throwable stones, bottle it in a glass jar and display your collection on shelves.
+A Quick, Simple, and Customizable Sprint Indicators Mod
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bottled-mobs/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bottled-mobs}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/birchys-sprint-indicators/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/birchys-sprint-indicators}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Stun any mob with throwable stones, bottle it in a glass jar and display your co
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：沿途皆是风景
-© 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
+🖼️ 壁纸：灵感闪耀的光芒
+© 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition block render history/Baked Potato Brick Wall](https://minecraft.wiki/Java_Edition_block_render_history%2FBaked_Potato_Brick_Wall)
+📖 **Wiki 推荐**：[Smooth Stone](https://minecraft.wiki/Smooth_Stone)
 
-⏰ 更新时间：2026-12-17 05:32:17
+⏰ 更新时间：2026-12-17 17:51:15
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
