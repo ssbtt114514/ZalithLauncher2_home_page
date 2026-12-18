@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-17 17:51:15
+// 生成时间：2026-12-18 04:57:19
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"讨厌你和别人说话，讨厌你对别人笑。"*
+> *"可怜之人必有可恨之处，可恨之人必有可悲之苦。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{讨厌你和别人说话，讨厌你对别人笑。}"
+...button-text text="📋 复制" event="copy{可怜之人必有可恨之处，可恨之人必有可悲之苦。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Smooth_Stone}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Launcher_2.2.74xx}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/AW2sD539/f10a9b76f904e9336caad6ec1ca50cfac882f888_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/HIKF5XW9/f28110a7e627d018fe7792cef07dbaa8a2ba2bde_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="VanishTab" event="url{https://modrinth.com/mod/vanishtab}"
+...button-text text="WorldEdit Palette Generator" event="url{https://modrinth.com/mod/worldedit-palette-getter}"
 
-👤 niko.ku | 📅 2026-12-17
+👤 hha20111 | 📅 2026-12-18
 
-Hides a player from the tab list using /vtab.
+Adds a command that generates a worldedit pattern (combination of blocks) based off what you have se
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vanishtab/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vanishtab}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/worldedit-palette-getter/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/worldedit-palette-getter}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/AUQvgDjf/1808c976a4bc966894c9b5eb5130b6c2ebc5bc23.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/HHoSds8k/e4067f9996c056caa3cc4edd73acd211fa27ab40_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Munitions" event="url{https://modrinth.com/mod/munitions}"
+...button-text text="Dodorex" event="url{https://modrinth.com/mod/dodorex}"
 
-👤 bobgamezthis16 | 📅 2026-12-17
+👤 SEM74906 | 📅 2026-12-18
 
-More weapons and enchants
+A terrifying T rex combined with a dodo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/munitions/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/munitions}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dodorex/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dodorex}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ANRGE3Eo/f51678fced0bcb60bf24c1b02b1c4584c4d48662_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/HHl91IgK/9d7e31e81a6b188cb0d06e7e46b46994aad5e91b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="RailPlus" event="url{https://modrinth.com/mod/railplus}"
+...button-text text="UI glow" event="url{https://modrinth.com/mod/ui-glow}"
 
-👤 MrRumple | 📅 2026-12-17
+👤 playor4747 | 📅 2026-12-18
 
-Additional rail types for minecraft
+this is an mod that high lighets the squere with all only items you select like if you select totem 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/railplus/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/railplus}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ui-glow/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ui-glow}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/9cG4hdFD/f0b61d158b31f4add17c223567be812160e1ed06_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/H0Lc32Ln/7aec564736ebfad8025f1c89c5bcb906910bb391_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Carver: Skis" event="url{https://modrinth.com/mod/carver-skis}"
+...button-text text="Keepshot" event="url{https://modrinth.com/mod/keepshot}"
 
-👤 LIUKRAST | 📅 2026-12-17
+👤 SmileLulz | 📅 2026-12-18
 
-Skiing, in minecraft! (And with cool animations)
+📸 Turn your Spyglass into a Camera!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/carver-skis/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/carver-skis}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/keepshot/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/keepshot}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/94CKNdIu/8f15fddb5f499dde9252fff24c9f921841d73390.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/GuBQ5BBf/d76a6a0e6f344e7c475036b464f6aaea4a30c012_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Birchy's Sprint Indicators" event="url{https://modrinth.com/mod/birchys-sprint-indicators}"
+...button-text text="drillmods" event="url{https://modrinth.com/mod/drillmods}"
 
-👤 BirchyBoii | 📅 2026-12-17
+👤 liam_kawaii00 | 📅 2026-12-18
 
-A Quick, Simple, and Customizable Sprint Indicators Mod
+add drill and better in minecraft
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/birchys-sprint-indicators/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/birchys-sprint-indicators}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/drillmods/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/drillmods}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ A Quick, Simple, and Customizable Sprint Indicators Mod
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Smooth Stone](https://minecraft.wiki/Smooth_Stone)
+📖 **Wiki 推荐**：[Launcher 2.2.74xx](https://minecraft.wiki/Launcher_2.2.74xx)
 
-⏰ 更新时间：2026-12-17 17:51:15
+⏰ 更新时间：2026-12-18 04:57:19
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
