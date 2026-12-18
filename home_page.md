@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-18 04:57:19
+// 生成时间：2026-12-18 17:36:50
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"可怜之人必有可恨之处，可恨之人必有可悲之苦。"*
+> *"“奥雷里亚诺”，他悲伤的敲下发报键，“马孔多在下雨”。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{可怜之人必有可恨之处，可恨之人必有可悲之苦。}"
+...button-text text="📋 复制" event="copy{“奥雷里亚诺”，他悲伤的敲下发报键，“马孔多在下雨”。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Launcher_2.2.74xx}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_item_texture_history%2FStudded_Boots}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/HIKF5XW9/f28110a7e627d018fe7792cef07dbaa8a2ba2bde_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/BQGEhFI1/acdb05837d4d6a196fb98815b608a572688f69d8_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="WorldEdit Palette Generator" event="url{https://modrinth.com/mod/worldedit-palette-getter}"
+...button-text text="Dimension Tint" event="url{https://modrinth.com/mod/dimension-tint}"
 
-👤 hha20111 | 📅 2026-12-18
+👤 KSS557 | 📅 2026-12-18
 
-Adds a command that generates a worldedit pattern (combination of blocks) based off what you have se
+Display the nickname color corresponding to the relevant dimension in the player list (Tab)
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/worldedit-palette-getter/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/worldedit-palette-getter}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dimension-tint/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dimension-tint}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/HHoSds8k/e4067f9996c056caa3cc4edd73acd211fa27ab40_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/wFzwA1E2/37f65f84f71bec1ead4eae7393d77632fa6695dc.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dodorex" event="url{https://modrinth.com/mod/dodorex}"
+...button-text text="Eating Animation (Updated)" event="url{https://modrinth.com/mod/eating-animation-updated}"
 
-👤 SEM74906 | 📅 2026-12-18
+👤 Jom3a | 📅 2026-12-18
 
-A terrifying T rex combined with a dodo
+an updated fork of the eating animation mod
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dodorex/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dodorex}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/eating-animation-updated/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/eating-animation-updated}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/HHl91IgK/9d7e31e81a6b188cb0d06e7e46b46994aad5e91b_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/60w46kDQ/fe7192fcd85c86a4f9d488365653e408a34602e4.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="UI glow" event="url{https://modrinth.com/mod/ui-glow}"
+...button-text text="Chocolate Sword" event="url{https://modrinth.com/mod/chocolate-sword}"
 
-👤 playor4747 | 📅 2026-12-18
+👤 Amorla | 📅 2026-12-18
 
-this is an mod that high lighets the squere with all only items you select like if you select totem 
+This Minecraft mod adds a chocolate sword – the ultimate weapon that takes everyone out in a single 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ui-glow/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ui-glow}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/chocolate-sword/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/chocolate-sword}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/H0Lc32Ln/7aec564736ebfad8025f1c89c5bcb906910bb391_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/F5qWiUhG/aa01cb6c2116b80cd7e665cf43f489627694283c_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Keepshot" event="url{https://modrinth.com/mod/keepshot}"
+...button-text text="Ability Progression" event="url{https://modrinth.com/mod/ability_progression}"
 
-👤 SmileLulz | 📅 2026-12-18
+👤 Warcar | 📅 2026-12-18
 
-📸 Turn your Spyglass into a Camera!
+Datapack centered mod that allows setting requirements for abilities in mine mine no mi and more
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/keepshot/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/keepshot}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ability_progression/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ability_progression}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/GuBQ5BBf/d76a6a0e6f344e7c475036b464f6aaea4a30c012_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/4TIFsuWt/c2db19a614e787cce782acba98668271eefdf27b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="drillmods" event="url{https://modrinth.com/mod/drillmods}"
+...button-text text="M4id" event="url{https://modrinth.com/mod/m4id}"
 
-👤 liam_kawaii00 | 📅 2026-12-18
+👤 DoctorM4id | 📅 2026-12-18
 
-add drill and better in minecraft
+A kotlin library. heart of M4id Studio's mods.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/drillmods/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/drillmods}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/m4id/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/m4id}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ add drill and better in minecraft
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：灵感闪耀的光芒
-© 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)
+🖼️ 壁纸：黑白相映的冬天
+© 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Launcher 2.2.74xx](https://minecraft.wiki/Launcher_2.2.74xx)
+📖 **Wiki 推荐**：[Java Edition item texture history/Studded Boots](https://minecraft.wiki/Java_Edition_item_texture_history%2FStudded_Boots)
 
-⏰ 更新时间：2026-12-18 04:57:19
+⏰ 更新时间：2026-12-18 17:36:50
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
