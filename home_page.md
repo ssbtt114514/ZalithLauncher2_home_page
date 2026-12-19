@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-19 04:50:42
+// 生成时间：2026-12-19 16:52:42
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"我们要一直往上爬，总有一天抵达月亮吧。"*
+> *"不要太小看人类了！"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{我们要一直往上爬，总有一天抵达月亮吧。}"
+...button-text text="📋 复制" event="copy{不要太小看人类了！}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecraft%3A_The_Crash%2F1CHP}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_protocol%2FParticles}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -175,14 +175,14 @@ Grow grapes and other crops, brew wine, beer, and spirits, smoke cigars, and aut
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：黑白相映的冬天
-© 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
+🖼️ 壁纸：温暖极夜
+© 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Minecraft: The Crash/1CHP](https://minecraft.wiki/Minecraft%3A_The_Crash%2F1CHP)
+📖 **Wiki 推荐**：[Java Edition protocol/Particles](https://minecraft.wiki/Java_Edition_protocol%2FParticles)
 
-⏰ 更新时间：2026-12-19 04:50:42
+⏰ 更新时间：2026-12-19 16:52:42
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
