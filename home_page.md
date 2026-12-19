@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-18 17:36:50
+// 生成时间：2026-12-19 04:50:42
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"“奥雷里亚诺”，他悲伤的敲下发报键，“马孔多在下雨”。"*
+> *"我们要一直往上爬，总有一天抵达月亮吧。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{“奥雷里亚诺”，他悲伤的敲下发报键，“马孔多在下雨”。}"
+...button-text text="📋 复制" event="copy{我们要一直往上爬，总有一天抵达月亮吧。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_item_texture_history%2FStudded_Boots}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecraft%3A_The_Crash%2F1CHP}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,83 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/BQGEhFI1/acdb05837d4d6a196fb98815b608a572688f69d8_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/h8QTC23H/6e89c8512adeff57443b336d48601dd7e96342dc.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dimension Tint" event="url{https://modrinth.com/mod/dimension-tint}"
+...button-text text="Friend's Wine Meme" event="url{https://modrinth.com/mod/friends-wine-meme}"
 
-👤 KSS557 | 📅 2026-12-18
+👤 sf326 | 📅 2026-12-19
 
-Display the nickname color corresponding to the relevant dimension in the player list (Tab)
+A Chinese Meme Mod.
+It can make your world more interesting.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dimension-tint/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dimension-tint}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/friends-wine-meme/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/friends-wine-meme}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/wFzwA1E2/37f65f84f71bec1ead4eae7393d77632fa6695dc.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/lbgotB86/e30e8f5425f5c90c95d327945a9aa82febaaf552_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Eating Animation (Updated)" event="url{https://modrinth.com/mod/eating-animation-updated}"
+...button-text text="omoti chest" event="url{https://modrinth.com/mod/omotichest}"
 
-👤 Jom3a | 📅 2026-12-18
+👤 nekosefi3 | 📅 2026-12-19
 
-an updated fork of the eating animation mod
+Thank you for your patience!
+These chests offer 108 inventory slots and can display icons for up to 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/eating-animation-updated/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/eating-animation-updated}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/omotichest/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/omotichest}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/60w46kDQ/fe7192fcd85c86a4f9d488365653e408a34602e4.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/2eKb4wPk/0ac158456f8b6075cd01fd325853133c79d20736_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Chocolate Sword" event="url{https://modrinth.com/mod/chocolate-sword}"
+...button-text text="Dungeon Totems & Stuff" event="url{https://modrinth.com/mod/dungeon-totems-and-stuff}"
 
-👤 Amorla | 📅 2026-12-18
+👤 6_22.. | 📅 2026-12-19
 
-This Minecraft mod adds a chocolate sword – the ultimate weapon that takes everyone out in a single 
+This mod adds totems and various items from Minecraft Dungeons 1 & 2 .
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/chocolate-sword/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/chocolate-sword}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dungeon-totems-and-stuff/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dungeon-totems-and-stuff}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/F5qWiUhG/aa01cb6c2116b80cd7e665cf43f489627694283c_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/veRuWh3p/86e14b7e17c4d264a06be69c53200f1c6bcc8e7d_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Ability Progression" event="url{https://modrinth.com/mod/ability_progression}"
+...button-text text="Cinder (Particle Culling)" event="url{https://modrinth.com/mod/cinder-justelias}"
 
-👤 Warcar | 📅 2026-12-18
+👤 justElias | 📅 2026-12-19
 
-Datapack centered mod that allows setting requirements for abilities in mine mine no mi and more
+A lightweight Fabric mod that makes particles way less laggy, without making them look worse.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ability_progression/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ability_progression}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cinder-justelias/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cinder-justelias}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/4TIFsuWt/c2db19a614e787cce782acba98668271eefdf27b_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/98ItUzVF/ed8b341367c8dc474d37b85b73f2a91c6d8845a1_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="M4id" event="url{https://modrinth.com/mod/m4id}"
+...button-text text="Drunkard" event="url{https://modrinth.com/mod/drunkard}"
 
-👤 DoctorM4id | 📅 2026-12-18
+👤 lalibo137 | 📅 2026-12-19
 
-A kotlin library. heart of M4id Studio's mods.
+Grow grapes and other crops, brew wine, beer, and spirits, smoke cigars, and automate your Minecraft
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/m4id/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/m4id}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/drunkard/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/drunkard}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +180,9 @@ A kotlin library. heart of M4id Studio's mods.
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition item texture history/Studded Boots](https://minecraft.wiki/Java_Edition_item_texture_history%2FStudded_Boots)
+📖 **Wiki 推荐**：[Minecraft: The Crash/1CHP](https://minecraft.wiki/Minecraft%3A_The_Crash%2F1CHP)
 
-⏰ 更新时间：2026-12-18 17:36:50
+⏰ 更新时间：2026-12-19 04:50:42
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
