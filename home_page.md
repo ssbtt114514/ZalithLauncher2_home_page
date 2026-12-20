@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-20 04:39:26
+// 生成时间：2026-12-20 17:07:25
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"飒爽英姿闯江湖，诗酒茶话莫孤独。"*
+> *"长大之后的我们啊再穿梭着时空。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{飒爽英姿闯江湖，诗酒茶话莫孤独。}"
+...button-text text="📋 复制" event="copy{长大之后的我们啊再穿梭着时空。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_block_render_history%2FWaxed_Copper_Chain}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Deep_Freeze}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/cb8rhQd9/d1fe8b9a029360e342b49f9b3f5d576e13b4f6eb_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/pB1iVfQO/472e19b7979e4f318c0fe81f68e555812fcffd34_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Mebahel's RPG - Villager Quests and Companions: Lang Repairer" event="url{https://modrinth.com/mod/mebahels-rpg-villager-quests-and-companions-lang-rapierer}"
+...button-text text="Structure Modernizer" event="url{https://modrinth.com/mod/structure-modernizer}"
 
-👤 HolodCold | 📅 2026-12-20
+👤 ewanhowell5195 | 📅 2026-12-20
 
-This is an add-on for Mebahel's RPG - Villager Quests and Companions
+Turns Minecraft's hardcoded structures into datapack files, so you can edit them like any other jigs
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mebahels-rpg-villager-quests-and-companions-lang-rapierer/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mebahels-rpg-villager-quests-and-companions-lang-rapierer}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/structure-modernizer/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/structure-modernizer}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Iwrso8nm/da5d05cb6e55d8c77ef9d09fb4e11a58c4f12092.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/8GOsZoxD/290a958bce317661950338bcc11ac1aa7a473e10_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Cozy QoL" event="url{https://modrinth.com/mod/cozy-qol}"
+...button-text text="Vanilla Shaders for Sodium" event="url{https://modrinth.com/mod/vanilla-shaders-for-sodium}"
 
-👤 rrosary | 📅 2026-12-20
+👤 ewanhowell5195 | 📅 2026-12-20
 
-A configurable collection of client-side quality-of-life features for Minecraft, with HUD improvemen
+Makes resource packs with vanilla core shaders work with Sodium, unmodified!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cozy-qol/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cozy-qol}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vanilla-shaders-for-sodium/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vanilla-shaders-for-sodium}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/g5qj1I6L/ca335c9a2c8a04cf477a15b060c7b3911f274615.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ZcLPAh8X/d57271c3b4d22d9faf17b302704321b94414987d.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="CopyPic" event="url{https://modrinth.com/mod/copypic}"
+...button-text text="CBubblechat" event="url{https://modrinth.com/mod/cbubblechat}"
 
-👤 Dlantik | 📅 2026-12-20
+👤 VeortGT | 📅 2026-12-20
 
-The mod adds a button in the chat for copying a screenshot to the clipboard.
+A Simple ClientSideMod where you can have a Bubblechat Above Your Head
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/copypic/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/copypic}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cbubblechat/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cbubblechat}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/14tYJjIh/61abde47b84fc6ce64a7247b319ab6a67de00f80_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/kAjkIFrz/dd2e364610021ae5777fb82e32375d6db6f9d905_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dochi`s Spawn Control" event="url{https://modrinth.com/mod/dochis-spawn-control}"
+...button-text text="Better Minecarts" event="url{https://modrinth.com/mod/better-minecarts-linkered}"
 
-👤 great_dochi | 📅 2026-12-20
+👤 Linkered | 📅 2026-12-20
 
-It is designed for modpack creators, server owners, and adventure map makers who need direct control
+Link minecarts with chains and build real trains pulled by Furnace Minecarts, all made from vanilla 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dochis-spawn-control/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dochis-spawn-control}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/better-minecarts-linkered/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/better-minecarts-linkered}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/9zWs1x9y/e45c6f8d45959fd7e72b8c0c42d2d77029047daf_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/xgzkRkxz/aceba1b08c0cc9a303dddec3787f8281f0ed06b3_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Forging Legends" event="url{https://modrinth.com/mod/forging-legends}"
+...button-text text="Fireward" event="url{https://modrinth.com/mod/fireward}"
 
-👤 BlackSquid7201 | 📅 2026-12-20
+👤 Faefluffkrist | 📅 2026-12-20
 
-Introduce a new enchantment mode, with improved disassembly and combination functions
+Light campfires and nearby hostile mobs will avoid its protective area, making campsites, outposts, 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/forging-legends/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/forging-legends}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/fireward/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/fireward}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Introduce a new enchantment mode, with improved disassembly and combination func
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：温暖极夜
-© 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)
+🖼️ 壁纸：班夫的美景
+© 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition block render history/Waxed Copper Chain](https://minecraft.wiki/Bedrock_Edition_block_render_history%2FWaxed_Copper_Chain)
+📖 **Wiki 推荐**：[Deep Freeze](https://minecraft.wiki/Deep_Freeze)
 
-⏰ 更新时间：2026-12-20 04:39:26
+⏰ 更新时间：2026-12-20 17:07:25
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
