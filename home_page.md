@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-19 16:52:42
+// 生成时间：2026-12-20 04:39:26
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"不要太小看人类了！"*
+> *"飒爽英姿闯江湖，诗酒茶话莫孤独。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{不要太小看人类了！}"
+...button-text text="📋 复制" event="copy{飒爽英姿闯江湖，诗酒茶话莫孤独。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_protocol%2FParticles}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_block_render_history%2FWaxed_Copper_Chain}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,83 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/h8QTC23H/6e89c8512adeff57443b336d48601dd7e96342dc.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/cb8rhQd9/d1fe8b9a029360e342b49f9b3f5d576e13b4f6eb_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Friend's Wine Meme" event="url{https://modrinth.com/mod/friends-wine-meme}"
+...button-text text="Mebahel's RPG - Villager Quests and Companions: Lang Repairer" event="url{https://modrinth.com/mod/mebahels-rpg-villager-quests-and-companions-lang-rapierer}"
 
-👤 sf326 | 📅 2026-12-19
+👤 HolodCold | 📅 2026-12-20
 
-A Chinese Meme Mod.
-It can make your world more interesting.
+This is an add-on for Mebahel's RPG - Villager Quests and Companions
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/friends-wine-meme/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/friends-wine-meme}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mebahels-rpg-villager-quests-and-companions-lang-rapierer/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mebahels-rpg-villager-quests-and-companions-lang-rapierer}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/lbgotB86/e30e8f5425f5c90c95d327945a9aa82febaaf552_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Iwrso8nm/da5d05cb6e55d8c77ef9d09fb4e11a58c4f12092.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="omoti chest" event="url{https://modrinth.com/mod/omotichest}"
+...button-text text="Cozy QoL" event="url{https://modrinth.com/mod/cozy-qol}"
 
-👤 nekosefi3 | 📅 2026-12-19
+👤 rrosary | 📅 2026-12-20
 
-Thank you for your patience!
-These chests offer 108 inventory slots and can display icons for up to 
+A configurable collection of client-side quality-of-life features for Minecraft, with HUD improvemen
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/omotichest/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/omotichest}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cozy-qol/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cozy-qol}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/2eKb4wPk/0ac158456f8b6075cd01fd325853133c79d20736_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/g5qj1I6L/ca335c9a2c8a04cf477a15b060c7b3911f274615.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dungeon Totems & Stuff" event="url{https://modrinth.com/mod/dungeon-totems-and-stuff}"
+...button-text text="CopyPic" event="url{https://modrinth.com/mod/copypic}"
 
-👤 6_22.. | 📅 2026-12-19
+👤 Dlantik | 📅 2026-12-20
 
-This mod adds totems and various items from Minecraft Dungeons 1 & 2 .
+The mod adds a button in the chat for copying a screenshot to the clipboard.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dungeon-totems-and-stuff/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dungeon-totems-and-stuff}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/copypic/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/copypic}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/veRuWh3p/86e14b7e17c4d264a06be69c53200f1c6bcc8e7d_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/14tYJjIh/61abde47b84fc6ce64a7247b319ab6a67de00f80_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Cinder (Particle Culling)" event="url{https://modrinth.com/mod/cinder-justelias}"
+...button-text text="Dochi`s Spawn Control" event="url{https://modrinth.com/mod/dochis-spawn-control}"
 
-👤 justElias | 📅 2026-12-19
+👤 great_dochi | 📅 2026-12-20
 
-A lightweight Fabric mod that makes particles way less laggy, without making them look worse.
+It is designed for modpack creators, server owners, and adventure map makers who need direct control
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cinder-justelias/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cinder-justelias}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dochis-spawn-control/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dochis-spawn-control}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/98ItUzVF/ed8b341367c8dc474d37b85b73f2a91c6d8845a1_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/9zWs1x9y/e45c6f8d45959fd7e72b8c0c42d2d77029047daf_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Drunkard" event="url{https://modrinth.com/mod/drunkard}"
+...button-text text="Forging Legends" event="url{https://modrinth.com/mod/forging-legends}"
 
-👤 lalibo137 | 📅 2026-12-19
+👤 BlackSquid7201 | 📅 2026-12-20
 
-Grow grapes and other crops, brew wine, beer, and spirits, smoke cigars, and automate your Minecraft
+Introduce a new enchantment mode, with improved disassembly and combination functions
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/drunkard/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/drunkard}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/forging-legends/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/forging-legends}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -180,9 +178,9 @@ Grow grapes and other crops, brew wine, beer, and spirits, smoke cigars, and aut
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition protocol/Particles](https://minecraft.wiki/Java_Edition_protocol%2FParticles)
+📖 **Wiki 推荐**：[Bedrock Edition block render history/Waxed Copper Chain](https://minecraft.wiki/Bedrock_Edition_block_render_history%2FWaxed_Copper_Chain)
 
-⏰ 更新时间：2026-12-19 16:52:42
+⏰ 更新时间：2026-12-20 04:39:26
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
