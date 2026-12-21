@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-20 17:07:25
+// 生成时间：2026-12-21 05:07:19
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"长大之后的我们啊再穿梭着时空。"*
+> *"取法于上，仅得为中；取法于中，故为其下。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{长大之后的我们啊再穿梭着时空。}"
+...button-text text="📋 复制" event="copy{取法于上，仅得为中；取法于中，故为其下。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Deep_Freeze}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_beta_1.2.13.6}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/pB1iVfQO/472e19b7979e4f318c0fe81f68e555812fcffd34_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/gfLHzcCf/d0f0dbbb7bed26950c8baca5d7dc204259093af0_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Structure Modernizer" event="url{https://modrinth.com/mod/structure-modernizer}"
+...button-text text="Create: Cheaper Recipes" event="url{https://modrinth.com/mod/create-cheaper-recipes}"
 
-👤 ewanhowell5195 | 📅 2026-12-20
+👤 itzdragoncze | 📅 2026-12-21
 
-Turns Minecraft's hardcoded structures into datapack files, so you can edit them like any other jigs
+Makes 64 Create Mod Recipes Cheaper.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/structure-modernizer/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/structure-modernizer}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-cheaper-recipes/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-cheaper-recipes}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/8GOsZoxD/290a958bce317661950338bcc11ac1aa7a473e10_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/pB7H3tNq/a252e26685c30f1ae82a47b087b01fa6b968a6f1_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Vanilla Shaders for Sodium" event="url{https://modrinth.com/mod/vanilla-shaders-for-sodium}"
+...button-text text="Cool Rain ReForged - Mod Compat" event="url{https://modrinth.com/mod/cool-rain-immersive-weathering-compat}"
 
-👤 ewanhowell5195 | 📅 2026-12-20
+👤 v3rym3gafun | 📅 2026-12-21
 
-Makes resource packs with vanilla core shaders work with Sodium, unmodified!
+This datapack makes Cool Rain's audio work with blocks from other mods.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vanilla-shaders-for-sodium/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vanilla-shaders-for-sodium}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cool-rain-immersive-weathering-compat/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cool-rain-immersive-weathering-compat}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ZcLPAh8X/d57271c3b4d22d9faf17b302704321b94414987d.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Np6dQhwS/1bedebeacba8839bcd2e777d97961a3437d35df5.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="CBubblechat" event="url{https://modrinth.com/mod/cbubblechat}"
+...button-text text="More Bushes" event="url{https://modrinth.com/mod/more-bushes}"
 
-👤 VeortGT | 📅 2026-12-20
+👤 Spucio | 📅 2026-12-21
 
-A Simple ClientSideMod where you can have a Bubblechat Above Your Head
+This mod adds a couple new types of berries and bushes in different dimensions
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cbubblechat/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cbubblechat}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/more-bushes/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/more-bushes}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/kAjkIFrz/dd2e364610021ae5777fb82e32375d6db6f9d905_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/A3jaYWrA/9ab4153196c234d7c82c5890f1bf348eb8b39546.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Better Minecarts" event="url{https://modrinth.com/mod/better-minecarts-linkered}"
+...button-text text="Shards & Pieces" event="url{https://modrinth.com/mod/shards-pieces}"
 
-👤 Linkered | 📅 2026-12-20
+👤 Spucio | 📅 2026-12-21
 
-Link minecarts with chains and build real trains pulled by Furnace Minecarts, all made from vanilla 
+This mod adds shards and pieces of ores.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/better-minecarts-linkered/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/better-minecarts-linkered}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shards-pieces/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shards-pieces}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/xgzkRkxz/aceba1b08c0cc9a303dddec3787f8281f0ed06b3_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/dbZlnEWo/ff991e6d2f1494d0ecec18d103cc85d11cc965a9_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Fireward" event="url{https://modrinth.com/mod/fireward}"
+...button-text text="Enhanced Original Otems" event="url{https://modrinth.com/mod/enhanced-original-otems}"
 
-👤 Faefluffkrist | 📅 2026-12-20
+👤 JadeCyan | 📅 2026-12-21
 
-Light campfires and nearby hostile mobs will avoid its protective area, making campsites, outposts, 
+Enhances vanilla items without adding new ones.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/fireward/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/fireward}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/enhanced-original-otems/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/enhanced-original-otems}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ Light campfires and nearby hostile mobs will avoid its protective area, making c
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Deep Freeze](https://minecraft.wiki/Deep_Freeze)
+📖 **Wiki 推荐**：[Bedrock Edition beta 1.2.13.6](https://minecraft.wiki/Bedrock_Edition_beta_1.2.13.6)
 
-⏰ 更新时间：2026-12-20 17:07:25
+⏰ 更新时间：2026-12-21 05:07:19
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
