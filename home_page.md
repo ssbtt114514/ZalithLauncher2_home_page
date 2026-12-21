@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-21 05:07:19
+// 生成时间：2026-12-21 20:58:45
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"取法于上，仅得为中；取法于中，故为其下。"*
+> *"无坚不摧在于防御；而进攻才有获胜的可能。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{取法于上，仅得为中；取法于中，故为其下。}"
+...button-text text="📋 复制" event="copy{无坚不摧在于防御；而进攻才有获胜的可能。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_beta_1.2.13.6}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/End_Barrens}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/gfLHzcCf/d0f0dbbb7bed26950c8baca5d7dc204259093af0_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/vDRQ9P4P/402028d89c5939687cb9494aa11d0ce19cd71dfb_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Create: Cheaper Recipes" event="url{https://modrinth.com/mod/create-cheaper-recipes}"
+...button-text text="Sodium Config Presets" event="url{https://modrinth.com/mod/sodium-config-presets}"
 
-👤 itzdragoncze | 📅 2026-12-21
+👤 ol1v3 | 📅 2026-12-21
 
-Makes 64 Create Mod Recipes Cheaper.
+Save your Sodium video settings and shader settings as presets, and switch between them with one cli
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-cheaper-recipes/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-cheaper-recipes}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sodium-config-presets/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sodium-config-presets}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/pB7H3tNq/a252e26685c30f1ae82a47b087b01fa6b968a6f1_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/8YWs5c3x/06966069092a14aec91bada0eb687f406a590196_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Cool Rain ReForged - Mod Compat" event="url{https://modrinth.com/mod/cool-rain-immersive-weathering-compat}"
+...button-text text="Readable Signs" event="url{https://modrinth.com/mod/readable-signs}"
 
-👤 v3rym3gafun | 📅 2026-12-21
+👤 ol1v3 | 📅 2026-12-21
 
-This datapack makes Cool Rain's audio work with blocks from other mods.
+Increases text size on signs with only a few letters, making them more legible at a distance.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cool-rain-immersive-weathering-compat/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cool-rain-immersive-weathering-compat}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/readable-signs/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/readable-signs}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Np6dQhwS/1bedebeacba8839bcd2e777d97961a3437d35df5.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/aJ0qT0rd/92c97926153a1407ad61f3e2130e8be1edf4e5fc_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="More Bushes" event="url{https://modrinth.com/mod/more-bushes}"
+...button-text text="Mediumcore Gamemode" event="url{https://modrinth.com/mod/mediumcore-gamemode}"
 
-👤 Spucio | 📅 2026-12-21
+👤 ol1v3 | 📅 2026-12-21
 
-This mod adds a couple new types of berries and bushes in different dimensions
+A difficulty between survival and hardcore: every death costs a heart of max health, and enchanted g
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/more-bushes/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/more-bushes}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mediumcore-gamemode/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mediumcore-gamemode}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/A3jaYWrA/9ab4153196c234d7c82c5890f1bf348eb8b39546.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/1DGnLdFI/5668b8b913cc5e956784ce7b0d7520a755d6e289_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Shards & Pieces" event="url{https://modrinth.com/mod/shards-pieces}"
+...button-text text="Multiplayer Pause" event="url{https://modrinth.com/mod/multiplayer-pause}"
 
-👤 Spucio | 📅 2026-12-21
+👤 Flashback00 | 📅 2026-12-21
 
-This mod adds shards and pieces of ores.
+Pause your multiplayer server when everyone opens the pause menu. Perfect for playing alone on a ser
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shards-pieces/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shards-pieces}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/multiplayer-pause/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/multiplayer-pause}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/dbZlnEWo/ff991e6d2f1494d0ecec18d103cc85d11cc965a9_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/nRrJVFJv/b3d9e798c26d30049f1c5a290b805fe3ed207295_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Enhanced Original Otems" event="url{https://modrinth.com/mod/enhanced-original-otems}"
+...button-text text="363 Updater" event="url{https://modrinth.com/mod/363-updater}"
 
-👤 JadeCyan | 📅 2026-12-21
+👤 xingguangcuican6666 | 📅 2026-12-21
 
-Enhances vanilla items without adding new ones.
+A easy updater for modrinth modpack.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/enhanced-original-otems/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/enhanced-original-otems}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/363-updater/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/363-updater}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Enhances vanilla items without adding new ones.
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：班夫的美景
-© 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
+🖼️ 壁纸：最长之夜的金色光芒
+© 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition beta 1.2.13.6](https://minecraft.wiki/Bedrock_Edition_beta_1.2.13.6)
+📖 **Wiki 推荐**：[End Barrens](https://minecraft.wiki/End_Barrens)
 
-⏰ 更新时间：2026-12-21 05:07:19
+⏰ 更新时间：2026-12-21 20:58:45
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
