@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-21 20:58:45
+// 生成时间：2026-12-22 19:04:46
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"无坚不摧在于防御；而进攻才有获胜的可能。"*
+> *"是孤独着却更开阔了，每一天笨拙地练习着。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{无坚不摧在于防御；而进攻才有获胜的可能。}"
+...button-text text="📋 复制" event="copy{是孤独着却更开阔了，每一天笨拙地练习着。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/End_Barrens}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_item_texture_history%2FSquid_Spawn_Egg}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/vDRQ9P4P/402028d89c5939687cb9494aa11d0ce19cd71dfb_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/oEiXEwNg/ceae71de89860e3a3bad24ce7026eb3b5459e7db_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Sodium Config Presets" event="url{https://modrinth.com/mod/sodium-config-presets}"
+...button-text text="More Chest Variants - Nature's Spirit" event="url{https://modrinth.com/mod/moremcv-ns}"
 
-👤 ol1v3 | 📅 2026-12-21
+👤 angrydino42 | 📅 2026-12-22
 
-Save your Sodium video settings and shader settings as presets, and switch between them with one cli
+Adds new chests in the style of More Chest Variants for Nature's Spirit
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sodium-config-presets/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sodium-config-presets}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/moremcv-ns/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/moremcv-ns}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/8YWs5c3x/06966069092a14aec91bada0eb687f406a590196_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/eMCkSwFa/3807b931e52d7bad073afa7081ce43c99f408331_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Readable Signs" event="url{https://modrinth.com/mod/readable-signs}"
+...button-text text="Titan's Gauntlet and Armor" event="url{https://modrinth.com/mod/titans-gauntlet}"
 
-👤 ol1v3 | 📅 2026-12-21
+👤 DikopaGames | 📅 2026-12-22
 
-Increases text size on signs with only a few letters, making them more legible at a distance.
+This mod adds new gauntlet and armor. Read description for more.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/readable-signs/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/readable-signs}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/titans-gauntlet/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/titans-gauntlet}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/aJ0qT0rd/92c97926153a1407ad61f3e2130e8be1edf4e5fc_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/XGQ8Ievx/1d5a63ce007bad08aa5fa74d6e1a35f98d9bcdb2.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Mediumcore Gamemode" event="url{https://modrinth.com/mod/mediumcore-gamemode}"
+...button-text text="Bloody Hell!" event="url{https://modrinth.com/mod/bloody-hell}"
 
-👤 ol1v3 | 📅 2026-12-21
+👤 AgusDropOut | 📅 2026-12-22
 
-A difficulty between survival and hardcore: every death costs a heart of max health, and enchanted g
+Blood magic, cosmic horror and a fallen kingdom. The more you learn, the more the world turns agains
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mediumcore-gamemode/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mediumcore-gamemode}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bloody-hell/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bloody-hell}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/1DGnLdFI/5668b8b913cc5e956784ce7b0d7520a755d6e289_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/fO7YpGbp/6990342beec19b875af5778f7c0aef45c27a3158_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Multiplayer Pause" event="url{https://modrinth.com/mod/multiplayer-pause}"
+...button-text text="Story Mode – Witch's Hut" event="url{https://modrinth.com/mod/story-mode-witchs-hut}"
 
-👤 Flashback00 | 📅 2026-12-21
+👤 The_wither_storm_fan | 📅 2026-12-22
 
-Pause your multiplayer server when everyone opens the pause menu. Perfect for playing alone on a ser
+Adds the Witch's Hut from Minecraft: Story Mode Episode 4, complete with its iconic cake!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/multiplayer-pause/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/multiplayer-pause}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/story-mode-witchs-hut/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/story-mode-witchs-hut}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/nRrJVFJv/b3d9e798c26d30049f1c5a290b805fe3ed207295_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/gThg4eir/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="363 Updater" event="url{https://modrinth.com/mod/363-updater}"
+...button-text text="胧影剑录 · Oborokage" event="url{https://modrinth.com/mod/oborokage}"
 
-👤 xingguangcuican6666 | 📅 2026-12-21
+👤 lqr2264056739 | 📅 2026-12-22
 
-A easy updater for modrinth modpack.
+Five original katana with iaido, dual-blade combos, parries and cinematic ultimates, plus swordsmen,
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/363-updater/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/363-updater}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/oborokage/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/oborokage}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ A easy updater for modrinth modpack.
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：最长之夜的金色光芒
-© 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
+🖼️ 壁纸：披上璀璨灯饰
+© 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[End Barrens](https://minecraft.wiki/End_Barrens)
+📖 **Wiki 推荐**：[Bedrock Edition item texture history/Squid Spawn Egg](https://minecraft.wiki/Bedrock_Edition_item_texture_history%2FSquid_Spawn_Egg)
 
-⏰ 更新时间：2026-12-21 20:58:45
+⏰ 更新时间：2026-12-22 19:04:46
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
