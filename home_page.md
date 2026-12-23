@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-23 05:43:45
+// 生成时间：2026-12-23 18:54:20
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"成熟的人眼里满是前途，稚嫩的人眼里满是爱恨情仇。"*
+> *"在隆冬，我终于明白，我身上有一个不可战胜的夏天。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{成熟的人眼里满是前途，稚嫩的人眼里满是爱恨情仇。}"
+...button-text text="📋 复制" event="copy{在隆冬，我终于明白，我身上有一个不可战胜的夏天。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bastion_Remnant%2FBlueprints%2Fbastion-hoglin_stable-small_stables-outer_2}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_unrecognized_keys}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,85 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/KailfzYw/33b7e5fb93ebe4b19a036610329ceb2d20c7a1f9_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/jxqzlCOj/df8235dcfc545cae2dfdaf70d2704bf375036daf_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="FFDeathRules" event="url{https://modrinth.com/mod/ffdeathrules}"
+...button-text text="Server Bot Manager" event="url{https://modrinth.com/mod/server-bot-manager}"
 
-👤 Fyxe | 📅 2026-12-23
+👤 Cotii_Projects | 📅 2026-12-23
 
-Makes death configurable per server, player, team, permission, etc. Allows for more granular control
+Fill your server with test bots that count as real players: they wear armor, walk, jump, follow, fig
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ffdeathrules/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ffdeathrules}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/server-bot-manager/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/server-bot-manager}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/QtIW3dRH/7a198542d23303d69a9ecf58e55cdbae9a94bdbf_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/doS1fzzw/6561ea44c66deb5e3b875fc73241c3e114f7252e_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="STR - Light Enchanted" event="url{https://modrinth.com/mod/str-light-enchanted}"
+...button-text text="PvZ Kill VFX" event="url{https://modrinth.com/mod/pvz-kill-vfx}"
 
-👤 Mr.Gustav | 📅 2026-12-23
+👤 Cotii_Projects | 📅 2026-12-23
 
-Tired of flat lighting? Solution!
-Manual simple ray tracing mod for builders and survival builders
+Every kill pops the PvZ GW 2 kill that fades out where it died, plus a punchy kill sound only you he
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/str-light-enchanted/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/str-light-enchanted}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/pvz-kill-vfx/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/pvz-kill-vfx}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/dG0ND9uS/icon.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Kd9WNUiH/9cf748f340f002dbb37439d3d11c02ae14a2dc7a.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Pixel Invulnerable Npcs" event="url{https://modrinth.com/mod/pixelinvulnerablenpcs}"
+...button-text text="CotiiUILib" event="url{https://modrinth.com/mod/cotiiuilib}"
 
-👤 Reietto | 📅 2026-12-23
+👤 Cotii_Projects | 📅 2026-12-23
 
-Makes Pixelmon Reforged Npcs Invulnerable
-Dependencies: 
-  Pixelmon-1.21.1-9.4.1-universal.jar
-  Neo
+Side panel UI library used by CubOsu!, QuickTime Events and other Cotii_Art mods: sliders, dropdowns
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/pixelinvulnerablenpcs/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/pixelinvulnerablenpcs}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cotiiuilib/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cotiiuilib}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/oVkblnoE/icon.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/o3T5vt5O/74f712e9326ccc56ba44db908717dab8f9eeb086_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Game Crasher" event="url{https://modrinth.com/mod/gamecrasher}"
+...button-text text="Cobblemon Oak package" event="url{https://modrinth.com/mod/cobblemon-oak-package}"
 
-👤 BestGamer6852 | 📅 2026-12-23
+👤 HappyMorphose | 📅 2026-12-23
 
-Use /crash to crash Minecraft
+A package from Professor Oak. Fifteen points. Your adventure, your supplies.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/gamecrasher/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/gamecrasher}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cobblemon-oak-package/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cobblemon-oak-package}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/lMO0B5Gj/3e6eddacc530e20617fc5f43629549a4dc321ae6.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/FEThdwgi/f3c2fabcb6cbe7ce6c2e55d61a56423e0a91a950_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Be My Eyes" event="url{https://modrinth.com/mod/be-my-eyes}"
+...button-text text="Bona Fide Fusions [Cobblemon]" event="url{https://modrinth.com/mod/bona-fide-fusions-cobblemon}"
 
-👤 aojiangQAQ | 📅 2026-12-23
+👤 ToonSkin | 📅 2026-12-23
 
-A two-player co-op challenge: one player controls a shared body without sight, while the other sees 
+A collaborative add-on that adds a few unique Pokémon fusions!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/be-my-eyes/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/be-my-eyes}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bona-fide-fusions-cobblemon/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bona-fide-fusions-cobblemon}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -177,14 +173,14 @@ A two-player co-op challenge: one player controls a shared body without sight, w
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：披上璀璨灯饰
-© 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
+🖼️ 壁纸：圣诞节前夜
+© 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bastion Remnant/Blueprints/bastion-hoglin stable-small stables-outer 2](https://minecraft.wiki/Bastion_Remnant%2FBlueprints%2Fbastion-hoglin_stable-small_stables-outer_2)
+📖 **Wiki 推荐**：[Java Edition unrecognized keys](https://minecraft.wiki/Java_Edition_unrecognized_keys)
 
-⏰ 更新时间：2026-12-23 05:43:45
+⏰ 更新时间：2026-12-23 18:54:20
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
