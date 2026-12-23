@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-22 19:04:46
+// 生成时间：2026-12-23 05:43:45
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"是孤独着却更开阔了，每一天笨拙地练习着。"*
+> *"成熟的人眼里满是前途，稚嫩的人眼里满是爱恨情仇。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{是孤独着却更开阔了，每一天笨拙地练习着。}"
+...button-text text="📋 复制" event="copy{成熟的人眼里满是前途，稚嫩的人眼里满是爱恨情仇。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_item_texture_history%2FSquid_Spawn_Egg}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bastion_Remnant%2FBlueprints%2Fbastion-hoglin_stable-small_stables-outer_2}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,85 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/oEiXEwNg/ceae71de89860e3a3bad24ce7026eb3b5459e7db_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/KailfzYw/33b7e5fb93ebe4b19a036610329ceb2d20c7a1f9_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="More Chest Variants - Nature's Spirit" event="url{https://modrinth.com/mod/moremcv-ns}"
+...button-text text="FFDeathRules" event="url{https://modrinth.com/mod/ffdeathrules}"
 
-👤 angrydino42 | 📅 2026-12-22
+👤 Fyxe | 📅 2026-12-23
 
-Adds new chests in the style of More Chest Variants for Nature's Spirit
+Makes death configurable per server, player, team, permission, etc. Allows for more granular control
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/moremcv-ns/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/moremcv-ns}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ffdeathrules/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ffdeathrules}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/eMCkSwFa/3807b931e52d7bad073afa7081ce43c99f408331_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/QtIW3dRH/7a198542d23303d69a9ecf58e55cdbae9a94bdbf_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Titan's Gauntlet and Armor" event="url{https://modrinth.com/mod/titans-gauntlet}"
+...button-text text="STR - Light Enchanted" event="url{https://modrinth.com/mod/str-light-enchanted}"
 
-👤 DikopaGames | 📅 2026-12-22
+👤 Mr.Gustav | 📅 2026-12-23
 
-This mod adds new gauntlet and armor. Read description for more.
+Tired of flat lighting? Solution!
+Manual simple ray tracing mod for builders and survival builders
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/titans-gauntlet/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/titans-gauntlet}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/str-light-enchanted/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/str-light-enchanted}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/XGQ8Ievx/1d5a63ce007bad08aa5fa74d6e1a35f98d9bcdb2.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/dG0ND9uS/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Bloody Hell!" event="url{https://modrinth.com/mod/bloody-hell}"
+...button-text text="Pixel Invulnerable Npcs" event="url{https://modrinth.com/mod/pixelinvulnerablenpcs}"
 
-👤 AgusDropOut | 📅 2026-12-22
+👤 Reietto | 📅 2026-12-23
 
-Blood magic, cosmic horror and a fallen kingdom. The more you learn, the more the world turns agains
+Makes Pixelmon Reforged Npcs Invulnerable
+Dependencies: 
+  Pixelmon-1.21.1-9.4.1-universal.jar
+  Neo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bloody-hell/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bloody-hell}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/pixelinvulnerablenpcs/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/pixelinvulnerablenpcs}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/fO7YpGbp/6990342beec19b875af5778f7c0aef45c27a3158_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/oVkblnoE/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Story Mode – Witch's Hut" event="url{https://modrinth.com/mod/story-mode-witchs-hut}"
+...button-text text="Game Crasher" event="url{https://modrinth.com/mod/gamecrasher}"
 
-👤 The_wither_storm_fan | 📅 2026-12-22
+👤 BestGamer6852 | 📅 2026-12-23
 
-Adds the Witch's Hut from Minecraft: Story Mode Episode 4, complete with its iconic cake!
+Use /crash to crash Minecraft
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/story-mode-witchs-hut/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/story-mode-witchs-hut}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/gamecrasher/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/gamecrasher}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/gThg4eir/icon.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/lMO0B5Gj/3e6eddacc530e20617fc5f43629549a4dc321ae6.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="胧影剑录 · Oborokage" event="url{https://modrinth.com/mod/oborokage}"
+...button-text text="Be My Eyes" event="url{https://modrinth.com/mod/be-my-eyes}"
 
-👤 lqr2264056739 | 📅 2026-12-22
+👤 aojiangQAQ | 📅 2026-12-23
 
-Five original katana with iaido, dual-blade combos, parries and cinematic ultimates, plus swordsmen,
+A two-player co-op challenge: one player controls a shared body without sight, while the other sees 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/oborokage/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/oborokage}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/be-my-eyes/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/be-my-eyes}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +182,9 @@ Five original katana with iaido, dual-blade combos, parries and cinematic ultima
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition item texture history/Squid Spawn Egg](https://minecraft.wiki/Bedrock_Edition_item_texture_history%2FSquid_Spawn_Egg)
+📖 **Wiki 推荐**：[Bastion Remnant/Blueprints/bastion-hoglin stable-small stables-outer 2](https://minecraft.wiki/Bastion_Remnant%2FBlueprints%2Fbastion-hoglin_stable-small_stables-outer_2)
 
-⏰ 更新时间：2026-12-22 19:04:46
+⏰ 更新时间：2026-12-23 05:43:45
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
