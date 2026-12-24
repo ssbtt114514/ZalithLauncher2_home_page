@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-23 18:54:20
+// 生成时间：2026-12-24 05:46:58
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"在隆冬，我终于明白，我身上有一个不可战胜的夏天。"*
+> *"红豆生南国，春来发几枝。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{在隆冬，我终于明白，我身上有一个不可战胜的夏天。}"
+...button-text text="📋 复制" event="copy{红豆生南国，春来发几枝。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_unrecognized_keys}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_1.21.0%2FDevelopment_versions}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/jxqzlCOj/df8235dcfc545cae2dfdaf70d2704bf375036daf_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ZQfPsir2/8f7e9ab36ff131ce5d6f4140bc35228d2c80c222_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Server Bot Manager" event="url{https://modrinth.com/mod/server-bot-manager}"
+...button-text text="Seed Drop" event="url{https://modrinth.com/mod/seed-drop}"
 
-👤 Cotii_Projects | 📅 2026-12-23
+👤 Ewy | 📅 2026-12-24
 
-Fill your server with test bots that count as real players: they wear armor, walk, jump, follow, fig
+Make anything drop from breaking grass, configure with JSON or Commands
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/server-bot-manager/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/server-bot-manager}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/seed-drop/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/seed-drop}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/doS1fzzw/6561ea44c66deb5e3b875fc73241c3e114f7252e_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/5Dk3rwUm/db39a464fc2c426bd3c8a2790895cee48fd88c4b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="PvZ Kill VFX" event="url{https://modrinth.com/mod/pvz-kill-vfx}"
+...button-text text="Create: Melon Madness" event="url{https://modrinth.com/mod/melon_madness}"
 
-👤 Cotii_Projects | 📅 2026-12-23
+👤 Chaos_Coolcreations | 📅 2026-12-24
 
-Every kill pops the PvZ GW 2 kill that fades out where it died, plus a punchy kill sound only you he
+A mod that adds various melon-related items, weaponry and processing lines that utilize Create's mac
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/pvz-kill-vfx/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/pvz-kill-vfx}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/melon_madness/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/melon_madness}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Kd9WNUiH/9cf748f340f002dbb37439d3d11c02ae14a2dc7a.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/PWNzdiV1/3dbe043194797a77eac60587200326dc29b79bff_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="CotiiUILib" event="url{https://modrinth.com/mod/cotiiuilib}"
+...button-text text="Secret Player" event="url{https://modrinth.com/mod/secretplayer}"
 
-👤 Cotii_Projects | 📅 2026-12-23
+👤 thesupereevee | 📅 2026-12-24
 
-Side panel UI library used by CubOsu!, QuickTime Events and other Cotii_Art mods: sliders, dropdowns
+A server-side Fabric mod to hide selected players from TAB, server-list player samples, and join/lea
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cotiiuilib/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cotiiuilib}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/secretplayer/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/secretplayer}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/o3T5vt5O/74f712e9326ccc56ba44db908717dab8f9eeb086_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/aoqn43zA/7cefa92d7311e2b453fe9929f3217a0dab4a98b8_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Cobblemon Oak package" event="url{https://modrinth.com/mod/cobblemon-oak-package}"
+...button-text text="Armamentum" event="url{https://modrinth.com/mod/armamentum}"
 
-👤 HappyMorphose | 📅 2026-12-23
+👤 Quartz899 | 📅 2026-12-24
 
-A package from Professor Oak. Fifteen points. Your adventure, your supplies.
+This mod adds some weapons, armor, enchanted books, and other combat-related equipment.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cobblemon-oak-package/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cobblemon-oak-package}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/armamentum/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/armamentum}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/FEThdwgi/f3c2fabcb6cbe7ce6c2e55d61a56423e0a91a950_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/KFWopOlF/036c2f28b19364c7f4c8c7de13fe27f4257ae9ff_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Bona Fide Fusions [Cobblemon]" event="url{https://modrinth.com/mod/bona-fide-fusions-cobblemon}"
+...button-text text="No Render" event="url{https://modrinth.com/mod/no-render-myowiri}"
 
-👤 ToonSkin | 📅 2026-12-23
+👤 Myowiri | 📅 2026-12-24
 
-A collaborative add-on that adds a few unique Pokémon fusions!
+NoRender is a customizable Fabric mod that lets you disable any unwanted visual effects, screen over
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bona-fide-fusions-cobblemon/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bona-fide-fusions-cobblemon}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/no-render-myowiri/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/no-render-myowiri}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ A collaborative add-on that adds a few unique Pokémon fusions!
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition unrecognized keys](https://minecraft.wiki/Java_Edition_unrecognized_keys)
+📖 **Wiki 推荐**：[Bedrock Edition 1.21.0/Development versions](https://minecraft.wiki/Bedrock_Edition_1.21.0%2FDevelopment_versions)
 
-⏰ 更新时间：2026-12-23 18:54:20
+⏰ 更新时间：2026-12-24 05:46:58
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
