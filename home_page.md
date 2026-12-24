@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-24 05:46:58
+// 生成时间：2026-12-24 18:36:08
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"红豆生南国，春来发几枝。"*
+> *"古之为政，爱人为大。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{红豆生南国，春来发几枝。}"
+...button-text text="📋 复制" event="copy{古之为政，爱人为大。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_1.21.0%2FDevelopment_versions}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_item_texture_history%2FGolden_Carrot}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -173,14 +173,14 @@ NoRender is a customizable Fabric mod that lets you disable any unwanted visual 
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：圣诞节前夜
-© 圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)
+🖼️ 壁纸：节日快乐！
+© 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition 1.21.0/Development versions](https://minecraft.wiki/Bedrock_Edition_1.21.0%2FDevelopment_versions)
+📖 **Wiki 推荐**：[Java Edition item texture history/Golden Carrot](https://minecraft.wiki/Java_Edition_item_texture_history%2FGolden_Carrot)
 
-⏰ 更新时间：2026-12-24 05:46:58
+⏰ 更新时间：2026-12-24 18:36:08
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
