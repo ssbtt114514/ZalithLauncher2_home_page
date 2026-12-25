@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-25 05:37:45
+// 生成时间：2026-12-25 18:37:17
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"我们必须知道，我们终会知道。"*
+> *"不管你说再多的慌，只有自己的内心，是无法欺骗的啊。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{我们必须知道，我们终会知道。}"
+...button-text text="📋 复制" event="copy{不管你说再多的慌，只有自己的内心，是无法欺骗的啊。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_RC1}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Freeze_Top_Layer}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ZQfPsir2/8f7e9ab36ff131ce5d6f4140bc35228d2c80c222_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/m0xH6nwO/2edf7724ad4b4f9c096fbe1b1b58b640036107bb_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Seed Drop" event="url{https://modrinth.com/mod/seed-drop}"
+...button-text text="Nomadic Caravans" event="url{https://modrinth.com/mod/nomadic-caravans}"
 
-👤 Ewy | 📅 2026-12-24
+👤 SappyEddie | 📅 2026-12-25
 
-Make anything drop from breaking grass, configure with JSON or Commands
+Adds immersive nomadic travellers who camp in tents with herds of yaks, offering unique trading, por
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/seed-drop/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/seed-drop}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/nomadic-caravans/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/nomadic-caravans}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/5Dk3rwUm/db39a464fc2c426bd3c8a2790895cee48fd88c4b_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/qkjydhZ7/52d08250189be46bfa370e8be19d72b6a4e77f8a_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Create: Melon Madness" event="url{https://modrinth.com/mod/melon_madness}"
+...button-text text="Life Series Plushies" event="url{https://modrinth.com/mod/life-series-plushies}"
 
-👤 Chaos_Coolcreations | 📅 2026-12-24
+👤 Hoffen | 📅 2026-12-25
 
-A mod that adds various melon-related items, weaponry and processing lines that utilize Create's mac
+99 Lifers & Pets now in plushie form!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/melon_madness/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/melon_madness}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/life-series-plushies/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/life-series-plushies}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/PWNzdiV1/3dbe043194797a77eac60587200326dc29b79bff_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/x6vTzfof/fe5d38b4c5ac944df9f7b96846b10e68a0f5c955_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Secret Player" event="url{https://modrinth.com/mod/secretplayer}"
+...button-text text="Dynamic Weather Engine (DWE)" event="url{https://modrinth.com/mod/dynamic-weather-engine-dwe}"
 
-👤 thesupereevee | 📅 2026-12-24
+👤 BenAG251 | 📅 2026-12-25
 
-A server-side Fabric mod to hide selected players from TAB, server-list player samples, and join/lea
+A Realistic Weather Engine for Minecraft Java
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/secretplayer/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/secretplayer}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dynamic-weather-engine-dwe/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dynamic-weather-engine-dwe}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/aoqn43zA/7cefa92d7311e2b453fe9929f3217a0dab4a98b8_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/eaalzAof/797fb7338764ff8141fbb97be8f95ba1ae928251.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Armamentum" event="url{https://modrinth.com/mod/armamentum}"
+...button-text text="DecoWinter" event="url{https://modrinth.com/mod/decowinter}"
 
-👤 Quartz899 | 📅 2026-12-24
+👤 midar1000 | 📅 2026-12-25
 
-This mod adds some weapons, armor, enchanted books, and other combat-related equipment.
+Winter decor: 3D garlands in 17 colors, a wreath, a snow globe, and a festive New Year-themed look f
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/armamentum/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/armamentum}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/decowinter/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/decowinter}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/KFWopOlF/036c2f28b19364c7f4c8c7de13fe27f4257ae9ff_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/6GnTOLcs/ee4be55677376b47c46bef6f3bd59e512ccec048_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="No Render" event="url{https://modrinth.com/mod/no-render-myowiri}"
+...button-text text="東方冥幻想 ～ Touhou Meigensou" event="url{https://modrinth.com/mod/meigensou}"
 
-👤 Myowiri | 📅 2026-12-24
+👤 meifureki | 📅 2026-12-25
 
-NoRender is a customizable Fabric mod that lets you disable any unwanted visual effects, screen over
+Unofficial Touhou Project fan mod. Duel 125 Touhou characters in danmaku battles and collect spell b
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/no-render-myowiri/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/no-render-myowiri}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/meigensou/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/meigensou}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ NoRender is a customizable Fabric mod that lets you disable any unwanted visual 
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：节日快乐！
-© 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)
+🖼️ 壁纸：去户外透透气
+© 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition RC1](https://minecraft.wiki/Java_Edition_RC1)
+📖 **Wiki 推荐**：[Freeze Top Layer](https://minecraft.wiki/Freeze_Top_Layer)
 
-⏰ 更新时间：2026-12-25 05:37:45
+⏰ 更新时间：2026-12-25 18:37:17
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
