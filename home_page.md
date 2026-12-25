@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-24 18:36:08
+// 生成时间：2026-12-25 05:37:45
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"古之为政，爱人为大。"*
+> *"我们必须知道，我们终会知道。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{古之为政，爱人为大。}"
+...button-text text="📋 复制" event="copy{我们必须知道，我们终会知道。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_item_texture_history%2FGolden_Carrot}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_RC1}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -178,9 +178,9 @@ NoRender is a customizable Fabric mod that lets you disable any unwanted visual 
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition item texture history/Golden Carrot](https://minecraft.wiki/Java_Edition_item_texture_history%2FGolden_Carrot)
+📖 **Wiki 推荐**：[Java Edition RC1](https://minecraft.wiki/Java_Edition_RC1)
 
-⏰ 更新时间：2026-12-24 18:36:08
+⏰ 更新时间：2026-12-25 05:37:45
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
