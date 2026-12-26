@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-25 18:37:17
+// 生成时间：2026-12-26 05:32:30
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"不管你说再多的慌，只有自己的内心，是无法欺骗的啊。"*
+> *"梦如同黎明的泡沫一样渐渐消失。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{不管你说再多的慌，只有自己的内心，是无法欺骗的啊。}"
+...button-text text="📋 复制" event="copy{梦如同黎明的泡沫一样渐渐消失。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Freeze_Top_Layer}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Mojang_Office_Cape}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/m0xH6nwO/2edf7724ad4b4f9c096fbe1b1b58b640036107bb_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ieskqwMk/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Nomadic Caravans" event="url{https://modrinth.com/mod/nomadic-caravans}"
+...button-text text="The White Silence" event="url{https://modrinth.com/mod/the-white-silence}"
 
-👤 SappyEddie | 📅 2026-12-25
+👤 lihackijaroslav200 | 📅 2026-12-26
 
-Adds immersive nomadic travellers who camp in tents with herds of yaks, offering unique trading, por
+Survive an endless, lethal blizzard where temperatures plunge to -100°C and a mysterious Stalker wat
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/nomadic-caravans/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/nomadic-caravans}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/the-white-silence/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/the-white-silence}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/qkjydhZ7/52d08250189be46bfa370e8be19d72b6a4e77f8a_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Kt6yCnLq/8f312e08299db25150897c5456d48ca1887117e6.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Life Series Plushies" event="url{https://modrinth.com/mod/life-series-plushies}"
+...button-text text="Light" event="url{https://modrinth.com/mod/light-fishing}"
 
-👤 Hoffen | 📅 2026-12-25
+👤 Grundsteuer | 📅 2026-12-26
 
-99 Lifers & Pets now in plushie form!
+Wiki Tiki & Titanoboa drop animations, a Bazaar "Sell Sacks Now" lock, luck meter and achievements f
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/life-series-plushies/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/life-series-plushies}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/light-fishing/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/light-fishing}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/x6vTzfof/fe5d38b4c5ac944df9f7b96846b10e68a0f5c955_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ZVKbrNd3/bfad013bc8cc299ac37d5f035fe19c240fa22cad_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dynamic Weather Engine (DWE)" event="url{https://modrinth.com/mod/dynamic-weather-engine-dwe}"
+...button-text text="Atmosphere Overhaul" event="url{https://modrinth.com/mod/atmosphere-overhaul}"
 
-👤 BenAG251 | 📅 2026-12-25
+👤 SingularCafe61 | 📅 2026-12-26
 
-A Realistic Weather Engine for Minecraft Java
+Realistic weather systems featuring volumetric clouds, as well as both cloudy and sunny days; encoun
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dynamic-weather-engine-dwe/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dynamic-weather-engine-dwe}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/atmosphere-overhaul/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/atmosphere-overhaul}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/eaalzAof/797fb7338764ff8141fbb97be8f95ba1ae928251.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/6v5F5Qfh/df3bd79fe8ffa77243394c42e74642e0729e42f3_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="DecoWinter" event="url{https://modrinth.com/mod/decowinter}"
+...button-text text="PrYuan's The Sift" event="url{https://modrinth.com/mod/pryuans-the-sift}"
 
-👤 midar1000 | 📅 2026-12-25
+👤 PaperYuan | 📅 2026-12-26
 
-Winter decor: 3D garlands in 17 colors, a wreath, a snow globe, and a festive New Year-themed look f
+Beyond the Overworld Lies The Sift—A Realm of Shifting Realities and Bold Concepts.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/decowinter/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/decowinter}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/pryuans-the-sift/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/pryuans-the-sift}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/6GnTOLcs/ee4be55677376b47c46bef6f3bd59e512ccec048_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/mXRg3s7Y/baa4b9c384cf97c31181b9f2dfb262650369119f.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="東方冥幻想 ～ Touhou Meigensou" event="url{https://modrinth.com/mod/meigensou}"
+...button-text text="Real Seasons" event="url{https://modrinth.com/mod/real-seasons}"
 
-👤 meifureki | 📅 2026-12-25
+👤 KoudeAppelmoes | 📅 2026-12-26
 
-Unofficial Touhou Project fan mod. Duel 125 Touhou characters in danmaku battles and collect spell b
+This mod connects serene seasons with the seasons happening in real life!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/meigensou/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/meigensou}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/real-seasons/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/real-seasons}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ Unofficial Touhou Project fan mod. Duel 125 Touhou characters in danmaku battles
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Freeze Top Layer](https://minecraft.wiki/Freeze_Top_Layer)
+📖 **Wiki 推荐**：[Mojang Office Cape](https://minecraft.wiki/Mojang_Office_Cape)
 
-⏰ 更新时间：2026-12-25 18:37:17
+⏰ 更新时间：2026-12-26 05:32:30
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
