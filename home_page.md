@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-26 05:32:30
+// 生成时间：2026-12-26 17:35:40
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"梦如同黎明的泡沫一样渐渐消失。"*
+> *"小心，莫要惊扰深渊。你或许会唤醒比死亡更可怕的东西。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{梦如同黎明的泡沫一样渐渐消失。}"
+...button-text text="📋 复制" event="copy{小心，莫要惊扰深渊。你或许会唤醒比死亡更可怕的东西。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Mojang_Office_Cape}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Summer_Drop}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ieskqwMk/icon.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/jXa0ZgiO/5ae46abbabf3c2d084844bec90f2e61ed19bc231_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="The White Silence" event="url{https://modrinth.com/mod/the-white-silence}"
+...button-text text="ShabYalda" event="url{https://modrinth.com/mod/shabyalda}"
 
-👤 lihackijaroslav200 | 📅 2026-12-26
+👤 nothingx-x | 📅 2026-12-26
 
-Survive an endless, lethal blizzard where temperatures plunge to -100°C and a mysterious Stalker wat
+A minecraft mod which adds yalda (an iranian holiday) items and atmosphere into your game
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/the-white-silence/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/the-white-silence}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shabyalda/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shabyalda}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Kt6yCnLq/8f312e08299db25150897c5456d48ca1887117e6.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/QH0dAS94/2c249e4191a38df159ddf4ae0bcce4fa35800159_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Light" event="url{https://modrinth.com/mod/light-fishing}"
+...button-text text="The Buran" event="url{https://modrinth.com/mod/the-buran}"
 
-👤 Grundsteuer | 📅 2026-12-26
+👤 FROSTATOMS | 📅 2026-12-26
 
-Wiki Tiki & Titanoboa drop animations, a Bazaar "Sell Sacks Now" lock, luck meter and achievements f
+Adds dynamic Celsius temperatures, harsh blizzards, snow accumulation, frostbite & heating mechanics
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/light-fishing/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/light-fishing}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/the-buran/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/the-buran}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ZVKbrNd3/bfad013bc8cc299ac37d5f035fe19c240fa22cad_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/yQT8lrg9/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Atmosphere Overhaul" event="url{https://modrinth.com/mod/atmosphere-overhaul}"
+...button-text text="EGB Discs" event="url{https://modrinth.com/mod/egb-discs}"
 
-👤 SingularCafe61 | 📅 2026-12-26
+👤 liamdoesg2 | 📅 2026-12-26
 
-Realistic weather systems featuring volumetric clouds, as well as both cloudy and sunny days; encoun
+This mod adds 13 additional custom music discs to minecraft. All music discs are made by EGBean usin
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/atmosphere-overhaul/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/atmosphere-overhaul}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/egb-discs/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/egb-discs}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/6v5F5Qfh/df3bd79fe8ffa77243394c42e74642e0729e42f3_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/jS6pXT5u/15bcf3721b2d8a31b7436f7cb47b827b5d56be93_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="PrYuan's The Sift" event="url{https://modrinth.com/mod/pryuans-the-sift}"
+...button-text text="Immersive Seasons: Create Compat" event="url{https://modrinth.com/mod/immersive-seasons-create}"
 
-👤 PaperYuan | 📅 2026-12-26
+👤 CerealCamera | 📅 2026-12-26
 
-Beyond the Overworld Lies The Sift—A Realm of Shifting Realities and Bold Concepts.
+Create: Steam 'n' Rails support for Immersive Seasons
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/pryuans-the-sift/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/pryuans-the-sift}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/immersive-seasons-create/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/immersive-seasons-create}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/mXRg3s7Y/baa4b9c384cf97c31181b9f2dfb262650369119f.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/TY79oqZo/ff84ba61816e865dff8c19dc48de5c1abe4d044f_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Real Seasons" event="url{https://modrinth.com/mod/real-seasons}"
+...button-text text="Boss Rifts — Compat+" event="url{https://modrinth.com/mod/boss-rifts-compat-plus}"
 
-👤 KoudeAppelmoes | 📅 2026-12-26
+👤 TheExiIedFeIIow | 📅 2026-12-26
 
-This mod connects serene seasons with the seasons happening in real life!
+An addon to the "Boss Rifts" mod that adds additional support for bosses from various mods if they a
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/real-seasons/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/real-seasons}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/boss-rifts-compat-plus/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/boss-rifts-compat-plus}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ This mod connects serene seasons with the seasons happening in real life!
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：去户外透透气
-© 峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)
+🖼️ 壁纸：冰山诞生的地方
+© 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Mojang Office Cape](https://minecraft.wiki/Mojang_Office_Cape)
+📖 **Wiki 推荐**：[Summer Drop](https://minecraft.wiki/Summer_Drop)
 
-⏰ 更新时间：2026-12-26 05:32:30
+⏰ 更新时间：2026-12-26 17:35:40
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
