@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-26 17:35:40
+// 生成时间：2026-12-27 05:22:43
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"小心，莫要惊扰深渊。你或许会唤醒比死亡更可怕的东西。"*
+> *"命运负责洗牌和发牌，而我们只能出牌。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{小心，莫要惊扰深渊。你或许会唤醒比死亡更可怕的东西。}"
+...button-text text="📋 复制" event="copy{命运负责洗牌和发牌，而我们只能出牌。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Summer_Drop}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Map}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,82 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/jXa0ZgiO/5ae46abbabf3c2d084844bec90f2e61ed19bc231_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/nkcXiK7N/3a96673e73d4c7689fd1fec875d1a4fbd8ad7b4c.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="ShabYalda" event="url{https://modrinth.com/mod/shabyalda}"
+...button-text text="Seasonal Touch - Serene Seasons Addon" event="url{https://modrinth.com/mod/seasonal-touch-serene-seasons-addon}"
 
-👤 nothingx-x | 📅 2026-12-26
+👤 Eumel007 | 📅 2026-12-27
 
-A minecraft mod which adds yalda (an iranian holiday) items and atmosphere into your game
+This Project makes the chunks of your world automatically 
+sync to the new season along with some ot
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shabyalda/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shabyalda}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/seasonal-touch-serene-seasons-addon/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/seasonal-touch-serene-seasons-addon}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/QH0dAS94/2c249e4191a38df159ddf4ae0bcce4fa35800159_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/fJrXArCr/f72ee523a211df51d343ae3de16c1fa24de0098f.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="The Buran" event="url{https://modrinth.com/mod/the-buran}"
+...button-text text="[cobblemon] frostbound" event="url{https://modrinth.com/mod/cobblemon-frostbound}"
 
-👤 FROSTATOMS | 📅 2026-12-26
+👤 trueno12k | 📅 2026-12-27
 
-Adds dynamic Celsius temperatures, harsh blizzards, snow accumulation, frostbite & heating mechanics
+For the time being, this mod adds new regional forms of Pokémon originating from Tenoken region defi
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/the-buran/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/the-buran}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cobblemon-frostbound/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cobblemon-frostbound}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/yQT8lrg9/icon.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/q4tZmMRF/6fd16b80f4119f3311a42cd620f50a459c63432e_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="EGB Discs" event="url{https://modrinth.com/mod/egb-discs}"
+...button-text text="Frosthorn" event="url{https://modrinth.com/mod/frosthorn}"
 
-👤 liamdoesg2 | 📅 2026-12-26
+👤 heroivaan | 📅 2026-12-27
 
-This mod adds 13 additional custom music discs to minecraft. All music discs are made by EGBean usin
+Earn a mountain herd’s trust, craft boots that freeze water underfoot, and dodge the Frostweaver’s i
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/egb-discs/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/egb-discs}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/frosthorn/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/frosthorn}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/jS6pXT5u/15bcf3721b2d8a31b7436f7cb47b827b5d56be93_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/lpzbtQvz/59b4916fe14c8904034c5ae15a62d1a837a44a2d_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Immersive Seasons: Create Compat" event="url{https://modrinth.com/mod/immersive-seasons-create}"
+...button-text text="Hollowmancy" event="url{https://modrinth.com/mod/hollowmancy}"
 
-👤 CerealCamera | 📅 2026-12-26
+👤 walnutbeachdigital | 📅 2026-12-27
 
-Create: Steam 'n' Rails support for Immersive Seasons
+Rise from mundane to Archmage through spells, rituals and familiars, then cross into the Hollow, a d
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/immersive-seasons-create/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/immersive-seasons-create}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/hollowmancy/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/hollowmancy}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/TY79oqZo/ff84ba61816e865dff8c19dc48de5c1abe4d044f_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/XQmumNvn/df2a5775cb61c9fa39e1e1779743c0853db97900.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Boss Rifts — Compat+" event="url{https://modrinth.com/mod/boss-rifts-compat-plus}"
+...button-text text="Oromist:Nemesis-Orcs" event="url{https://modrinth.com/mod/oromist-nemesis-orcs}"
 
-👤 TheExiIedFeIIow | 📅 2026-12-26
+👤 ShadowElrik | 📅 2026-12-27
 
-An addon to the "Boss Rifts" mod that adds additional support for bosses from various mods if they a
+An implementation of the Nemesis System in Minecraft - With a New NPC and Villages
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/boss-rifts-compat-plus/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/boss-rifts-compat-plus}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/oromist-nemesis-orcs/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/oromist-nemesis-orcs}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +179,9 @@ An addon to the "Boss Rifts" mod that adds additional support for bosses from va
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Summer Drop](https://minecraft.wiki/Summer_Drop)
+📖 **Wiki 推荐**：[Map](https://minecraft.wiki/Map)
 
-⏰ 更新时间：2026-12-26 17:35:40
+⏰ 更新时间：2026-12-27 05:22:43
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
