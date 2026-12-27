@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-27 05:22:43
+// 生成时间：2026-12-27 17:57:07
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"命运负责洗牌和发牌，而我们只能出牌。"*
+> *"飒爽英姿闯江湖，诗酒茶话莫孤独。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{命运负责洗牌和发牌，而我们只能出牌。}"
+...button-text text="📋 复制" event="copy{飒爽英姿闯江湖，诗酒茶话莫孤独。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Map}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Autosave}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -66,6 +66,38 @@
 // --- 🧩 Modrinth 最新模组 ---
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
+...row-start horizontal=spacedBy(8) vertical=Center
+...image url="https://cdn.modrinth.com/data/LPc4FFrU/04e87d9b55924bd7e7f263bb48486ba468ec355d_96.webp" width=40dp shape=8dp
+...column-start vertical=spacedBy(4)
+...button-text text="Interactivity" event="url{https://modrinth.com/mod/interactivity}"
+
+👤 timtaran | 📅 2026-12-27
+
+Adds high-performance physics to Minecraft
+
+...row-start horizontal=spacedBy(8)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/interactivity/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/interactivity}" weight=(1)
+...row-end
+...column-end
+...row-end
+
+...row-start horizontal=spacedBy(8) vertical=Center
+...image url="https://cdn.modrinth.com/data/rq02Guk0/fb3b69e1f9daa24c1f399b5ce049d9c167b23b66_96.webp" width=40dp shape=8dp
+...column-start vertical=spacedBy(4)
+...button-text text="Aeronautics: Inertial Physics Assemblers" event="url{https://modrinth.com/mod/aeronautics-inertial-physics-assemblers}"
+
+👤 Hectoris919 | 📅 2026-12-27
+
+Makes it harder to spam Physics Assemblers
+
+...row-start horizontal=spacedBy(8)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/aeronautics-inertial-physics-assemblers/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/aeronautics-inertial-physics-assemblers}" weight=(1)
+...row-end
+...column-end
+...row-end
+
 ...row-start horizontal=spacedBy(8) vertical=Center
 ...image url="https://cdn.modrinth.com/data/nkcXiK7N/3a96673e73d4c7689fd1fec875d1a4fbd8ad7b4c.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
@@ -115,38 +147,6 @@ Earn a mountain herd’s trust, craft boots that freeze water underfoot, and dod
 ...column-end
 ...row-end
 
-...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/lpzbtQvz/59b4916fe14c8904034c5ae15a62d1a837a44a2d_96.webp" width=40dp shape=8dp
-...column-start vertical=spacedBy(4)
-...button-text text="Hollowmancy" event="url{https://modrinth.com/mod/hollowmancy}"
-
-👤 walnutbeachdigital | 📅 2026-12-27
-
-Rise from mundane to Archmage through spells, rituals and familiars, then cross into the Hollow, a d
-
-...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/hollowmancy/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/hollowmancy}" weight=(1)
-...row-end
-...column-end
-...row-end
-
-...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/XQmumNvn/df2a5775cb61c9fa39e1e1779743c0853db97900.png" width=40dp shape=8dp
-...column-start vertical=spacedBy(4)
-...button-text text="Oromist:Nemesis-Orcs" event="url{https://modrinth.com/mod/oromist-nemesis-orcs}"
-
-👤 ShadowElrik | 📅 2026-12-27
-
-An implementation of the Nemesis System in Minecraft - With a New NPC and Villages
-
-...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/oromist-nemesis-orcs/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/oromist-nemesis-orcs}" weight=(1)
-...row-end
-...column-end
-...row-end
-
 ...row-start horizontal=spacedBy(8)
 ...button text="📥 访问 Modrinth" event="url{https://modrinth.com/mods}" weight=(1)
 ...row-end
@@ -174,14 +174,14 @@ An implementation of the Nemesis System in Minecraft - With a New NPC and Villag
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：冰山诞生的地方
-© 北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)
+🖼️ 壁纸：砂岩上的雕刻
+© 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Map](https://minecraft.wiki/Map)
+📖 **Wiki 推荐**：[Autosave](https://minecraft.wiki/Autosave)
 
-⏰ 更新时间：2026-12-27 05:22:43
+⏰ 更新时间：2026-12-27 17:57:07
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
