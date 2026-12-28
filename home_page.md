@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-28 05:52:37
+// 生成时间：2026-12-28 22:16:05
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"燃篝火哼着歌找月儿陪着我。"*
+> *"你是故意找茬是不是？"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{燃篝火哼着歌找月儿陪着我。}"
+...button-text text="📋 复制" event="copy{你是故意找茬是不是？}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Client.json}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Item_colors}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/TtV6bgK4/9a5f79bad6e03d85ed8f41ab710c620649c4dd90.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/qwJrocGW/71a0ae7f054cb1e37930606d2a4fe1f0da4ac3c6_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="SMPly Status" event="url{https://modrinth.com/mod/smply-status}"
+...button-text text="Skyblock Terms PB Tracker" event="url{https://modrinth.com/mod/skyblock-terms-pb-tracker}"
 
-👤 cynbun | 📅 2026-12-28
+👤 ACoolerName | 📅 2026-12-28
 
-A Simple mod that allows Players to set their Recording/Streaming Status!
+Tracks your personal best terminal and device times in Hypixel Skyblock F7/M7. Use /tdstats to see y
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/smply-status/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/smply-status}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/skyblock-terms-pb-tracker/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/skyblock-terms-pb-tracker}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/3GrIxHNK/1c239cf360511462fa0f598076e9298ce7d34f09_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/lLdgNJYd/0de4f3b5c7e4fb2da979666b851fb4d396ab652f_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Primortal" event="url{https://modrinth.com/mod/primortal}"
+...button-text text="FreeSlotsHUD" event="url{https://modrinth.com/mod/freeslotshud}"
 
-👤 ahmaPley | 📅 2026-12-28
+👤 NinjaKai_ | 📅 2026-12-28
 
-A pantheon of brutal hand-animated bosses. BETA: Valdr, the Basalt Colossus - a 3-phase fight in the
+Displays the number of free slots in the player's inventory.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/primortal/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/primortal}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/freeslotshud/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/freeslotshud}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/iePEQ1yj/a788d5b89336a7b7142b0fdc9e0b1a70579ab150_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/usqi59lP/6eab2b53a4bfc40794f626e080c88516765a7bc8_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Create: Smither" event="url{https://modrinth.com/mod/create-smither}"
+...button-text text="Mapper Zones" event="url{https://modrinth.com/mod/mapper-zones}"
 
-👤 XenraO | 📅 2026-12-28
+👤 klinok890 | 📅 2026-12-28
 
-A Create addon that adds the Mechanical Smither, a Mechanical Crafter-like block that automates the 
+Trigger zones, conditions, actions, and variables for map making. Create zone, set logic triggers an
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-smither/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-smither}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mapper-zones/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mapper-zones}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/3MkcPcMc/16694ea5cfcc6104fff7f1ab88e58f427f9784e8.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ccrhDa3p/6db5d9bb1ea2ee7d2cdb6009506eabd90c761470_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Background++" event="url{https://modrinth.com/mod/backgroundpp}"
+...button-text text="create-wanderlite" event="url{https://modrinth.com/mod/create-wanderlite}"
 
-👤 iNacho11 | 📅 2026-12-28
+👤 Viperwow | 📅 2026-12-28
 
-Change the background color of the Minecraft loading screen, based on Fabric 1.21.11.
+Just a small Create-based way to obtain Clockwork's Wanderlite
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/backgroundpp/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/backgroundpp}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-wanderlite/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-wanderlite}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/mLDVbl5P/287631c282cf657388d54a64cd5feb9a51b29006_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/22DsucKw/4aa122875a3dc355c7747eae64dcc63a828e0bb5_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Bee hotel" event="url{https://modrinth.com/mod/bee-hotel}"
+...button-text text="Simple But Good-Armor Hud" event="url{https://modrinth.com/mod/simple-but-good-armor-hud}"
 
-👤 ZYNX_TWN | 📅 2026-12-28
+👤 NicoChemiMc | 📅 2026-12-28
 
-A wall-mounted block that houses solitary bees and gently speeds up nearby crops.
+A Simple Armor Hud With Features Like Calculating The Exact Durability using Unbreaking Levels.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bee-hotel/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bee-hotel}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/simple-but-good-armor-hud/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/simple-but-good-armor-hud}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ A wall-mounted block that houses solitary bees and gently speeds up nearby crops
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：砂岩上的雕刻
-© 萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)
+🖼️ 壁纸：初尝巧克力山
+© 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Client.json](https://minecraft.wiki/Client.json)
+📖 **Wiki 推荐**：[Item colors](https://minecraft.wiki/Item_colors)
 
-⏰ 更新时间：2026-12-28 05:52:37
+⏰ 更新时间：2026-12-28 22:16:05
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
