@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-27 17:57:07
+// 生成时间：2026-12-28 05:52:37
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"飒爽英姿闯江湖，诗酒茶话莫孤独。"*
+> *"燃篝火哼着歌找月儿陪着我。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{飒爽英姿闯江湖，诗酒茶话莫孤独。}"
+...button-text text="📋 复制" event="copy{燃篝火哼着歌找月儿陪着我。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Autosave}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Client.json}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,82 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/LPc4FFrU/04e87d9b55924bd7e7f263bb48486ba468ec355d_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/TtV6bgK4/9a5f79bad6e03d85ed8f41ab710c620649c4dd90.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Interactivity" event="url{https://modrinth.com/mod/interactivity}"
+...button-text text="SMPly Status" event="url{https://modrinth.com/mod/smply-status}"
 
-👤 timtaran | 📅 2026-12-27
+👤 cynbun | 📅 2026-12-28
 
-Adds high-performance physics to Minecraft
+A Simple mod that allows Players to set their Recording/Streaming Status!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/interactivity/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/interactivity}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/smply-status/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/smply-status}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/rq02Guk0/fb3b69e1f9daa24c1f399b5ce049d9c167b23b66_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/3GrIxHNK/1c239cf360511462fa0f598076e9298ce7d34f09_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Aeronautics: Inertial Physics Assemblers" event="url{https://modrinth.com/mod/aeronautics-inertial-physics-assemblers}"
+...button-text text="Primortal" event="url{https://modrinth.com/mod/primortal}"
 
-👤 Hectoris919 | 📅 2026-12-27
+👤 ahmaPley | 📅 2026-12-28
 
-Makes it harder to spam Physics Assemblers
+A pantheon of brutal hand-animated bosses. BETA: Valdr, the Basalt Colossus - a 3-phase fight in the
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/aeronautics-inertial-physics-assemblers/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/aeronautics-inertial-physics-assemblers}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/primortal/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/primortal}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/nkcXiK7N/3a96673e73d4c7689fd1fec875d1a4fbd8ad7b4c.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/iePEQ1yj/a788d5b89336a7b7142b0fdc9e0b1a70579ab150_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Seasonal Touch - Serene Seasons Addon" event="url{https://modrinth.com/mod/seasonal-touch-serene-seasons-addon}"
+...button-text text="Create: Smither" event="url{https://modrinth.com/mod/create-smither}"
 
-👤 Eumel007 | 📅 2026-12-27
+👤 XenraO | 📅 2026-12-28
 
-This Project makes the chunks of your world automatically 
-sync to the new season along with some ot
+A Create addon that adds the Mechanical Smither, a Mechanical Crafter-like block that automates the 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/seasonal-touch-serene-seasons-addon/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/seasonal-touch-serene-seasons-addon}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-smither/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-smither}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/fJrXArCr/f72ee523a211df51d343ae3de16c1fa24de0098f.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/3MkcPcMc/16694ea5cfcc6104fff7f1ab88e58f427f9784e8.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="[cobblemon] frostbound" event="url{https://modrinth.com/mod/cobblemon-frostbound}"
+...button-text text="Background++" event="url{https://modrinth.com/mod/backgroundpp}"
 
-👤 trueno12k | 📅 2026-12-27
+👤 iNacho11 | 📅 2026-12-28
 
-For the time being, this mod adds new regional forms of Pokémon originating from Tenoken region defi
+Change the background color of the Minecraft loading screen, based on Fabric 1.21.11.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/cobblemon-frostbound/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/cobblemon-frostbound}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/backgroundpp/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/backgroundpp}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/q4tZmMRF/6fd16b80f4119f3311a42cd620f50a459c63432e_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/mLDVbl5P/287631c282cf657388d54a64cd5feb9a51b29006_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Frosthorn" event="url{https://modrinth.com/mod/frosthorn}"
+...button-text text="Bee hotel" event="url{https://modrinth.com/mod/bee-hotel}"
 
-👤 heroivaan | 📅 2026-12-27
+👤 ZYNX_TWN | 📅 2026-12-28
 
-Earn a mountain herd’s trust, craft boots that freeze water underfoot, and dodge the Frostweaver’s i
+A wall-mounted block that houses solitary bees and gently speeds up nearby crops.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/frosthorn/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/frosthorn}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bee-hotel/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bee-hotel}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -179,9 +178,9 @@ Earn a mountain herd’s trust, craft boots that freeze water underfoot, and dod
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Autosave](https://minecraft.wiki/Autosave)
+📖 **Wiki 推荐**：[Client.json](https://minecraft.wiki/Client.json)
 
-⏰ 更新时间：2026-12-27 17:57:07
+⏰ 更新时间：2026-12-28 05:52:37
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
