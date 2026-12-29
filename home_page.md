@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-29 06:51:46
+// 生成时间：2026-12-29 19:49:44
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"提起满是遗憾，想起满是欢喜。"*
+> *"只要全力以赴，就无所谓失败。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{提起满是遗憾，想起满是欢喜。}"
+...button-text text="📋 复制" event="copy{只要全力以赴，就无所谓失败。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_1.20.14}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Pocket_Edition_v0.7.6_alpha}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,82 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/8T0khGj2/6c5e9db9b8c7ce4bbba53c4a80b8fc3731bdda32_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/EvWvjKJW/03479d8fb706603efa56a5f1e651460bc81035ea_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Hud4U" event="url{https://modrinth.com/mod/hud4u}"
+...button-text text="Riftwalkers" event="url{https://modrinth.com/mod/riftwalkers}"
 
-👤 Slogerski | 📅 2026-12-29
+👤 Cooldude1259 | 📅 2026-12-29
 
-Build your own HUD with 14 customizable widgets, a live drag-and-drop editor, saturation overlay, an
+⚠️ALPHA DEVELOPMENT⚠️This mod makes the entire universe crash together into a time traveled mess tha
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/hud4u/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/hud4u}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/riftwalkers/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/riftwalkers}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/U8QlGapz/9d008fd2a469ce6442fd6db50a60bf30fef67829_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/3ftAV3nJ/b496d3cc73a460d3033df8aeaa58b9ab220de2c8_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dire Difficulty" event="url{https://modrinth.com/mod/dire-difficulty}"
+...button-text text="Sculk Wanderer" event="url{https://modrinth.com/mod/sculk-wanderer}"
 
-👤 matje-balovich | 📅 2026-12-29
+👤 CrumpiX | 📅 2026-12-29
 
-Elite monsters and a world that grows harder as you progress, so the late game stays dangerous.
+A rare, tameable guardian of the Deep Dark. Win it over with Echo Shards.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dire-difficulty/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dire-difficulty}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sculk-wanderer/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sculk-wanderer}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/cpVOnq2d/4d3776d157f54d0c67ad9a63422a08bbcbd66a71_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/5G7OpLVa/bf401a5526e72edd1597f41c10a89838e5268fba.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="[SSGL] Smile's Simple GUI Library" event="url{https://modrinth.com/mod/ssgl}"
+...button-text text="Dynamic Biomes" event="url{https://modrinth.com/mod/dynamic-biomes}"
 
-👤 SmileLulz | 📅 2026-12-29
+👤 AWC | 📅 2026-12-29
 
-📚 A simple GUI library for my mods
+Mod/library that allows biomes to appear anywhere depending on surrounding blocks. Default profiles 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ssgl/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ssgl}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dynamic-biomes/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dynamic-biomes}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/5bpwk9oR/543cdd10cca2bc6de69399dc45d125ae6b7d9419.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/K6Xyd8u0/b53d024a5230b944ab0ebbf85d07157ec36ee4ac_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Squishy Butter" event="url{https://modrinth.com/mod/squishy-butter}"
+...button-text text="Shadowbound" event="url{https://modrinth.com/mod/shadowbound-mod}"
 
-👤 bay4lly | 📅 2026-12-29
+👤 zipender | 📅 2026-12-29
 
-Bouncy, deformable butter blocks with real-time squish physics, directional parkour boosters, prison
+This project is inspired by the Light Novel "Shadow Slave". 
+Every creature you kill can become a Sh
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/squishy-butter/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/squishy-butter}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shadowbound-mod/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shadowbound-mod}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Vi1rF6Ep/c165ccca9a253ba68967f2ea96ea28fb3526df48_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Y9axjHco/0c58e76402c5de3c9af482d044afb5299736d148_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Chat Wheel" event="url{https://modrinth.com/mod/chat-wheel}"
+...button-text text="Marvel's Portals" event="url{https://modrinth.com/mod/marvelportals}"
 
-👤 Henry_Shaughnessy | 📅 2026-12-29
+👤 Umisanji | 📅 2026-12-29
 
-A client side mod that adds a quick chat wheel for multiplayer.
+Spider-Verse portals and Dr. Strange rings: save destinations, open linked pairs across dimensions, 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/chat-wheel/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/chat-wheel}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/marvelportals/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/marvelportals}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +174,14 @@ A client side mod that adds a quick chat wheel for multiplayer.
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：初尝巧克力山
-© 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)
+🖼️ 壁纸：云端堡垒
+© 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition 1.20.14](https://minecraft.wiki/Bedrock_Edition_1.20.14)
+📖 **Wiki 推荐**：[Pocket Edition v0.7.6 alpha](https://minecraft.wiki/Pocket_Edition_v0.7.6_alpha)
 
-⏰ 更新时间：2026-12-29 06:51:46
+⏰ 更新时间：2026-12-29 19:49:44
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
