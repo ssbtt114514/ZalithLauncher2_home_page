@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-28 22:16:05
+// 生成时间：2026-12-29 06:51:46
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"你是故意找茬是不是？"*
+> *"提起满是遗憾，想起满是欢喜。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{你是故意找茬是不是？}"
+...button-text text="📋 复制" event="copy{提起满是遗憾，想起满是欢喜。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Item_colors}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_1.20.14}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/qwJrocGW/71a0ae7f054cb1e37930606d2a4fe1f0da4ac3c6_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/8T0khGj2/6c5e9db9b8c7ce4bbba53c4a80b8fc3731bdda32_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Skyblock Terms PB Tracker" event="url{https://modrinth.com/mod/skyblock-terms-pb-tracker}"
+...button-text text="Hud4U" event="url{https://modrinth.com/mod/hud4u}"
 
-👤 ACoolerName | 📅 2026-12-28
+👤 Slogerski | 📅 2026-12-29
 
-Tracks your personal best terminal and device times in Hypixel Skyblock F7/M7. Use /tdstats to see y
+Build your own HUD with 14 customizable widgets, a live drag-and-drop editor, saturation overlay, an
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/skyblock-terms-pb-tracker/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/skyblock-terms-pb-tracker}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/hud4u/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/hud4u}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/lLdgNJYd/0de4f3b5c7e4fb2da979666b851fb4d396ab652f_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/U8QlGapz/9d008fd2a469ce6442fd6db50a60bf30fef67829_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="FreeSlotsHUD" event="url{https://modrinth.com/mod/freeslotshud}"
+...button-text text="Dire Difficulty" event="url{https://modrinth.com/mod/dire-difficulty}"
 
-👤 NinjaKai_ | 📅 2026-12-28
+👤 matje-balovich | 📅 2026-12-29
 
-Displays the number of free slots in the player's inventory.
+Elite monsters and a world that grows harder as you progress, so the late game stays dangerous.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/freeslotshud/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/freeslotshud}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dire-difficulty/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dire-difficulty}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/usqi59lP/6eab2b53a4bfc40794f626e080c88516765a7bc8_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/cpVOnq2d/4d3776d157f54d0c67ad9a63422a08bbcbd66a71_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Mapper Zones" event="url{https://modrinth.com/mod/mapper-zones}"
+...button-text text="[SSGL] Smile's Simple GUI Library" event="url{https://modrinth.com/mod/ssgl}"
 
-👤 klinok890 | 📅 2026-12-28
+👤 SmileLulz | 📅 2026-12-29
 
-Trigger zones, conditions, actions, and variables for map making. Create zone, set logic triggers an
+📚 A simple GUI library for my mods
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mapper-zones/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mapper-zones}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ssgl/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ssgl}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ccrhDa3p/6db5d9bb1ea2ee7d2cdb6009506eabd90c761470_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/5bpwk9oR/543cdd10cca2bc6de69399dc45d125ae6b7d9419.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="create-wanderlite" event="url{https://modrinth.com/mod/create-wanderlite}"
+...button-text text="Squishy Butter" event="url{https://modrinth.com/mod/squishy-butter}"
 
-👤 Viperwow | 📅 2026-12-28
+👤 bay4lly | 📅 2026-12-29
 
-Just a small Create-based way to obtain Clockwork's Wanderlite
+Bouncy, deformable butter blocks with real-time squish physics, directional parkour boosters, prison
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-wanderlite/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-wanderlite}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/squishy-butter/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/squishy-butter}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/22DsucKw/4aa122875a3dc355c7747eae64dcc63a828e0bb5_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Vi1rF6Ep/c165ccca9a253ba68967f2ea96ea28fb3526df48_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Simple But Good-Armor Hud" event="url{https://modrinth.com/mod/simple-but-good-armor-hud}"
+...button-text text="Chat Wheel" event="url{https://modrinth.com/mod/chat-wheel}"
 
-👤 NicoChemiMc | 📅 2026-12-28
+👤 Henry_Shaughnessy | 📅 2026-12-29
 
-A Simple Armor Hud With Features Like Calculating The Exact Durability using Unbreaking Levels.
+A client side mod that adds a quick chat wheel for multiplayer.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/simple-but-good-armor-hud/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/simple-but-good-armor-hud}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/chat-wheel/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/chat-wheel}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ A Simple Armor Hud With Features Like Calculating The Exact Durability using Unb
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Item colors](https://minecraft.wiki/Item_colors)
+📖 **Wiki 推荐**：[Bedrock Edition 1.20.14](https://minecraft.wiki/Bedrock_Edition_1.20.14)
 
-⏰ 更新时间：2026-12-28 22:16:05
+⏰ 更新时间：2026-12-29 06:51:46
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
