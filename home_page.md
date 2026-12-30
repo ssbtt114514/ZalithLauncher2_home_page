@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-30 05:54:56
+// 生成时间：2026-12-30 19:20:07
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"听我说，最重要的，永远是「当前的选择」。"*
+> *"僕の正しさはここにある。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{听我说，最重要的，永远是「当前的选择」。}"
+...button-text text="📋 复制" event="copy{僕の正しさはここにある。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_beta_1.2.6.2}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_block_render_history%2FTinted_Glass_(April_Fools'_joke)}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/LE3FZGVS/8bc8b5779a6c7afe818dd0a1f8e23ad2899da22b_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/ni2LKwBG/058404ca68875f1ef5740e69506da62fee50478e.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Luxium: Let there be light" event="url{https://modrinth.com/mod/luxium}"
+...button-text text="Vanish" event="url{https://modrinth.com/mod/vanish-auraea}"
 
-👤 Vinlanx | 📅 2026-12-30
+👤 Auraea | 📅 2026-12-30
 
-A performance-focused graphics mod that makes Minecraft look better without turning it into a slides
+Tiny serverside mod that lets you hide players via tag
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/luxium/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/luxium}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vanish-auraea/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vanish-auraea}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/xQpFdICH/9061d75b9a2ed65f3c9299eba220354c146e5ac7_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/r928idwA/978e0645b6a10e5136f487601ee84c04db91ffed.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Simply World Selection" event="url{https://modrinth.com/mod/simply-world-selection}"
+...button-text text="Cape switcher" event="url{https://modrinth.com/mod/capeswitcher}"
 
-👤 Hyperlinkhyper | 📅 2026-12-30
+👤 yeswe | 📅 2026-12-30
 
-This mod changes how the world selection screen looks. Now you can organize it!
+Cape Switcher is a Fabric mod for Minecraft 26.1.2 that lets you switch between your owned capes in-
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/simply-world-selection/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/simply-world-selection}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/capeswitcher/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/capeswitcher}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/9TeLtlIk/b23787b88fad272547e9849fd52ef73b9c7b54af.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/s4woCbK7/e445119a7c8616f4f1617b2891c5eadbbc982bb8_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Bamboo Spreads" event="url{https://modrinth.com/mod/bamboo-spreads}"
+...button-text text="[ITV1] SBW: Civilian Pack" event="url{https://modrinth.com/mod/itv1-sbw-civilian-pack}"
 
-👤 Serilum | 📅 2026-12-30
+👤 IgravoyTV1 | 📅 2026-12-30
 
-🎋 Bamboo has a chance to create a new chute/sapling on a nearby block when growing.
+Civilian vehicles addon for Superb Warfare: Soviet, Russian and foreign cars with working seats, tru
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bamboo-spreads/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bamboo-spreads}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/itv1-sbw-civilian-pack/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/itv1-sbw-civilian-pack}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/U56DpFS9/df922e97c0a233cc80d996804c8e24fbd24894e0_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Dbxyhv53/28d1805b8459908d9389160e87e9b729ea6682cd.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="DDRVPCore" event="url{https://modrinth.com/mod/ddrvpcore}"
+...button-text text="Wildscapes" event="url{https://modrinth.com/mod/wildscapes}"
 
-👤 LarsenR | 📅 2026-12-30
+👤 Icywhenhot | 📅 2026-12-30
 
-Coremod and API for my DataDrivenResourceViewerPlugins bundling shared code and functionality like n
+Overhauling Every biome, one update at a time!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ddrvpcore/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ddrvpcore}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/wildscapes/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/wildscapes}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/kMvgwmdI/47922c8c89c9074f00f872f94c524cee8f53f0a6_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/x8KVNp7G/c158f65f8081d9c91d61f2c25947dc974c5c48ac.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Spyglass Rewind" event="url{https://modrinth.com/mod/spyglass-rewind}"
+...button-text text="Mob Counter" event="url{https://modrinth.com/mod/mobcounter}"
 
-👤 BizCub | 📅 2026-12-30
+👤 Leyleyuwu | 📅 2026-12-30
 
-Rewind the last few seconds you saw through your spyglass, one frame at a time
+Press U while looking at a block to see how many mobs are inside it. Includes an option to hide coor
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/spyglass-rewind/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/spyglass-rewind}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mobcounter/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mobcounter}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Rewind the last few seconds you saw through your spyglass, one frame at a time
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：云端堡垒
-© 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
+🖼️ 壁纸：再见，2026！
+© 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Bedrock Edition beta 1.2.6.2](https://minecraft.wiki/Bedrock_Edition_beta_1.2.6.2)
+📖 **Wiki 推荐**：[Java Edition block render history/Tinted Glass (April Fools' joke)](https://minecraft.wiki/Java_Edition_block_render_history%2FTinted_Glass_(April_Fools'_joke))
 
-⏰ 更新时间：2026-12-30 05:54:56
+⏰ 更新时间：2026-12-30 19:20:07
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
