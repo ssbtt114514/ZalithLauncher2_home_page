@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-29 19:49:44
+// 生成时间：2026-12-30 05:54:56
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"只要全力以赴，就无所谓失败。"*
+> *"听我说，最重要的，永远是「当前的选择」。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{只要全力以赴，就无所谓失败。}"
+...button-text text="📋 复制" event="copy{听我说，最重要的，永远是「当前的选择」。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Pocket_Edition_v0.7.6_alpha}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_beta_1.2.6.2}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,82 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/EvWvjKJW/03479d8fb706603efa56a5f1e651460bc81035ea_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/LE3FZGVS/8bc8b5779a6c7afe818dd0a1f8e23ad2899da22b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Riftwalkers" event="url{https://modrinth.com/mod/riftwalkers}"
+...button-text text="Luxium: Let there be light" event="url{https://modrinth.com/mod/luxium}"
 
-👤 Cooldude1259 | 📅 2026-12-29
+👤 Vinlanx | 📅 2026-12-30
 
-⚠️ALPHA DEVELOPMENT⚠️This mod makes the entire universe crash together into a time traveled mess tha
+A performance-focused graphics mod that makes Minecraft look better without turning it into a slides
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/riftwalkers/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/riftwalkers}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/luxium/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/luxium}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/3ftAV3nJ/b496d3cc73a460d3033df8aeaa58b9ab220de2c8_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/xQpFdICH/9061d75b9a2ed65f3c9299eba220354c146e5ac7_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Sculk Wanderer" event="url{https://modrinth.com/mod/sculk-wanderer}"
+...button-text text="Simply World Selection" event="url{https://modrinth.com/mod/simply-world-selection}"
 
-👤 CrumpiX | 📅 2026-12-29
+👤 Hyperlinkhyper | 📅 2026-12-30
 
-A rare, tameable guardian of the Deep Dark. Win it over with Echo Shards.
+This mod changes how the world selection screen looks. Now you can organize it!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/sculk-wanderer/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/sculk-wanderer}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/simply-world-selection/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/simply-world-selection}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/5G7OpLVa/bf401a5526e72edd1597f41c10a89838e5268fba.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/9TeLtlIk/b23787b88fad272547e9849fd52ef73b9c7b54af.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dynamic Biomes" event="url{https://modrinth.com/mod/dynamic-biomes}"
+...button-text text="Bamboo Spreads" event="url{https://modrinth.com/mod/bamboo-spreads}"
 
-👤 AWC | 📅 2026-12-29
+👤 Serilum | 📅 2026-12-30
 
-Mod/library that allows biomes to appear anywhere depending on surrounding blocks. Default profiles 
+🎋 Bamboo has a chance to create a new chute/sapling on a nearby block when growing.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dynamic-biomes/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dynamic-biomes}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/bamboo-spreads/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/bamboo-spreads}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/K6Xyd8u0/b53d024a5230b944ab0ebbf85d07157ec36ee4ac_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/U56DpFS9/df922e97c0a233cc80d996804c8e24fbd24894e0_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Shadowbound" event="url{https://modrinth.com/mod/shadowbound-mod}"
+...button-text text="DDRVPCore" event="url{https://modrinth.com/mod/ddrvpcore}"
 
-👤 zipender | 📅 2026-12-29
+👤 LarsenR | 📅 2026-12-30
 
-This project is inspired by the Light Novel "Shadow Slave". 
-Every creature you kill can become a Sh
+Coremod and API for my DataDrivenResourceViewerPlugins bundling shared code and functionality like n
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shadowbound-mod/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shadowbound-mod}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/ddrvpcore/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/ddrvpcore}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Y9axjHco/0c58e76402c5de3c9af482d044afb5299736d148_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/kMvgwmdI/47922c8c89c9074f00f872f94c524cee8f53f0a6_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Marvel's Portals" event="url{https://modrinth.com/mod/marvelportals}"
+...button-text text="Spyglass Rewind" event="url{https://modrinth.com/mod/spyglass-rewind}"
 
-👤 Umisanji | 📅 2026-12-29
+👤 BizCub | 📅 2026-12-30
 
-Spider-Verse portals and Dr. Strange rings: save destinations, open linked pairs across dimensions, 
+Rewind the last few seconds you saw through your spyglass, one frame at a time
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/marvelportals/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/marvelportals}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/spyglass-rewind/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/spyglass-rewind}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -179,9 +178,9 @@ Spider-Verse portals and Dr. Strange rings: save destinations, open linked pairs
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Pocket Edition v0.7.6 alpha](https://minecraft.wiki/Pocket_Edition_v0.7.6_alpha)
+📖 **Wiki 推荐**：[Bedrock Edition beta 1.2.6.2](https://minecraft.wiki/Bedrock_Edition_beta_1.2.6.2)
 
-⏰ 更新时间：2026-12-29 19:49:44
+⏰ 更新时间：2026-12-30 05:54:56
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
