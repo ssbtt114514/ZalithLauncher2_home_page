@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-31 05:56:17
+// 生成时间：2026-12-31 19:43:41
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"旧时王谢堂前燕，飞入寻常百姓家。"*
+> *"只有用心灵才能看得清事物本质，真正重要的东西是肉眼无法看见的"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{旧时王谢堂前燕，飞入寻常百姓家。}"
+...button-text text="📋 复制" event="copy{只有用心灵才能看得清事物本质，真正重要的东西是肉眼无法看见的}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_block_render_history%2FOak_Pressure_Plate}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Ocean_Ruin}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/XMRWszWa/68dc6618539c1f2b74578593b3533cf98868bb21.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/qm6aaScR/d9ffef24baf476445566c5f05ccac612503f4d5a_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Letterpress: Custom Fonts" event="url{https://modrinth.com/mod/letterpress}"
+...button-text text="The Deepths" event="url{https://modrinth.com/mod/thedeepths}"
 
-👤 wvvern | 📅 2026-12-31
+👤 huggyplayz26 | 📅 2026-12-31
 
-Use any font on your computer in Minecraft. Custom fonts apply to game chat, menus, signs, item desc
+The Deepths is an immersive mod that completely terraforms the Nether back to its original state. Lo
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/letterpress/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/letterpress}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/thedeepths/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/thedeepths}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/dd5a5Fa0/60e5bef922dfee28e222bddbe4860c5f1bdfd6b3.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/naA5EZDI/4138fa1f6b78c0ce7130abaeb89749ba8cc3b4ba_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Albedo: World Painter" event="url{https://modrinth.com/mod/albedo}"
+...button-text text="Farbound" event="url{https://modrinth.com/mod/farbound-topasmusic}"
 
-👤 wvvern | 📅 2026-12-31
+👤 topasmusic | 📅 2026-12-31
 
-Repaint Minecraft. Give blocks, water, mobs, players, particles and the sky any color you want, or h
+A new beginning. The same world.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/albedo/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/albedo}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/farbound-topasmusic/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/farbound-topasmusic}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/IZ47mYaW/d04f847a257961fb6fdff59b4fccfbe66a2fe982.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/2fhpBVcD/3c83d1b9067c06dfbe105f407d3c37b52167b278_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Volume Mixer" event="url{https://modrinth.com/mod/volume-mixer}"
+...button-text text="Create Fly: Aquatic Ambitions" event="url{https://modrinth.com/mod/create-fly-aquatic-ambitions}"
 
-👤 wvvern | 📅 2026-12-31
+👤 chaevsfe | 📅 2026-12-31
 
-Give every sound in Minecraft its own volume. Mute a noisy machine or configure what Minecraft doesn
+This is the Unofficial Fabric version of Create: Aquatic Ambitions. For Create Fly
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/volume-mixer/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/volume-mixer}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-fly-aquatic-ambitions/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-fly-aquatic-ambitions}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/4N1nHTIv/c04929c4e1c4535aae495fe952f9199b291403ee.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/trvkaW1s/icon.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Farm Companions" event="url{https://modrinth.com/mod/farm-companions}"
+...button-text text="Syringe Mod" event="url{https://modrinth.com/mod/syringe-mod}"
 
-👤 Kilerium | 📅 2026-12-31
+👤 B2D2_0 | 📅 2026-12-31
 
-Pet and feed your farm animals every day, and they give you their drops without dying. New models in
+The mod adds syringes with potion effects to the game.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/farm-companions/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/farm-companions}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/syringe-mod/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/syringe-mod}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/jEjUwnJt/4469155708ab6aed674d19d888e8b8692c13432e.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/IiFeerO5/760535944412a0abc875c85cf37f7e647c6ed80e_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Moa" event="url{https://modrinth.com/mod/moa-kilerium}"
+...button-text text="Flexible Marker CRE" event="url{https://modrinth.com/mod/flexible-marker-cre}"
 
-👤 Kilerium | 📅 2026-12-31
+👤 pepelys | 📅 2026-12-31
 
-Giant, tameable island birds: feed them pineapples, then ride and glide!
+Flexible Maker for Cleanroom
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/moa-kilerium/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/moa-kilerium}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/flexible-marker-cre/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/flexible-marker-cre}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ Giant, tameable island birds: feed them pineapples, then ride and glide!
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：再见，2026！
-© 跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)
+🖼️ 壁纸：新年小憩
+© 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition block render history/Oak Pressure Plate](https://minecraft.wiki/Java_Edition_block_render_history%2FOak_Pressure_Plate)
+📖 **Wiki 推荐**：[Ocean Ruin](https://minecraft.wiki/Ocean_Ruin)
 
-⏰ 更新时间：2026-12-31 05:56:17
+⏰ 更新时间：2026-12-31 19:43:41
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
