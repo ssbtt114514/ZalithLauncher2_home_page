@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-30 19:20:07
+// 生成时间：2026-12-31 05:56:17
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"僕の正しさはここにある。"*
+> *"旧时王谢堂前燕，飞入寻常百姓家。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{僕の正しさはここにある。}"
+...button-text text="📋 复制" event="copy{旧时王谢堂前燕，飞入寻常百姓家。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_block_render_history%2FTinted_Glass_(April_Fools'_joke)}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_block_render_history%2FOak_Pressure_Plate}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/ni2LKwBG/058404ca68875f1ef5740e69506da62fee50478e.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/XMRWszWa/68dc6618539c1f2b74578593b3533cf98868bb21.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Vanish" event="url{https://modrinth.com/mod/vanish-auraea}"
+...button-text text="Letterpress: Custom Fonts" event="url{https://modrinth.com/mod/letterpress}"
 
-👤 Auraea | 📅 2026-12-30
+👤 wvvern | 📅 2026-12-31
 
-Tiny serverside mod that lets you hide players via tag
+Use any font on your computer in Minecraft. Custom fonts apply to game chat, menus, signs, item desc
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vanish-auraea/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vanish-auraea}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/letterpress/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/letterpress}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/r928idwA/978e0645b6a10e5136f487601ee84c04db91ffed.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/dd5a5Fa0/60e5bef922dfee28e222bddbe4860c5f1bdfd6b3.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Cape switcher" event="url{https://modrinth.com/mod/capeswitcher}"
+...button-text text="Albedo: World Painter" event="url{https://modrinth.com/mod/albedo}"
 
-👤 yeswe | 📅 2026-12-30
+👤 wvvern | 📅 2026-12-31
 
-Cape Switcher is a Fabric mod for Minecraft 26.1.2 that lets you switch between your owned capes in-
+Repaint Minecraft. Give blocks, water, mobs, players, particles and the sky any color you want, or h
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/capeswitcher/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/capeswitcher}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/albedo/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/albedo}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/s4woCbK7/e445119a7c8616f4f1617b2891c5eadbbc982bb8_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/IZ47mYaW/d04f847a257961fb6fdff59b4fccfbe66a2fe982.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="[ITV1] SBW: Civilian Pack" event="url{https://modrinth.com/mod/itv1-sbw-civilian-pack}"
+...button-text text="Volume Mixer" event="url{https://modrinth.com/mod/volume-mixer}"
 
-👤 IgravoyTV1 | 📅 2026-12-30
+👤 wvvern | 📅 2026-12-31
 
-Civilian vehicles addon for Superb Warfare: Soviet, Russian and foreign cars with working seats, tru
+Give every sound in Minecraft its own volume. Mute a noisy machine or configure what Minecraft doesn
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/itv1-sbw-civilian-pack/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/itv1-sbw-civilian-pack}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/volume-mixer/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/volume-mixer}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Dbxyhv53/28d1805b8459908d9389160e87e9b729ea6682cd.gif" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/4N1nHTIv/c04929c4e1c4535aae495fe952f9199b291403ee.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Wildscapes" event="url{https://modrinth.com/mod/wildscapes}"
+...button-text text="Farm Companions" event="url{https://modrinth.com/mod/farm-companions}"
 
-👤 Icywhenhot | 📅 2026-12-30
+👤 Kilerium | 📅 2026-12-31
 
-Overhauling Every biome, one update at a time!
+Pet and feed your farm animals every day, and they give you their drops without dying. New models in
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/wildscapes/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/wildscapes}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/farm-companions/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/farm-companions}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/x8KVNp7G/c158f65f8081d9c91d61f2c25947dc974c5c48ac.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/jEjUwnJt/4469155708ab6aed674d19d888e8b8692c13432e.gif" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Mob Counter" event="url{https://modrinth.com/mod/mobcounter}"
+...button-text text="Moa" event="url{https://modrinth.com/mod/moa-kilerium}"
 
-👤 Leyleyuwu | 📅 2026-12-30
+👤 Kilerium | 📅 2026-12-31
 
-Press U while looking at a block to see how many mobs are inside it. Includes an option to hide coor
+Giant, tameable island birds: feed them pineapples, then ride and glide!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mobcounter/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mobcounter}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/moa-kilerium/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/moa-kilerium}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ Press U while looking at a block to see how many mobs are inside it. Includes an
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition block render history/Tinted Glass (April Fools' joke)](https://minecraft.wiki/Java_Edition_block_render_history%2FTinted_Glass_(April_Fools'_joke))
+📖 **Wiki 推荐**：[Java Edition block render history/Oak Pressure Plate](https://minecraft.wiki/Java_Edition_block_render_history%2FOak_Pressure_Plate)
 
-⏰ 更新时间：2026-12-30 19:20:07
+⏰ 更新时间：2026-12-31 05:56:17
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
