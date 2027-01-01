@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2026-12-31 19:43:41
+// 生成时间：2027-01-01 06:23:38
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"只有用心灵才能看得清事物本质，真正重要的东西是肉眼无法看见的"*
+> *"如果这样做能为比奇堡带来荣耀的话，那我愿意挺身而出！"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{只有用心灵才能看得清事物本质，真正重要的东西是肉眼无法看见的}"
+...button-text text="📋 复制" event="copy{如果这样做能为比奇堡带来荣耀的话，那我愿意挺身而出！}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Ocean_Ruin}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecraft%3A_The_Mountain%2F1CHP}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/qm6aaScR/d9ffef24baf476445566c5f05ccac612503f4d5a_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/qRMRbEBT/cb67d1146e2dba08cc64e2e50cb57766af706838_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="The Deepths" event="url{https://modrinth.com/mod/thedeepths}"
+...button-text text="Markcraft Powers" event="url{https://modrinth.com/mod/markcraftdatapack}"
 
-👤 huggyplayz26 | 📅 2026-12-31
+👤 adryancarey078 | 📅 2027-01-01
 
-The Deepths is an immersive mod that completely terraforms the Nether back to its original state. Lo
+an addonpack for Palladium thats made for the members of Adrimark's Garden, and the realm "Markcraft
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/thedeepths/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/thedeepths}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/markcraftdatapack/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/markcraftdatapack}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/naA5EZDI/4138fa1f6b78c0ce7130abaeb89749ba8cc3b4ba_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/Q8Orz4dt/da38a4127121656f03babebc078007521e44a513.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Farbound" event="url{https://modrinth.com/mod/farbound-topasmusic}"
+...button-text text="Overgrown's Origins: Macéiod" event="url{https://modrinth.com/mod/overgrowns-origins-maceiod}"
 
-👤 topasmusic | 📅 2026-12-31
+👤 sheeps_are_u | 📅 2027-01-01
 
-A new beginning. The same world.
+A data pack for Overgrown's Origins that adds the origin Macéiod.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/farbound-topasmusic/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/farbound-topasmusic}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/overgrowns-origins-maceiod/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/overgrowns-origins-maceiod}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/2fhpBVcD/3c83d1b9067c06dfbe105f407d3c37b52167b278_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/eZkBAoqR/196f3cd741e97a1d473edee1f4b62d264f67c44b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Create Fly: Aquatic Ambitions" event="url{https://modrinth.com/mod/create-fly-aquatic-ambitions}"
+...button-text text="Overgrown's Origins: Huskon" event="url{https://modrinth.com/mod/overgrowns-origins-huskon}"
 
-👤 chaevsfe | 📅 2026-12-31
+👤 sheeps_are_u | 📅 2027-01-01
 
-This is the Unofficial Fabric version of Create: Aquatic Ambitions. For Create Fly
+A data pack for Overgrown's Origins that adds the origin Huskon.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/create-fly-aquatic-ambitions/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/create-fly-aquatic-ambitions}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/overgrowns-origins-huskon/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/overgrowns-origins-huskon}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/trvkaW1s/icon.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/qLmfVTvz/51ef4b23dc5790f6faa1092e59efa639130c7a1a.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Syringe Mod" event="url{https://modrinth.com/mod/syringe-mod}"
+...button-text text="Overgrown's Origins: Grandling" event="url{https://modrinth.com/mod/overgrowns-origins-grandling}"
 
-👤 B2D2_0 | 📅 2026-12-31
+👤 sheeps_are_u | 📅 2027-01-01
 
-The mod adds syringes with potion effects to the game.
+A data pack for Overgrown's Origins that adds the origin Grandling.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/syringe-mod/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/syringe-mod}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/overgrowns-origins-grandling/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/overgrowns-origins-grandling}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/IiFeerO5/760535944412a0abc875c85cf37f7e647c6ed80e_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/oJwliRC7/308371f856a26306e44cb4ea95523ccd140cfa26_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Flexible Marker CRE" event="url{https://modrinth.com/mod/flexible-marker-cre}"
+...button-text text="MC Automations - Programmable Computers" event="url{https://modrinth.com/mod/mc-automations-programmable-computers}"
 
-👤 pepelys | 📅 2026-12-31
+👤 NutsyPlay | 📅 2027-01-01
 
-Flexible Maker for Cleanroom
+This datapack adds computers, automatic turtles, screens, and lots of other features that you can pr
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/flexible-marker-cre/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/flexible-marker-cre}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mc-automations-programmable-computers/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mc-automations-programmable-computers}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ Flexible Maker for Cleanroom
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Ocean Ruin](https://minecraft.wiki/Ocean_Ruin)
+📖 **Wiki 推荐**：[Minecraft: The Mountain/1CHP](https://minecraft.wiki/Minecraft%3A_The_Mountain%2F1CHP)
 
-⏰ 更新时间：2026-12-31 19:43:41
+⏰ 更新时间：2027-01-01 06:23:38
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
