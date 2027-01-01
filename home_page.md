@@ -1,19 +1,19 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2027-01-01 06:23:38
+// 生成时间：2027-01-01 19:42:11
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
 // --- Bing 每日壁纸横幅 ---
-...image url="https://cn.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
+...image url="https://cn.bing.com/th?id=OHR.BlancMassif_ZH-CN6091760978_1920x1080.jpg&rf=LaDigue_1920x1080.jpg&pid=hp" width=100% shape=0dp
 
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"如果这样做能为比奇堡带来荣耀的话，那我愿意挺身而出！"*
+> *"为者常成，行者常至。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{如果这样做能为比奇堡带来荣耀的话，那我愿意挺身而出！}"
+...button-text text="📋 复制" event="copy{为者常成，行者常至。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Minecraft%3A_The_Mountain%2F1CHP}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_26.4_Release_Candidate_2}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/qRMRbEBT/cb67d1146e2dba08cc64e2e50cb57766af706838_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/glv4Fzmt/4c076b184010548f7f03978302567f67bcb9aeda_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Markcraft Powers" event="url{https://modrinth.com/mod/markcraftdatapack}"
+...button-text text="Dimensional Inventory" event="url{https://modrinth.com/mod/dimensionalinventory}"
 
-👤 adryancarey078 | 📅 2027-01-01
+👤 WiselyWisp | 📅 2027-01-01
 
-an addonpack for Palladium thats made for the members of Adrimark's Garden, and the realm "Markcraft
+A simple mod that lets you asign seperate inventory and gamemode to different dimensions
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/markcraftdatapack/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/markcraftdatapack}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dimensionalinventory/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dimensionalinventory}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/Q8Orz4dt/da38a4127121656f03babebc078007521e44a513.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/9L1mw61d/fb81c4d8341557ca50df1efff8c7ce7a0e439964_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Overgrown's Origins: Macéiod" event="url{https://modrinth.com/mod/overgrowns-origins-maceiod}"
+...button-text text="Livestream Mod" event="url{https://modrinth.com/mod/livestream-mod}"
 
-👤 sheeps_are_u | 📅 2027-01-01
+👤 hashbrowns_are_yummy | 📅 2027-01-01
 
-A data pack for Overgrown's Origins that adds the origin Macéiod.
+This project adds one command, /livestream. This command takes an x, y, and z, and summons a display
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/overgrowns-origins-maceiod/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/overgrowns-origins-maceiod}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/livestream-mod/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/livestream-mod}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/eZkBAoqR/196f3cd741e97a1d473edee1f4b62d264f67c44b_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/JqH4CW0f/aa83ce99239abd46556aa8f14d84d5535e50dd6e.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Overgrown's Origins: Huskon" event="url{https://modrinth.com/mod/overgrowns-origins-huskon}"
+...button-text text="Kaleidoscope Colombia" event="url{https://modrinth.com/mod/kaleidoscope-colombia}"
 
-👤 sheeps_are_u | 📅 2027-01-01
+👤 Juju_MC | 📅 2027-01-01
 
-A data pack for Overgrown's Origins that adds the origin Huskon.
+A Colombian cuisine addon for Kaleidoscope Cookery, featuring traditional food, ingredients, crops, 
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/overgrowns-origins-huskon/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/overgrowns-origins-huskon}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/kaleidoscope-colombia/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/kaleidoscope-colombia}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/qLmfVTvz/51ef4b23dc5790f6faa1092e59efa639130c7a1a.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/WVHgU9YS/6f6d64bb7a4b8081492b5efbfd6e9f36877d6146_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Overgrown's Origins: Grandling" event="url{https://modrinth.com/mod/overgrowns-origins-grandling}"
+...button-text text="Spectator Swapper" event="url{https://modrinth.com/mod/spectator-swapper}"
 
-👤 sheeps_are_u | 📅 2027-01-01
+👤 thefamily2015 | 📅 2027-01-01
 
-A data pack for Overgrown's Origins that adds the origin Grandling.
+Vanilla Freecam server sided.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/overgrowns-origins-grandling/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/overgrowns-origins-grandling}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/spectator-swapper/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/spectator-swapper}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/oJwliRC7/308371f856a26306e44cb4ea95523ccd140cfa26_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/yyVaMVSR/5f9c1cc726e980a976ce4f20415c0cac57eeaf15_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="MC Automations - Programmable Computers" event="url{https://modrinth.com/mod/mc-automations-programmable-computers}"
+...button-text text="Beta Contraptions" event="url{https://modrinth.com/mod/beta-contraptions}"
 
-👤 NutsyPlay | 📅 2027-01-01
+👤 philly_supreme | 📅 2027-01-01
 
-This datapack adds computers, automatic turtles, screens, and lots of other features that you can pr
+Adds extended automation and travel capability to minecraft babric b1.7.3
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mc-automations-programmable-computers/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mc-automations-programmable-computers}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/beta-contraptions/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/beta-contraptions}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -173,14 +173,14 @@ This datapack adds computers, automatic turtles, screens, and lots of other feat
 ...column-start vertical=spacedBy(4) horizontal=Center
 **Zalith Launcher 2** 自动更新主页
 
-🖼️ 壁纸：新年小憩
-© 在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)
+🖼️ 壁纸：群峰挺立，湖光映照
+© 倒映在谢泽里湖群中的勃朗峰山群，夏慕尼，上萨瓦省，法国 (© Roberto Moiola/Getty Images)
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Minecraft: The Mountain/1CHP](https://minecraft.wiki/Minecraft%3A_The_Mountain%2F1CHP)
+📖 **Wiki 推荐**：[Java Edition 26.4 Release Candidate 2](https://minecraft.wiki/Java_Edition_26.4_Release_Candidate_2)
 
-⏰ 更新时间：2027-01-01 06:23:38
+⏰ 更新时间：2027-01-01 19:42:11
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
