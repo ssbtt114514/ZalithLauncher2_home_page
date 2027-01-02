@@ -1,6 +1,6 @@
 // ============================================
 // 🎮 Zalith Launcher 2 - 全自动更新主页
-// 生成时间：2027-01-01 19:42:11
+// 生成时间：2027-01-02 05:47:14
 // 数据来源：Bing | 一言 | Mojang | Modrinth | Minecraft Wiki
 // ============================================
 
@@ -10,10 +10,10 @@
 // --- 每日一言 ---
 ...card-start title="📜 每日一言" shape=large contentPadding=(16,12)
 ...column-start vertical=spacedBy(8) horizontal=Center
-> *"为者常成，行者常至。"*
+> *"搞怪的不是红绿灯，而是我数不清的犹豫。"*
 
 ...row-start horizontal=spacedBy(12)
-...button-text text="📋 复制" event="copy{为者常成，行者常至。}"
+...button-text text="📋 复制" event="copy{搞怪的不是红绿灯，而是我数不清的犹豫。}"
 ...row-end
 ...column-end
 ...card-end
@@ -54,7 +54,7 @@
 ...button-filled-tonal text="🔍 模组列表" event="url{https://www.mcmod.cn/modlist.html}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
-...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Java_Edition_26.4_Release_Candidate_2}" weight=(1)
+...button-filled-tonal text="📖 Minecraft Wiki" event="url{https://minecraft.wiki/Bedrock_Edition_Preview_1.21.60.23}" weight=(1)
 ...button text="🌐 CurseForge" event="url{https://www.curseforge.com/minecraft/mcmods}" weight=(1)
 ...row-end
 ...row-start horizontal=spacedBy(8)
@@ -67,81 +67,81 @@
 ...card-start title="🧩 Modrinth 最新模组" shape=medium contentPadding=(12)
 ...column-start vertical=spacedBy(12) horizontal=Start
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/glv4Fzmt/4c076b184010548f7f03978302567f67bcb9aeda_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/lFBxEDSA/0a4bae7b1c287ed4024a0b56a5a0759a415ee249.png" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Dimensional Inventory" event="url{https://modrinth.com/mod/dimensionalinventory}"
+...button-text text="Mc-tiers" event="url{https://modrinth.com/mod/mc-tiers}"
 
-👤 WiselyWisp | 📅 2027-01-01
+👤 HEROBRINE_X | 📅 2027-01-02
 
-A simple mod that lets you asign seperate inventory and gamemode to different dimensions
+Display your Minecraft PvP tiers above player nametags, with a menu to choose which game mode to dis
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/dimensionalinventory/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/dimensionalinventory}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/mc-tiers/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/mc-tiers}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/9L1mw61d/fb81c4d8341557ca50df1efff8c7ce7a0e439964_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/DWtXVILF/0dd8c99fd5d7bd8009aeb747ef46476d79ec02e6_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Livestream Mod" event="url{https://modrinth.com/mod/livestream-mod}"
+...button-text text="Vanilla-Style Mob Particles" event="url{https://modrinth.com/mod/vanilla-style-mob-particles}"
 
-👤 hashbrowns_are_yummy | 📅 2027-01-01
+👤 selfdotcom | 📅 2027-01-02
 
-This project adds one command, /livestream. This command takes an x, y, and z, and summons a display
+Adds vanilla-style breaking particles when you hit mobs, using their actual textures.
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/livestream-mod/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/livestream-mod}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/vanilla-style-mob-particles/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/vanilla-style-mob-particles}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/JqH4CW0f/aa83ce99239abd46556aa8f14d84d5535e50dd6e.png" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/HEL4anGJ/3f536de88319420f7bf1d3c861d53aaac73c02c9_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Kaleidoscope Colombia" event="url{https://modrinth.com/mod/kaleidoscope-colombia}"
+...button-text text="ShaderGUI" event="url{https://modrinth.com/mod/shadergui}"
 
-👤 Juju_MC | 📅 2027-01-01
+👤 zqicev | 📅 2027-01-02
 
-A Colombian cuisine addon for Kaleidoscope Cookery, featuring traditional food, ingredients, crops, 
+You can create your own shader with Graph Editor
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/kaleidoscope-colombia/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/kaleidoscope-colombia}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/shadergui/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/shadergui}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/WVHgU9YS/6f6d64bb7a4b8081492b5efbfd6e9f36877d6146_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/yqLppzIe/33506c5a8fc8d9679a06a985a0816d80c85c634b_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Spectator Swapper" event="url{https://modrinth.com/mod/spectator-swapper}"
+...button-text text="Kill Statistics" event="url{https://modrinth.com/mod/kill-statistics}"
 
-👤 thefamily2015 | 📅 2027-01-01
+👤 semroostop | 📅 2027-01-02
 
-Vanilla Freecam server sided.
+This mod adds coolness stats to Minecraft /mace weapon enables counting for any weapon. The /mace si
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/spectator-swapper/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/spectator-swapper}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/kill-statistics/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/kill-statistics}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
 
 ...row-start horizontal=spacedBy(8) vertical=Center
-...image url="https://cdn.modrinth.com/data/yyVaMVSR/5f9c1cc726e980a976ce4f20415c0cac57eeaf15_96.webp" width=40dp shape=8dp
+...image url="https://cdn.modrinth.com/data/MYQDXCAL/f6771b6f170311667684ee7a0aea463a6ffa4108_96.webp" width=40dp shape=8dp
 ...column-start vertical=spacedBy(4)
-...button-text text="Beta Contraptions" event="url{https://modrinth.com/mod/beta-contraptions}"
+...button-text text="DeepslatePVP's Health alarm" event="url{https://modrinth.com/mod/deepslatepvps-health-alarm}"
 
-👤 philly_supreme | 📅 2027-01-01
+👤 DeepslatePVP | 📅 2027-01-02
 
-Adds extended automation and travel capability to minecraft babric b1.7.3
+Do you ever feel like you die when you forget to eat. Same. Thats why I made this mod!
 
 ...row-start horizontal=spacedBy(8)
-...button text="⬇️ 下载" event="url{https://modrinth.com/mod/beta-contraptions/versions}" weight=(1)
-...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/beta-contraptions}" weight=(1)
+...button text="⬇️ 下载" event="url{https://modrinth.com/mod/deepslatepvps-health-alarm/versions}" weight=(1)
+...button-outlined text="📖 详情" event="url{https://modrinth.com/mod/deepslatepvps-health-alarm}" weight=(1)
 ...row-end
 ...column-end
 ...row-end
@@ -178,9 +178,9 @@ Adds extended automation and travel capability to minecraft babric b1.7.3
 
 👤 **作者**：[ssbtt114514](ssbtt114514)
 
-📖 **Wiki 推荐**：[Java Edition 26.4 Release Candidate 2](https://minecraft.wiki/Java_Edition_26.4_Release_Candidate_2)
+📖 **Wiki 推荐**：[Bedrock Edition Preview 1.21.60.23](https://minecraft.wiki/Bedrock_Edition_Preview_1.21.60.23)
 
-⏰ 更新时间：2027-01-01 19:42:11
+⏰ 更新时间：2027-01-02 05:47:14
 
 ...row-start horizontal=spacedBy(12)
 ...button-text text="📖 Markdown教程" event="url{https://www.runoob.com/markdown/md-tutorial.html}"
